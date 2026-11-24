@@ -930,7 +930,8 @@ test.describe('Jura theme: review fixes', () => {
         await load(page);
         await page.locator('[data-page="page-cmp"]:visible').first().click();
         await page.waitForSelector('#page-cmp .kpi');
-        const sels = ['.header', '.header-left h1', '.header-badge', '.main', '#page-cmp .kpi-grid', '#page-cmp .kpi',
+        // .header is left out on purpose: jura-theme.css hides page headers (display: none), by design.
+        const sels = ['.header-left h1', '.header-badge', '.main', '#page-cmp .kpi-grid', '#page-cmp .kpi',
             '#page-cmp .chart-card', '#cutoff-picker', '#print-btn', '.city-filter-pill', '.filter-select', '.theme-toggle-icon'];
         const props = ['paddingTop', 'paddingRight', 'paddingBottom', 'paddingLeft', 'gap', 'display', 'alignItems', 'fontSize', 'marginBottom'];
         const measure = () => page.evaluate(([ss, pp]) => Object.fromEntries(ss.map(s => {
@@ -1219,8 +1220,8 @@ test.describe('Comparison period note', () => {
         await expect(note).toContainText(/through [A-Z][a-z]{2} \d+\.$/);
         await expect(note).not.toContainText('data refreshed');
 
-        await page.fill('#cutoff-picker', '2026-10-31');
+        await page.fill('#cutoff-picker', '2026-11-24');
         await page.dispatchEvent('#cutoff-picker', 'change');
-        await expect(note).toContainText(/through Oct 31 \(data refreshed [A-Z][a-z]{2} \d+\)\.$/);
+        await expect(note).toContainText(/through Nov 24 \(data refreshed Nov 22\)\.$/);
     });
 });

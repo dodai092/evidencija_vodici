@@ -78,8 +78,6 @@ body {
 /* Tours 2025, Tours 2026, Comparison and Guides have no title row; the header only held the badge. Management keeps its header. */
 #page-25 .header, #page-26 .header, #page-cmp .header, #page-gd .header { display: none; }
 
-/* Free / Paid buttons at jura's size. */
-.view-tabs .view-tab { flex: 0 0 auto; padding: 10px 24px; font-size: 15px; font-weight: 600; }
 
 /* Management sub-nav */
 .mgmt-subnav { background: var(--white); border-bottom: 1px solid var(--border); }
@@ -252,6 +250,8 @@ body.dark-mode .card:hover {
 
 /* Layout that must not touch the phone: desktop only */
 @media (min-width: 769px) {
+  /* Free / Paid buttons at jura's size. */
+  .view-tabs .view-tab { flex: 0 0 auto; padding: 10px 24px; font-size: 15px; font-weight: 600; }
   .filter-select { padding: 6px 10px; font-size: 13px; }
   .header { padding: 20px var(--pad) 14px; align-items: baseline; }
   .header-left h1 { font-size: 20px; }

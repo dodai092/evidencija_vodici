@@ -1,50 +1,50 @@
 const kpiTotals26 = {
-  "guides": 41,
-  "freeTours": 4092,
-  "paidTours": 1391,
-  "freePax": 67540,
-  "paidPax": 9241,
-  "revenue": 217913.5,
-  "vendorCost": 91285.0,
-  "grossMargin": 15682.17,
-  "tourCost": 20882.11,
-  "commissionCost": 39387.49,
+  "guides": 40,
+  "freeTours": 4123,
+  "paidTours": 1408,
+  "freePax": 67879,
+  "paidPax": 9370,
+  "revenue": 220545.5,
+  "vendorCost": 92095.0,
+  "grossMargin": 16265.85,
+  "tourCost": 20934.41,
+  "commissionCost": 39968.61,
   "processingFee": 0.0,
-  "vatAmount": 50556.73,
-  "amountBeforeTax": 66238.9,
+  "vatAmount": 51161.63,
+  "amountBeforeTax": 67427.48,
   "mgmt": {
-    "revenue": 217913.5,
-    "vendorCost": 91285.0,
-    "grossMargin": 15682.17,
-    "tourCost": 20882.11,
-    "commissionCost": 39387.49,
+    "revenue": 220545.5,
+    "vendorCost": 92095.0,
+    "grossMargin": 16265.85,
+    "tourCost": 20934.41,
+    "commissionCost": 39968.61,
     "processingFee": 0.0,
-    "vatAmount": 50556.73,
-    "amountBeforeTax": 66238.9,
+    "vatAmount": 51161.63,
+    "amountBeforeTax": 67427.48,
     "byChannel": {
       "web": {
-        "tours": 4242,
-        "pax": 69465,
-        "revenue": 30544.0,
-        "vendorCost": 9620.0,
-        "grossMargin": 11235.49,
+        "tours": 4276,
+        "pax": 69886,
+        "revenue": 31014.0,
+        "vendorCost": 9750.0,
+        "grossMargin": 11457.99,
         "tourCost": 2208.75,
         "commissionCost": 0.0,
         "processingFee": 0.0,
-        "vatAmount": 7359.76,
-        "amountBeforeTax": 18595.25
+        "vatAmount": 7477.26,
+        "amountBeforeTax": 18935.25
       },
       "OTA": {
-        "tours": 1025,
-        "pax": 4345,
-        "revenue": 151836.0,
-        "vendorCost": 64535.0,
-        "grossMargin": -2346.09,
-        "tourCost": 15946.0,
-        "commissionCost": 39387.49,
+        "tours": 1039,
+        "pax": 4421,
+        "revenue": 153998.0,
+        "vendorCost": 65215.0,
+        "grossMargin": -1984.91,
+        "tourCost": 15998.3,
+        "commissionCost": 39968.61,
         "processingFee": 0.0,
-        "vatAmount": 34313.6,
-        "amountBeforeTax": 31967.51
+        "vatAmount": 34801.0,
+        "amountBeforeTax": 32816.09
       },
       "free": {
         "tours": 48,
@@ -73,16 +73,16 @@ const kpiTotals26 = {
     },
     "bySource": {
       "FST": {
-        "tours": 4244,
-        "pax": 69471,
-        "revenue": 31279.0,
-        "vendorCost": 9880.0,
-        "grossMargin": 11522.74,
+        "tours": 4278,
+        "pax": 69892,
+        "revenue": 31749.0,
+        "vendorCost": 10010.0,
+        "grossMargin": 11745.24,
         "tourCost": 2212.75,
         "commissionCost": 0.0,
         "processingFee": 0.0,
-        "vatAmount": 7543.5,
-        "amountBeforeTax": 19066.25
+        "vatAmount": 7661.0,
+        "amountBeforeTax": 19406.25
       },
       "GYG": {
         "tours": 304,
@@ -133,16 +133,16 @@ const kpiTotals26 = {
         "amountBeforeTax": 232.8
       },
       "Viator": {
-        "tours": 375,
-        "pax": 1627,
-        "revenue": 62395.0,
-        "vendorCost": 23265.0,
-        "grossMargin": 1013.3,
-        "tourCost": 8350.86,
-        "commissionCost": 17286.84,
+        "tours": 382,
+        "pax": 1659,
+        "revenue": 63457.0,
+        "vendorCost": 23525.0,
+        "grossMargin": 1249.48,
+        "tourCost": 8398.16,
+        "commissionCost": 17592.96,
         "processingFee": 0.0,
-        "vatAmount": 12479.0,
-        "amountBeforeTax": 13492.3
+        "vatAmount": 12691.4,
+        "amountBeforeTax": 13940.88
       },
       "Royal Tours Croatia": {
         "tours": 24,
@@ -289,16 +289,16 @@ const kpiTotals26 = {
         "amountBeforeTax": -30.75
       },
       "Civitatis": {
-        "tours": 257,
-        "pax": 1174,
-        "revenue": 34792.0,
-        "vendorCost": 15600.0,
-        "grossMargin": 3113.2,
-        "tourCost": 262.3,
-        "commissionCost": 7118.5,
+        "tours": 264,
+        "pax": 1218,
+        "revenue": 35892.0,
+        "vendorCost": 16020.0,
+        "grossMargin": 3238.2,
+        "tourCost": 267.3,
+        "commissionCost": 7393.5,
         "processingFee": 0.0,
-        "vatAmount": 8698.0,
-        "amountBeforeTax": 11811.2
+        "vatAmount": 8973.0,
+        "amountBeforeTax": 12211.2
       },
       "Katarina Novoselac": {
         "tours": 15,
@@ -399,20 +399,20 @@ const kpiTotals26 = {
     },
     "byDow": {
       "Sat": {
-        "tours": 828,
-        "pax": 11960,
-        "revenue": 37696.0,
-        "vendorCost": 14660.0,
-        "grossMargin": 2782.59,
-        "tourCost": 3834.95,
-        "commissionCost": 7651.5,
+        "tours": 836,
+        "pax": 12044,
+        "revenue": 38106.0,
+        "vendorCost": 14910.0,
+        "grossMargin": 2768.59,
+        "tourCost": 3841.45,
+        "commissionCost": 7724.5,
         "processingFee": 0.0,
-        "vatAmount": 8766.96,
-        "amountBeforeTax": 11549.55
+        "vatAmount": 8861.46,
+        "amountBeforeTax": 11630.05
       },
       "Tue": {
-        "tours": 782,
-        "pax": 10228,
+        "tours": 786,
+        "pax": 10263,
         "revenue": 28364.5,
         "vendorCost": 12935.0,
         "grossMargin": 1668.61,
@@ -423,56 +423,56 @@ const kpiTotals26 = {
         "amountBeforeTax": 8339.65
       },
       "Sun": {
-        "tours": 750,
-        "pax": 10735,
-        "revenue": 30288.5,
-        "vendorCost": 12020.0,
-        "grossMargin": 2735.48,
-        "tourCost": 3118.87,
-        "commissionCost": 5357.26,
+        "tours": 761,
+        "pax": 10925,
+        "revenue": 31278.5,
+        "vendorCost": 12220.0,
+        "grossMargin": 3098.28,
+        "tourCost": 3121.37,
+        "commissionCost": 5553.96,
         "processingFee": 0.0,
-        "vatAmount": 7056.87,
-        "amountBeforeTax": 9792.37
+        "vatAmount": 7284.87,
+        "amountBeforeTax": 10383.17
       },
       "Mon": {
-        "tours": 765,
-        "pax": 10212,
-        "revenue": 27393.0,
-        "vendorCost": 11620.0,
-        "grossMargin": 2219.73,
+        "tours": 772,
+        "pax": 10278,
+        "revenue": 27541.0,
+        "vendorCost": 11750.0,
+        "grossMargin": 2182.79,
         "tourCost": 2289.82,
-        "commissionCost": 4910.29,
+        "commissionCost": 4932.13,
         "processingFee": 0.0,
-        "vatAmount": 6353.15,
-        "amountBeforeTax": 8572.89
+        "vatAmount": 6386.25,
+        "amountBeforeTax": 8569.05
       },
       "Fri": {
-        "tours": 809,
-        "pax": 11007,
-        "revenue": 35142.5,
-        "vendorCost": 14490.0,
-        "grossMargin": 2844.86,
-        "tourCost": 3237.49,
-        "commissionCost": 6374.96,
+        "tours": 818,
+        "pax": 11076,
+        "revenue": 35656.5,
+        "vendorCost": 14650.0,
+        "grossMargin": 2904.68,
+        "tourCost": 3277.79,
+        "commissionCost": 6516.04,
         "processingFee": 0.0,
-        "vatAmount": 8195.18,
-        "amountBeforeTax": 11040.05
+        "vatAmount": 8307.98,
+        "amountBeforeTax": 11212.67
       },
       "Wed": {
-        "tours": 758,
-        "pax": 10035,
-        "revenue": 28814.5,
-        "vendorCost": 12400.0,
-        "grossMargin": 1884.32,
-        "tourCost": 3028.32,
-        "commissionCost": 5000.03,
+        "tours": 764,
+        "pax": 10067,
+        "revenue": 29384.5,
+        "vendorCost": 12470.0,
+        "grossMargin": 2096.32,
+        "tourCost": 3031.32,
+        "commissionCost": 5148.53,
         "processingFee": 0.0,
-        "vatAmount": 6501.82,
-        "amountBeforeTax": 8386.15
+        "vatAmount": 6638.32,
+        "amountBeforeTax": 8734.65
       },
       "Thu": {
-        "tours": 791,
-        "pax": 10552,
+        "tours": 794,
+        "pax": 10573,
         "revenue": 30214.5,
         "vendorCost": 13160.0,
         "grossMargin": 1546.51,
@@ -497,52 +497,52 @@ const kpiTotals26 = {
         "amountBeforeTax": 7851.14
       },
       "15": {
-        "tours": 268,
-        "pax": 1074,
-        "revenue": 41729.0,
-        "vendorCost": 15430.0,
-        "grossMargin": 6371.04,
+        "tours": 273,
+        "pax": 1092,
+        "revenue": 42423.0,
+        "vendorCost": 15690.0,
+        "grossMargin": 6488.02,
         "tourCost": 1008.6,
-        "commissionCost": 9682.25,
+        "commissionCost": 9856.97,
         "processingFee": 0.0,
-        "vatAmount": 9237.1,
-        "amountBeforeTax": 15608.15
+        "vatAmount": 9379.4,
+        "amountBeforeTax": 15867.43
       },
       "10": {
-        "tours": 2368,
-        "pax": 28953,
-        "revenue": 89214.5,
-        "vendorCost": 43845.0,
-        "grossMargin": -3785.82,
-        "tourCost": 9489.21,
-        "commissionCost": 18974.61,
+        "tours": 2406,
+        "pax": 29391,
+        "revenue": 90052.5,
+        "vendorCost": 44185.0,
+        "grossMargin": -3759.12,
+        "tourCost": 9541.51,
+        "commissionCost": 19206.01,
         "processingFee": 0.0,
-        "vatAmount": 20691.5,
-        "amountBeforeTax": 16905.68
+        "vatAmount": 20879.1,
+        "amountBeforeTax": 17119.98
       },
       "17": {
-        "tours": 878,
-        "pax": 13654,
-        "revenue": 8507.5,
-        "vendorCost": 3160.0,
-        "grossMargin": 1776.57,
+        "tours": 880,
+        "pax": 13683,
+        "revenue": 9007.5,
+        "vendorCost": 3230.0,
+        "grossMargin": 2019.07,
         "tourCost": 721.55,
-        "commissionCost": 728.75,
+        "commissionCost": 791.25,
         "processingFee": 0.0,
-        "vatAmount": 2120.63,
-        "amountBeforeTax": 3897.2
+        "vatAmount": 2245.63,
+        "amountBeforeTax": 4264.7
       },
       "12": {
-        "tours": 25,
-        "pax": 207,
-        "revenue": 4803.5,
-        "vendorCost": 1590.0,
-        "grossMargin": 1141.03,
+        "tours": 26,
+        "pax": 215,
+        "revenue": 5053.5,
+        "vendorCost": 1660.0,
+        "grossMargin": 1196.03,
         "tourCost": 536.1,
-        "commissionCost": 337.5,
+        "commissionCost": 400.0,
         "processingFee": 0.0,
-        "vatAmount": 1198.87,
-        "amountBeforeTax": 2339.9
+        "vatAmount": 1261.37,
+        "amountBeforeTax": 2457.4
       },
       "18": {
         "tours": 559,
@@ -581,28 +581,28 @@ const kpiTotals26 = {
         "amountBeforeTax": 2546.0
       },
       "13": {
-        "tours": 19,
-        "pax": 152,
-        "revenue": 3265.0,
-        "vendorCost": 1350.0,
-        "grossMargin": 898.75,
+        "tours": 20,
+        "pax": 154,
+        "revenue": 3415.0,
+        "vendorCost": 1420.0,
+        "grossMargin": 941.25,
         "tourCost": 0.0,
         "commissionCost": 200.0,
         "processingFee": 0.0,
-        "vatAmount": 816.25,
-        "amountBeforeTax": 1715.0
+        "vatAmount": 853.75,
+        "amountBeforeTax": 1795.0
       },
       "16": {
-        "tours": 132,
-        "pax": 432,
-        "revenue": 15516.0,
+        "tours": 133,
+        "pax": 434,
+        "revenue": 15716.0,
         "vendorCost": 7550.0,
-        "grossMargin": 3386.97,
+        "grossMargin": 3486.97,
         "tourCost": 101.1,
-        "commissionCost": 633.62,
+        "commissionCost": 683.62,
         "processingFee": 0.0,
-        "vatAmount": 3844.31,
-        "amountBeforeTax": 7231.28
+        "vatAmount": 3894.31,
+        "amountBeforeTax": 7381.28
       },
       "8": {
         "tours": 5,
@@ -667,16 +667,16 @@ const kpiTotals26 = {
         "amountBeforeTax": 2574.95
       },
       "shoulder": {
-        "tours": 1698,
-        "pax": 20121,
-        "revenue": 73378.0,
-        "vendorCost": 29545.0,
-        "grossMargin": 7164.27,
-        "tourCost": 7661.92,
-        "commissionCost": 12090.82,
+        "tours": 1746,
+        "pax": 20618,
+        "revenue": 76010.0,
+        "vendorCost": 30355.0,
+        "grossMargin": 7747.95,
+        "tourCost": 7714.22,
+        "commissionCost": 12671.94,
         "processingFee": 0.0,
-        "vatAmount": 16796.0,
-        "amountBeforeTax": 23960.26
+        "vatAmount": 17400.9,
+        "amountBeforeTax": 25148.84
       },
       "high": {
         "tours": 3522,
@@ -693,8 +693,8 @@ const kpiTotals26 = {
     },
     "byPaxBand": {
       "11-20": {
-        "tours": 1754,
-        "pax": 27369,
+        "tours": 1765,
+        "pax": 27540,
         "revenue": 23642.5,
         "vendorCost": 5120.0,
         "grossMargin": 8106.1,
@@ -705,44 +705,44 @@ const kpiTotals26 = {
         "amountBeforeTax": 13800.19
       },
       "1-4": {
-        "tours": 1152,
-        "pax": 3098,
-        "revenue": 109465.0,
-        "vendorCost": 61235.0,
-        "grossMargin": -9032.76,
-        "tourCost": 12399.92,
-        "commissionCost": 19288.29,
+        "tours": 1164,
+        "pax": 3127,
+        "revenue": 110577.0,
+        "vendorCost": 61715.0,
+        "grossMargin": -8939.88,
+        "tourCost": 12442.72,
+        "commissionCost": 19526.21,
         "processingFee": 0.0,
-        "vatAmount": 25574.56,
-        "amountBeforeTax": 16541.79
+        "vatAmount": 25832.96,
+        "amountBeforeTax": 16893.07
       },
       "5-10": {
-        "tours": 1218,
-        "pax": 9162,
-        "revenue": 74876.0,
-        "vendorCost": 22460.0,
-        "grossMargin": 11877.77,
-        "tourCost": 6729.99,
-        "commissionCost": 16742.62,
+        "tours": 1233,
+        "pax": 9257,
+        "revenue": 76146.0,
+        "vendorCost": 22720.0,
+        "grossMargin": 12313.57,
+        "tourCost": 6739.49,
+        "commissionCost": 17023.32,
         "processingFee": 0.0,
-        "vatAmount": 17065.61,
-        "amountBeforeTax": 28943.39
+        "vatAmount": 17349.61,
+        "amountBeforeTax": 29663.19
       },
       "21-30": {
-        "tours": 1179,
-        "pax": 29107,
-        "revenue": 8900.0,
-        "vendorCost": 2210.0,
-        "grossMargin": 4293.53,
+        "tours": 1183,
+        "pax": 29203,
+        "revenue": 9150.0,
+        "vendorCost": 2280.0,
+        "grossMargin": 4348.53,
         "tourCost": 139.97,
-        "commissionCost": 246.5,
+        "commissionCost": 309.0,
         "processingFee": 0.0,
-        "vatAmount": 2010.0,
-        "amountBeforeTax": 6303.53
+        "vatAmount": 2072.5,
+        "amountBeforeTax": 6421.03
       },
       "30+": {
-        "tours": 177,
-        "pax": 5968,
+        "tours": 180,
+        "pax": 6074,
         "revenue": 700.0,
         "vendorCost": 140.0,
         "grossMargin": 385.0,
@@ -1294,6 +1294,30 @@ const kpiTotals26 = {
         "vatAmount": 99.95,
         "amountBeforeTax": 14.32
       },
+      "48": {
+        "tours": 21,
+        "pax": 181,
+        "revenue": 1365.0,
+        "vendorCost": 360.0,
+        "grossMargin": 383.54,
+        "tourCost": 41.3,
+        "commissionCost": 252.66,
+        "processingFee": 0.0,
+        "vatAmount": 327.5,
+        "amountBeforeTax": 711.04
+      },
+      "49": {
+        "tours": 24,
+        "pax": 283,
+        "revenue": 1189.0,
+        "vendorCost": 380.0,
+        "grossMargin": 229.58,
+        "tourCost": 11.0,
+        "commissionCost": 306.62,
+        "processingFee": 0.0,
+        "vatAmount": 261.8,
+        "amountBeforeTax": 491.38
+      },
       "12": {
         "tours": 28,
         "pax": 253,
@@ -1317,6 +1341,18 @@ const kpiTotals26 = {
         "processingFee": 0.0,
         "vatAmount": 126.0,
         "amountBeforeTax": 41.9
+      },
+      "50": {
+        "tours": 3,
+        "pax": 33,
+        "revenue": 78.0,
+        "vendorCost": 70.0,
+        "grossMargin": -29.44,
+        "tourCost": 0.0,
+        "commissionCost": 21.84,
+        "processingFee": 0.0,
+        "vatAmount": 15.6,
+        "amountBeforeTax": -13.84
       }
     },
     "byMonth": {
@@ -1441,22 +1477,34 @@ const kpiTotals26 = {
         "amountBeforeTax": 6805.94
       },
       "11": {
-        "tours": 69,
-        "pax": 533,
-        "revenue": 3819.0,
-        "vendorCost": 1710.0,
-        "grossMargin": 119.16,
-        "tourCost": 556.2,
-        "commissionCost": 545.84,
+        "tours": 92,
+        "pax": 734,
+        "revenue": 5254.0,
+        "vendorCost": 2130.0,
+        "grossMargin": 495.2,
+        "tourCost": 597.5,
+        "commissionCost": 798.5,
         "processingFee": 0.0,
-        "vatAmount": 887.8,
-        "amountBeforeTax": 1006.96
+        "vatAmount": 1232.8,
+        "amountBeforeTax": 1728.0
+      },
+      "12": {
+        "tours": 25,
+        "pax": 296,
+        "revenue": 1197.0,
+        "vendorCost": 390.0,
+        "grossMargin": 207.64,
+        "tourCost": 11.0,
+        "commissionCost": 328.46,
+        "processingFee": 0.0,
+        "vatAmount": 259.9,
+        "amountBeforeTax": 467.54
       }
     },
     "byBillingMethod": {
       "POS": {
-        "tours": 4148,
-        "pax": 68119,
+        "tours": 4179,
+        "pax": 68529,
         "revenue": 5932.0,
         "vendorCost": 3170.0,
         "grossMargin": 1024.78,
@@ -1467,16 +1515,16 @@ const kpiTotals26 = {
         "amountBeforeTax": 2500.58
       },
       "CPP": {
-        "tours": 1326,
-        "pax": 6400,
-        "revenue": 211056.5,
-        "vendorCost": 87635.0,
-        "grossMargin": 14212.39,
-        "tourCost": 20762.11,
-        "commissionCost": 39246.07,
+        "tours": 1343,
+        "pax": 6487,
+        "revenue": 213688.5,
+        "vendorCost": 88445.0,
+        "grossMargin": 14796.07,
+        "tourCost": 20814.41,
+        "commissionCost": 39827.19,
         "processingFee": 0.0,
-        "vatAmount": 49080.92,
-        "amountBeforeTax": 63293.32
+        "vatAmount": 49685.82,
+        "amountBeforeTax": 64481.9
       },
       "ovca": {
         "tours": 9,
@@ -1493,8 +1541,8 @@ const kpiTotals26 = {
     },
     "byPaymentMethod": {
       "cash": {
-        "tours": 4123,
-        "pax": 68215,
+        "tours": 4154,
+        "pax": 68625,
         "revenue": 3214.0,
         "vendorCost": 1840.0,
         "grossMargin": 768.63,
@@ -1505,66 +1553,66 @@ const kpiTotals26 = {
         "amountBeforeTax": 1333.68
       },
       "bank trf": {
-        "tours": 1072,
-        "pax": 4622,
-        "revenue": 161835.5,
-        "vendorCost": 69325.0,
-        "grossMargin": -32.44,
-        "tourCost": 16475.2,
-        "commissionCost": 39146.71,
+        "tours": 1087,
+        "pax": 4705,
+        "revenue": 164247.5,
+        "vendorCost": 70005.0,
+        "grossMargin": 516.24,
+        "tourCost": 16527.5,
+        "commissionCost": 39727.83,
         "processingFee": 0.0,
-        "vatAmount": 36801.03,
-        "amountBeforeTax": 36768.59
+        "vatAmount": 37350.93,
+        "amountBeforeTax": 37867.17
       },
       "card": {
-        "tours": 287,
-        "pax": 1889,
-        "revenue": 52774.0,
-        "vendorCost": 20060.0,
-        "grossMargin": 14938.48,
+        "tours": 289,
+        "pax": 1893,
+        "revenue": 52994.0,
+        "vendorCost": 20190.0,
+        "grossMargin": 14973.48,
         "tourCost": 4406.91,
         "commissionCost": 200.46,
         "processingFee": 0.0,
-        "vatAmount": 13168.15,
-        "amountBeforeTax": 28106.63
+        "vatAmount": 13223.15,
+        "amountBeforeTax": 28196.63
       }
     },
     "byGuidePaxBand": {
       "11+": {
-        "tours": 3525,
-        "pax": 65199,
-        "revenue": 63393.5,
-        "vendorCost": 17520.0,
-        "grossMargin": 18328.02,
-        "tourCost": 1938.12,
-        "commissionCost": 11036.52,
+        "tours": 3543,
+        "pax": 65532,
+        "revenue": 64271.5,
+        "vendorCost": 17790.0,
+        "grossMargin": 18502.38,
+        "tourCost": 1942.12,
+        "commissionCost": 11278.06,
         "processingFee": 0.0,
-        "vatAmount": 14570.84,
-        "amountBeforeTax": 32898.86
+        "vatAmount": 14758.94,
+        "amountBeforeTax": 33261.32
       },
       "1-5": {
-        "tours": 1080,
-        "pax": 3356,
-        "revenue": 97725.5,
-        "vendorCost": 53265.0,
-        "grossMargin": -7153.15,
-        "tourCost": 12390.91,
-        "commissionCost": 16136.08,
+        "tours": 1103,
+        "pax": 3484,
+        "revenue": 98650.5,
+        "vendorCost": 53615.0,
+        "grossMargin": -7043.61,
+        "tourCost": 12433.71,
+        "commissionCost": 16341.24,
         "processingFee": 0.0,
-        "vatAmount": 23086.69,
-        "amountBeforeTax": 15933.51
+        "vatAmount": 23304.19,
+        "amountBeforeTax": 16260.55
       },
       "6-10": {
-        "tours": 875,
-        "pax": 6149,
-        "revenue": 56464.5,
-        "vendorCost": 20380.0,
-        "grossMargin": 4454.8,
-        "tourCost": 6553.08,
-        "commissionCost": 12214.89,
+        "tours": 882,
+        "pax": 6185,
+        "revenue": 57293.5,
+        "vendorCost": 20570.0,
+        "grossMargin": 4754.58,
+        "tourCost": 6558.58,
+        "commissionCost": 12349.31,
         "processingFee": 0.0,
-        "vatAmount": 12861.73,
-        "amountBeforeTax": 17316.53
+        "vatAmount": 13061.03,
+        "amountBeforeTax": 17815.61
       },
       "0.0": {
         "tours": 1,
@@ -1581,66 +1629,66 @@ const kpiTotals26 = {
     },
     "byPriceType": {
       "per pax": {
-        "tours": 5122,
-        "pax": 71980,
-        "revenue": 150318.0,
-        "vendorCost": 63625.0,
-        "grossMargin": -694.51,
-        "tourCost": 19732.79,
-        "commissionCost": 33582.17,
+        "tours": 5164,
+        "pax": 72434,
+        "revenue": 151650.0,
+        "vendorCost": 64125.0,
+        "grossMargin": -550.83,
+        "tourCost": 19785.09,
+        "commissionCost": 33938.29,
         "processingFee": 0.0,
-        "vatAmount": 34072.55,
-        "amountBeforeTax": 33378.04
+        "vatAmount": 34352.45,
+        "amountBeforeTax": 33801.62
       },
       "per group": {
-        "tours": 353,
-        "pax": 2700,
-        "revenue": 64621.5,
-        "vendorCost": 27060.0,
-        "grossMargin": 15880.54,
+        "tours": 359,
+        "pax": 2743,
+        "revenue": 65921.5,
+        "vendorCost": 27370.0,
+        "grossMargin": 16320.54,
         "tourCost": 139.97,
-        "commissionCost": 5755.32,
+        "commissionCost": 5980.32,
         "processingFee": 0.0,
-        "vatAmount": 15785.67,
-        "amountBeforeTax": 31666.21
+        "vatAmount": 16110.67,
+        "amountBeforeTax": 32431.21
       }
     },
     "byTourType": {
       "war": {
-        "tours": 376,
-        "pax": 1322,
-        "revenue": 49986.0,
-        "vendorCost": 20920.0,
-        "grossMargin": 7342.83,
+        "tours": 381,
+        "pax": 1340,
+        "revenue": 50680.0,
+        "vendorCost": 21180.0,
+        "grossMargin": 7459.81,
         "tourCost": 80.0,
-        "commissionCost": 10429.77,
+        "commissionCost": 10604.49,
         "processingFee": 0.0,
-        "vatAmount": 11213.4,
-        "amountBeforeTax": 18556.23
+        "vatAmount": 11355.7,
+        "amountBeforeTax": 18815.51
       },
       "best": {
-        "tours": 448,
-        "pax": 2072,
-        "revenue": 41450.0,
-        "vendorCost": 28320.0,
-        "grossMargin": -8031.58,
-        "tourCost": 698.88,
-        "commissionCost": 10893.2,
+        "tours": 453,
+        "pax": 2096,
+        "revenue": 41930.0,
+        "vendorCost": 28560.0,
+        "grossMargin": -8043.58,
+        "tourCost": 710.88,
+        "commissionCost": 11027.2,
         "processingFee": 0.0,
-        "vatAmount": 9569.5,
-        "amountBeforeTax": 1537.92
+        "vatAmount": 9675.5,
+        "amountBeforeTax": 1631.92
       },
       "food": {
-        "tours": 175,
-        "pax": 546,
-        "revenue": 45916.0,
+        "tours": 176,
+        "pax": 548,
+        "revenue": 46074.0,
         "vendorCost": 12305.0,
-        "grossMargin": -4134.55,
-        "tourCost": 15785.3,
-        "commissionCost": 11912.1,
+        "grossMargin": -4095.85,
+        "tourCost": 15825.6,
+        "commissionCost": 11959.5,
         "processingFee": 0.0,
-        "vatAmount": 10048.15,
-        "amountBeforeTax": 5913.6
+        "vatAmount": 10079.75,
+        "amountBeforeTax": 5983.9
       },
       "food PR": {
         "tours": 36,
@@ -1655,16 +1703,16 @@ const kpiTotals26 = {
         "amountBeforeTax": 8404.94
       },
       "old": {
-        "tours": 233,
-        "pax": 1862,
-        "revenue": 38924.0,
+        "tours": 234,
+        "pax": 1869,
+        "revenue": 39174.0,
         "vendorCost": 16200.0,
-        "grossMargin": 9445.38,
+        "grossMargin": 9632.88,
         "tourCost": 0.0,
         "commissionCost": 3812.32,
         "processingFee": 0.0,
-        "vatAmount": 9346.3,
-        "amountBeforeTax": 18791.68
+        "vatAmount": 9408.8,
+        "amountBeforeTax": 19041.68
       },
       "war PR": {
         "tours": 11,
@@ -1679,16 +1727,16 @@ const kpiTotals26 = {
         "amountBeforeTax": 2850.0
       },
       "big": {
-        "tours": 112,
-        "pax": 635,
-        "revenue": 22627.5,
-        "vendorCost": 10310.0,
-        "grossMargin": 4557.65,
+        "tours": 117,
+        "pax": 671,
+        "revenue": 23677.5,
+        "vendorCost": 10620.0,
+        "grossMargin": 4810.15,
         "tourCost": 139.97,
-        "commissionCost": 1993.0,
+        "commissionCost": 2218.0,
         "processingFee": 0.0,
-        "vatAmount": 5626.88,
-        "amountBeforeTax": 10184.53
+        "vatAmount": 5889.38,
+        "amountBeforeTax": 10699.53
       }
     }
   }
@@ -8822,21 +8870,25 @@ const guideStats26 = [
     "stats": {
       "eng": {
         "free": {
-          "tours": 85,
+          "tours": 86,
           "pax": 1498
         },
         "paid": {
-          "tours": 29,
-          "pax": 359
+          "tours": 31,
+          "pax": 373
         },
         "byType": {
           "war": {
-            "tours": 28,
-            "pax": 355
+            "tours": 29,
+            "pax": 362
           },
           "best": {
             "tours": 1,
             "pax": 4
+          },
+          "old": {
+            "tours": 1,
+            "pax": 7
           }
         },
         "byMonth": {
@@ -8946,8 +8998,19 @@ const guideStats26 = [
               "pax": 0
             },
             "paid": {
+              "tours": 2,
+              "pax": 7
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
               "tours": 1,
               "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 7
             }
           }
         },
@@ -9771,6 +9834,26 @@ const guideStats26 = [
               "tours": 1,
               "pax": 0
             }
+          },
+          "11-29": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 7
+            }
+          },
+          "12-4": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 7
+            }
           }
         },
         "byMonthType": {
@@ -9830,6 +9913,16 @@ const guideStats26 = [
             "war": {
               "tours": 1,
               "pax": 0
+            },
+            "old": {
+              "tours": 1,
+              "pax": 7
+            }
+          },
+          "12": {
+            "war": {
+              "tours": 1,
+              "pax": 7
             }
           }
         },
@@ -10000,6 +10093,18 @@ const guideStats26 = [
             "war": {
               "tours": 1,
               "pax": 0
+            }
+          },
+          "11-29": {
+            "old": {
+              "tours": 1,
+              "pax": 7
+            }
+          },
+          "12-4": {
+            "war": {
+              "tours": 1,
+              "pax": 7
             }
           }
         }
@@ -10036,21 +10141,25 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 85,
+          "tours": 86,
           "pax": 1498
         },
         "paid": {
-          "tours": 29,
-          "pax": 359
+          "tours": 31,
+          "pax": 373
         },
         "byType": {
           "war": {
-            "tours": 28,
-            "pax": 355
+            "tours": 29,
+            "pax": 362
           },
           "best": {
             "tours": 1,
             "pax": 4
+          },
+          "old": {
+            "tours": 1,
+            "pax": 7
           }
         },
         "byMonth": {
@@ -10160,8 +10269,19 @@ const guideStats26 = [
               "pax": 0
             },
             "paid": {
+              "tours": 2,
+              "pax": 7
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
               "tours": 1,
               "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 7
             }
           }
         },
@@ -10985,6 +11105,26 @@ const guideStats26 = [
               "tours": 1,
               "pax": 0
             }
+          },
+          "11-29": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 7
+            }
+          },
+          "12-4": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 7
+            }
           }
         },
         "byMonthType": {
@@ -11044,6 +11184,16 @@ const guideStats26 = [
             "war": {
               "tours": 1,
               "pax": 0
+            },
+            "old": {
+              "tours": 1,
+              "pax": 7
+            }
+          },
+          "12": {
+            "war": {
+              "tours": 1,
+              "pax": 7
             }
           }
         },
@@ -11215,43 +11365,55 @@ const guideStats26 = [
               "tours": 1,
               "pax": 0
             }
+          },
+          "11-29": {
+            "old": {
+              "tours": 1,
+              "pax": 7
+            }
+          },
+          "12-4": {
+            "war": {
+              "tours": 1,
+              "pax": 7
+            }
           }
         }
       }
     },
     "mgmt": {
-      "revenue": 5313.0,
+      "revenue": 5602.0,
       "vendorCost": 60.0,
-      "grossMargin": 2703.97,
+      "grossMargin": 2911.75,
       "tourCost": 1.0,
-      "commissionCost": 1401.18,
+      "commissionCost": 1412.1,
       "processingFee": 0.0,
-      "vatAmount": 1146.85,
-      "amountBeforeTax": 3850.82,
+      "vatAmount": 1217.15,
+      "amountBeforeTax": 4128.9,
       "byChannel": {
         "web": {
-          "tours": 87,
-          "pax": 1563,
-          "revenue": 140.0,
+          "tours": 89,
+          "pax": 1585,
+          "revenue": 390.0,
           "vendorCost": 0.0,
-          "grossMargin": 105.0,
+          "grossMargin": 292.5,
           "tourCost": 0.0,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 35.0,
-          "amountBeforeTax": 140.0
+          "vatAmount": 97.5,
+          "amountBeforeTax": 390.0
         },
         "OTA": {
-          "tours": 26,
-          "pax": 129,
-          "revenue": 4993.0,
+          "tours": 27,
+          "pax": 130,
+          "revenue": 5032.0,
           "vendorCost": 60.0,
-          "grossMargin": 2463.97,
+          "grossMargin": 2484.25,
           "tourCost": 1.0,
-          "commissionCost": 1401.18,
+          "commissionCost": 1412.1,
           "processingFee": 0.0,
-          "vatAmount": 1066.85,
-          "amountBeforeTax": 3530.82
+          "vatAmount": 1074.65,
+          "amountBeforeTax": 3558.9
         },
         "free": {
           "tours": 1,
@@ -11268,28 +11430,28 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 87,
-          "pax": 1563,
-          "revenue": 140.0,
+          "tours": 89,
+          "pax": 1585,
+          "revenue": 390.0,
           "vendorCost": 0.0,
-          "grossMargin": 105.0,
+          "grossMargin": 292.5,
           "tourCost": 0.0,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 35.0,
-          "amountBeforeTax": 140.0
+          "vatAmount": 97.5,
+          "amountBeforeTax": 390.0
         },
         "Viator": {
-          "tours": 16,
-          "pax": 86,
-          "revenue": 3316.0,
+          "tours": 17,
+          "pax": 87,
+          "revenue": 3355.0,
           "vendorCost": 60.0,
-          "grossMargin": 1662.52,
+          "grossMargin": 1682.8,
           "tourCost": 1.0,
-          "commissionCost": 929.28,
+          "commissionCost": 940.2,
           "processingFee": 0.0,
-          "vatAmount": 663.2,
-          "amountBeforeTax": 2325.72
+          "vatAmount": 671.0,
+          "amountBeforeTax": 2353.8
         },
         "GYG": {
           "tours": 8,
@@ -11342,16 +11504,16 @@ const guideStats26 = [
           "amountBeforeTax": 775.92
         },
         "Fri": {
-          "tours": 17,
-          "pax": 269,
-          "revenue": 811.0,
+          "tours": 19,
+          "pax": 285,
+          "revenue": 850.0,
           "vendorCost": 0.0,
-          "grossMargin": 407.79,
+          "grossMargin": 428.07,
           "tourCost": 0.0,
-          "commissionCost": 216.06,
+          "commissionCost": 226.98,
           "processingFee": 0.0,
-          "vatAmount": 187.15,
-          "amountBeforeTax": 594.94
+          "vatAmount": 194.95,
+          "amountBeforeTax": 623.02
         },
         "Mon": {
           "tours": 20,
@@ -11366,16 +11528,16 @@ const guideStats26 = [
           "amountBeforeTax": 936.58
         },
         "Sun": {
-          "tours": 8,
-          "pax": 109,
-          "revenue": 195.0,
+          "tours": 9,
+          "pax": 116,
+          "revenue": 445.0,
           "vendorCost": 0.0,
-          "grossMargin": 93.21,
+          "grossMargin": 280.71,
           "tourCost": 0.0,
           "commissionCost": 56.94,
           "processingFee": 0.0,
-          "vatAmount": 44.85,
-          "amountBeforeTax": 138.06
+          "vatAmount": 107.35,
+          "amountBeforeTax": 388.06
         },
         "Sat": {
           "tours": 18,
@@ -11428,20 +11590,20 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "15": {
-          "tours": 28,
-          "pax": 137,
-          "revenue": 5273.0,
+          "tours": 29,
+          "pax": 138,
+          "revenue": 5312.0,
           "vendorCost": 60.0,
-          "grossMargin": 2684.97,
+          "grossMargin": 2705.25,
           "tourCost": 0.0,
-          "commissionCost": 1389.18,
+          "commissionCost": 1400.1,
           "processingFee": 0.0,
-          "vatAmount": 1138.85,
-          "amountBeforeTax": 3823.82
+          "vatAmount": 1146.65,
+          "amountBeforeTax": 3851.9
         },
         "10": {
-          "tours": 43,
-          "pax": 704,
+          "tours": 44,
+          "pax": 719,
           "revenue": 40.0,
           "vendorCost": 0.0,
           "grossMargin": 19.0,
@@ -11452,16 +11614,16 @@ const guideStats26 = [
           "amountBeforeTax": 27.0
         },
         "17": {
-          "tours": 7,
-          "pax": 119,
-          "revenue": 0.0,
+          "tours": 8,
+          "pax": 126,
+          "revenue": 250.0,
           "vendorCost": 0.0,
-          "grossMargin": 0.0,
+          "grossMargin": 187.5,
           "tourCost": 0.0,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
+          "vatAmount": 62.5,
+          "amountBeforeTax": 250.0
         }
       },
       "bySeason": {
@@ -11478,16 +11640,16 @@ const guideStats26 = [
           "amountBeforeTax": 56.16
         },
         "shoulder": {
-          "tours": 24,
-          "pax": 337,
-          "revenue": 1583.0,
+          "tours": 27,
+          "pax": 360,
+          "revenue": 1872.0,
           "vendorCost": 60.0,
-          "grossMargin": 778.98,
+          "grossMargin": 986.76,
           "tourCost": 0.0,
-          "commissionCost": 408.72,
+          "commissionCost": 419.64,
           "processingFee": 0.0,
-          "vatAmount": 335.3,
-          "amountBeforeTax": 1114.28
+          "vatAmount": 405.6,
+          "amountBeforeTax": 1392.36
         },
         "high": {
           "tours": 85,
@@ -11504,32 +11666,32 @@ const guideStats26 = [
       },
       "byPaxBand": {
         "5-10": {
-          "tours": 29,
-          "pax": 208,
-          "revenue": 3768.0,
+          "tours": 30,
+          "pax": 215,
+          "revenue": 4018.0,
           "vendorCost": 0.0,
-          "grossMargin": 1951.23,
+          "grossMargin": 2138.73,
           "tourCost": 0.0,
           "commissionCost": 1005.42,
           "processingFee": 0.0,
-          "vatAmount": 811.35,
-          "amountBeforeTax": 2762.58
+          "vatAmount": 873.85,
+          "amountBeforeTax": 3012.58
         },
         "1-4": {
-          "tours": 15,
-          "pax": 35,
-          "revenue": 1116.0,
+          "tours": 16,
+          "pax": 36,
+          "revenue": 1155.0,
           "vendorCost": 60.0,
-          "grossMargin": 529.66,
+          "grossMargin": 549.94,
           "tourCost": 1.0,
-          "commissionCost": 275.64,
+          "commissionCost": 286.56,
           "processingFee": 0.0,
-          "vatAmount": 249.7,
-          "amountBeforeTax": 779.36
+          "vatAmount": 257.5,
+          "amountBeforeTax": 807.44
         },
         "11-20": {
-          "tours": 43,
-          "pax": 671,
+          "tours": 44,
+          "pax": 686,
           "revenue": 429.0,
           "vendorCost": 0.0,
           "grossMargin": 223.08,
@@ -11912,6 +12074,30 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 17.5,
           "amountBeforeTax": 70.0
+        },
+        "48": {
+          "tours": 1,
+          "pax": 7,
+          "revenue": 250.0,
+          "vendorCost": 0.0,
+          "grossMargin": 187.5,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 62.5,
+          "amountBeforeTax": 250.0
+        },
+        "49": {
+          "tours": 2,
+          "pax": 16,
+          "revenue": 39.0,
+          "vendorCost": 0.0,
+          "grossMargin": 20.28,
+          "tourCost": 0.0,
+          "commissionCost": 10.92,
+          "processingFee": 0.0,
+          "vatAmount": 7.8,
+          "amountBeforeTax": 28.08
         }
       },
       "byMonth": {
@@ -12024,22 +12210,34 @@ const guideStats26 = [
           "amountBeforeTax": 653.5
         },
         "11": {
-          "tours": 1,
-          "pax": 2,
-          "revenue": 70.0,
+          "tours": 2,
+          "pax": 9,
+          "revenue": 320.0,
           "vendorCost": 0.0,
-          "grossMargin": 52.5,
+          "grossMargin": 240.0,
           "tourCost": 0.0,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 17.5,
-          "amountBeforeTax": 70.0
+          "vatAmount": 80.0,
+          "amountBeforeTax": 320.0
+        },
+        "12": {
+          "tours": 2,
+          "pax": 16,
+          "revenue": 39.0,
+          "vendorCost": 0.0,
+          "grossMargin": 20.28,
+          "tourCost": 0.0,
+          "commissionCost": 10.92,
+          "processingFee": 0.0,
+          "vatAmount": 7.8,
+          "amountBeforeTax": 28.08
         }
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 86,
-          "pax": 1565,
+          "tours": 87,
+          "pax": 1580,
           "revenue": 180.0,
           "vendorCost": 0.0,
           "grossMargin": 135.0,
@@ -12050,22 +12248,22 @@ const guideStats26 = [
           "amountBeforeTax": 180.0
         },
         "CPP": {
-          "tours": 28,
-          "pax": 133,
-          "revenue": 5133.0,
+          "tours": 30,
+          "pax": 141,
+          "revenue": 5422.0,
           "vendorCost": 60.0,
-          "grossMargin": 2568.97,
+          "grossMargin": 2776.75,
           "tourCost": 1.0,
-          "commissionCost": 1401.18,
+          "commissionCost": 1412.1,
           "processingFee": 0.0,
-          "vatAmount": 1101.85,
-          "amountBeforeTax": 3670.82
+          "vatAmount": 1172.15,
+          "amountBeforeTax": 3948.9
         }
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 85,
-          "pax": 1559,
+          "tours": 86,
+          "pax": 1574,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -12076,16 +12274,16 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "bank trf": {
-          "tours": 25,
-          "pax": 127,
-          "revenue": 4915.0,
+          "tours": 27,
+          "pax": 135,
+          "revenue": 5204.0,
           "vendorCost": 0.0,
-          "grossMargin": 2483.41,
+          "grossMargin": 2691.19,
           "tourCost": 1.0,
-          "commissionCost": 1379.34,
+          "commissionCost": 1390.26,
           "processingFee": 0.0,
-          "vatAmount": 1051.25,
-          "amountBeforeTax": 3534.66
+          "vatAmount": 1121.55,
+          "amountBeforeTax": 3812.74
         },
         "card": {
           "tours": 4,
@@ -12102,20 +12300,20 @@ const guideStats26 = [
       },
       "byGuidePaxBand": {
         "6-10": {
-          "tours": 20,
-          "pax": 114,
-          "revenue": 1264.0,
+          "tours": 22,
+          "pax": 122,
+          "revenue": 1553.0,
           "vendorCost": 60.0,
-          "grossMargin": 627.48,
+          "grossMargin": 835.26,
           "tourCost": 0.0,
-          "commissionCost": 291.72,
+          "commissionCost": 302.64,
           "processingFee": 0.0,
-          "vatAmount": 284.8,
-          "amountBeforeTax": 912.28
+          "vatAmount": 355.1,
+          "amountBeforeTax": 1190.36
         },
         "1-5": {
-          "tours": 11,
-          "pax": 79,
+          "tours": 12,
+          "pax": 94,
           "revenue": 266.0,
           "vendorCost": 0.0,
           "grossMargin": 147.16,
@@ -12140,30 +12338,42 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 114,
-          "pax": 1698,
-          "revenue": 5313.0,
+          "tours": 116,
+          "pax": 1714,
+          "revenue": 5352.0,
           "vendorCost": 60.0,
-          "grossMargin": 2703.97,
+          "grossMargin": 2724.25,
           "tourCost": 1.0,
-          "commissionCost": 1401.18,
+          "commissionCost": 1412.1,
           "processingFee": 0.0,
-          "vatAmount": 1146.85,
-          "amountBeforeTax": 3850.82
+          "vatAmount": 1154.65,
+          "amountBeforeTax": 3878.9
+        },
+        "per group": {
+          "tours": 1,
+          "pax": 7,
+          "revenue": 250.0,
+          "vendorCost": 0.0,
+          "grossMargin": 187.5,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 62.5,
+          "amountBeforeTax": 250.0
         }
       },
       "byTourType": {
         "war": {
-          "tours": 28,
-          "pax": 137,
-          "revenue": 5273.0,
+          "tours": 29,
+          "pax": 138,
+          "revenue": 5312.0,
           "vendorCost": 60.0,
-          "grossMargin": 2684.97,
+          "grossMargin": 2705.25,
           "tourCost": 0.0,
-          "commissionCost": 1389.18,
+          "commissionCost": 1400.1,
           "processingFee": 0.0,
-          "vatAmount": 1138.85,
-          "amountBeforeTax": 3823.82
+          "vatAmount": 1146.65,
+          "amountBeforeTax": 3851.9
         },
         "best": {
           "tours": 1,
@@ -12176,6 +12386,18 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 8.0,
           "amountBeforeTax": 27.0
+        },
+        "old": {
+          "tours": 1,
+          "pax": 7,
+          "revenue": 250.0,
+          "vendorCost": 0.0,
+          "grossMargin": 187.5,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 62.5,
+          "amountBeforeTax": 250.0
         }
       }
     }
@@ -15722,17 +15944,17 @@ const guideStats26 = [
     "stats": {
       "eng": {
         "free": {
-          "tours": 108,
+          "tours": 110,
           "pax": 1460
         },
         "paid": {
-          "tours": 100,
-          "pax": 744
+          "tours": 102,
+          "pax": 771
         },
         "byType": {
           "war": {
-            "tours": 44,
-            "pax": 367
+            "tours": 46,
+            "pax": 394
           },
           "food": {
             "tours": 19,
@@ -15869,12 +16091,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 4,
+              "tours": 5,
               "pax": 0
             },
             "paid": {
               "tours": 2,
               "pax": 12
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 2,
+              "pax": 27
             }
           }
         },
@@ -17268,6 +17501,36 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-23": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 16
+            }
+          },
+          "12-7": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 11
+            }
           }
         },
         "byMonthType": {
@@ -17437,6 +17700,12 @@ const guideStats26 = [
             "war": {
               "tours": 2,
               "pax": 12
+            }
+          },
+          "12": {
+            "war": {
+              "tours": 2,
+              "pax": 27
             }
           }
         },
@@ -18010,12 +18279,24 @@ const guideStats26 = [
               "tours": 1,
               "pax": 7
             }
+          },
+          "12-6": {
+            "war": {
+              "tours": 1,
+              "pax": 16
+            }
+          },
+          "12-7": {
+            "war": {
+              "tours": 1,
+              "pax": 11
+            }
           }
         }
       },
       "esp": {
         "free": {
-          "tours": 0,
+          "tours": 1,
           "pax": 0
         },
         "paid": {
@@ -18023,8 +18304,31 @@ const guideStats26 = [
           "pax": 0
         },
         "byType": {},
-        "byMonth": {},
-        "byDay": {},
+        "byMonth": {
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          }
+        },
+        "byDay": {
+          "12-7": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          }
+        },
         "byMonthType": {},
         "byDayType": {}
       },
@@ -18087,17 +18391,17 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 108,
+          "tours": 111,
           "pax": 1460
         },
         "paid": {
-          "tours": 101,
-          "pax": 761
+          "tours": 103,
+          "pax": 788
         },
         "byType": {
           "war": {
-            "tours": 44,
-            "pax": 367
+            "tours": 46,
+            "pax": 394
           },
           "food": {
             "tours": 19,
@@ -18234,12 +18538,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 4,
+              "tours": 5,
               "pax": 0
             },
             "paid": {
               "tours": 2,
               "pax": 12
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 2,
+              "pax": 27
             }
           }
         },
@@ -19633,6 +19948,36 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-23": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 16
+            }
+          },
+          "12-7": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 11
+            }
           }
         },
         "byMonthType": {
@@ -19802,6 +20147,12 @@ const guideStats26 = [
             "war": {
               "tours": 2,
               "pax": 12
+            }
+          },
+          "12": {
+            "war": {
+              "tours": 2,
+              "pax": 27
             }
           }
         },
@@ -20379,23 +20730,35 @@ const guideStats26 = [
               "tours": 1,
               "pax": 7
             }
+          },
+          "12-6": {
+            "war": {
+              "tours": 1,
+              "pax": 16
+            }
+          },
+          "12-7": {
+            "war": {
+              "tours": 1,
+              "pax": 11
+            }
           }
         }
       }
     },
     "mgmt": {
-      "revenue": 15798.0,
-      "vendorCost": 6240.0,
-      "grossMargin": 1103.81,
+      "revenue": 16266.0,
+      "vendorCost": 6380.0,
+      "grossMargin": 1207.17,
       "tourCost": 1217.32,
-      "commissionCost": 3740.42,
+      "commissionCost": 3871.46,
       "processingFee": 0.0,
-      "vatAmount": 3376.45,
-      "amountBeforeTax": 4480.26,
+      "vatAmount": 3470.05,
+      "amountBeforeTax": 4677.22,
       "byChannel": {
         "web": {
-          "tours": 120,
-          "pax": 1647,
+          "tours": 123,
+          "pax": 1653,
           "revenue": 1450.0,
           "vendorCost": 740.0,
           "grossMargin": 322.5,
@@ -20406,16 +20769,16 @@ const guideStats26 = [
           "amountBeforeTax": 590.0
         },
         "OTA": {
-          "tours": 82,
-          "pax": 349,
-          "revenue": 13212.0,
-          "vendorCost": 5080.0,
-          "grossMargin": 421.81,
+          "tours": 84,
+          "pax": 361,
+          "revenue": 13680.0,
+          "vendorCost": 5220.0,
+          "grossMargin": 525.17,
           "tourCost": 1144.82,
-          "commissionCost": 3740.42,
+          "commissionCost": 3871.46,
           "processingFee": 0.0,
-          "vatAmount": 2824.95,
-          "amountBeforeTax": 3246.76
+          "vatAmount": 2918.55,
+          "amountBeforeTax": 3443.72
         },
         "free": {
           "tours": 1,
@@ -20444,8 +20807,8 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 119,
-          "pax": 1612,
+          "tours": 122,
+          "pax": 1618,
           "revenue": 1450.0,
           "vendorCost": 740.0,
           "grossMargin": 322.5,
@@ -20468,16 +20831,16 @@ const guideStats26 = [
           "amountBeforeTax": 531.48
         },
         "Viator": {
-          "tours": 46,
-          "pax": 221,
-          "revenue": 8361.0,
-          "vendorCost": 2870.0,
-          "grossMargin": 758.38,
+          "tours": 48,
+          "pax": 233,
+          "revenue": 8829.0,
+          "vendorCost": 3010.0,
+          "grossMargin": 861.74,
           "tourCost": 647.5,
-          "commissionCost": 2412.92,
+          "commissionCost": 2543.96,
           "processingFee": 0.0,
-          "vatAmount": 1672.2,
-          "amountBeforeTax": 2430.58
+          "vatAmount": 1765.8,
+          "amountBeforeTax": 2627.54
         },
         "Musement": {
           "tours": 1,
@@ -20626,16 +20989,16 @@ const guideStats26 = [
           "amountBeforeTax": 527.02
         },
         "Sun": {
-          "tours": 21,
-          "pax": 257,
-          "revenue": 875.0,
-          "vendorCost": 310.0,
-          "grossMargin": 154.44,
+          "tours": 23,
+          "pax": 267,
+          "revenue": 1265.0,
+          "vendorCost": 380.0,
+          "grossMargin": 287.24,
           "tourCost": 35.0,
-          "commissionCost": 162.66,
+          "commissionCost": 271.86,
           "processingFee": 0.0,
-          "vatAmount": 212.9,
-          "amountBeforeTax": 367.34
+          "vatAmount": 290.9,
+          "amountBeforeTax": 578.14
         },
         "Thu": {
           "tours": 30,
@@ -20662,16 +21025,16 @@ const guideStats26 = [
           "amountBeforeTax": 750.92
         },
         "Mon": {
-          "tours": 34,
-          "pax": 382,
-          "revenue": 3022.0,
-          "vendorCost": 940.0,
-          "grossMargin": 533.96,
+          "tours": 37,
+          "pax": 390,
+          "revenue": 3100.0,
+          "vendorCost": 1010.0,
+          "grossMargin": 504.52,
           "tourCost": 230.5,
-          "commissionCost": 642.54,
+          "commissionCost": 664.38,
           "processingFee": 0.0,
-          "vatAmount": 675.0,
-          "amountBeforeTax": 1208.96
+          "vatAmount": 690.6,
+          "amountBeforeTax": 1195.12
         }
       },
       "byTime": {
@@ -20688,20 +21051,20 @@ const guideStats26 = [
           "amountBeforeTax": 241.7
         },
         "15": {
-          "tours": 43,
-          "pax": 162,
-          "revenue": 6373.0,
-          "vendorCost": 2710.0,
-          "grossMargin": 673.16,
+          "tours": 45,
+          "pax": 174,
+          "revenue": 6841.0,
+          "vendorCost": 2850.0,
+          "grossMargin": 776.52,
           "tourCost": 0.0,
-          "commissionCost": 1632.54,
+          "commissionCost": 1763.58,
           "processingFee": 0.0,
-          "vatAmount": 1357.3,
-          "amountBeforeTax": 2030.46
+          "vatAmount": 1450.9,
+          "amountBeforeTax": 2227.42
         },
         "10": {
-          "tours": 86,
-          "pax": 701,
+          "tours": 89,
+          "pax": 707,
           "revenue": 7596.0,
           "vendorCost": 2800.0,
           "grossMargin": 14.95,
@@ -20810,16 +21173,16 @@ const guideStats26 = [
           "amountBeforeTax": 14.94
         },
         "shoulder": {
-          "tours": 66,
-          "pax": 581,
-          "revenue": 5069.0,
-          "vendorCost": 2220.0,
-          "grossMargin": 299.98,
+          "tours": 71,
+          "pax": 599,
+          "revenue": 5537.0,
+          "vendorCost": 2360.0,
+          "grossMargin": 403.34,
           "tourCost": 311.68,
-          "commissionCost": 1051.44,
+          "commissionCost": 1182.48,
           "processingFee": 0.0,
-          "vatAmount": 1065.9,
-          "amountBeforeTax": 1365.88
+          "vatAmount": 1159.5,
+          "amountBeforeTax": 1562.84
         },
         "high": {
           "tours": 114,
@@ -20836,28 +21199,28 @@ const guideStats26 = [
       },
       "byPaxBand": {
         "5-10": {
-          "tours": 67,
-          "pax": 499,
-          "revenue": 4778.0,
-          "vendorCost": 1610.0,
-          "grossMargin": 745.53,
+          "tours": 69,
+          "pax": 515,
+          "revenue": 5168.0,
+          "vendorCost": 1680.0,
+          "grossMargin": 878.33,
           "tourCost": 123.0,
-          "commissionCost": 1299.62,
+          "commissionCost": 1408.82,
           "processingFee": 0.0,
-          "vatAmount": 999.85,
-          "amountBeforeTax": 1745.38
+          "vatAmount": 1077.85,
+          "amountBeforeTax": 1956.18
         },
         "1-4": {
-          "tours": 75,
-          "pax": 213,
-          "revenue": 8776.0,
-          "vendorCost": 4070.0,
-          "grossMargin": -434.7,
+          "tours": 76,
+          "pax": 215,
+          "revenue": 8854.0,
+          "vendorCost": 4140.0,
+          "grossMargin": -464.14,
           "tourCost": 1080.82,
-          "commissionCost": 2104.08,
+          "commissionCost": 2125.92,
           "processingFee": 0.0,
-          "vatAmount": 1955.8,
-          "amountBeforeTax": 1521.1
+          "vatAmount": 1971.4,
+          "amountBeforeTax": 1507.26
         },
         "21-30": {
           "tours": 19,
@@ -21376,6 +21739,42 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 31.2,
           "amountBeforeTax": 52.32
+        },
+        "48": {
+          "tours": 1,
+          "pax": 6,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
+        },
+        "49": {
+          "tours": 2,
+          "pax": 10,
+          "revenue": 390.0,
+          "vendorCost": 70.0,
+          "grossMargin": 132.8,
+          "tourCost": 0.0,
+          "commissionCost": 109.2,
+          "processingFee": 0.0,
+          "vatAmount": 78.0,
+          "amountBeforeTax": 210.8
+        },
+        "50": {
+          "tours": 2,
+          "pax": 2,
+          "revenue": 78.0,
+          "vendorCost": 70.0,
+          "grossMargin": -29.44,
+          "tourCost": 0.0,
+          "commissionCost": 21.84,
+          "processingFee": 0.0,
+          "vatAmount": 15.6,
+          "amountBeforeTax": -13.84
         }
       },
       "byMonth": {
@@ -21500,8 +21899,8 @@ const guideStats26 = [
           "amountBeforeTax": 404.68
         },
         "11": {
-          "tours": 6,
-          "pax": 33,
+          "tours": 7,
+          "pax": 39,
           "revenue": 191.0,
           "vendorCost": 120.0,
           "grossMargin": -12.63,
@@ -21510,12 +21909,24 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 39.95,
           "amountBeforeTax": 27.32
+        },
+        "12": {
+          "tours": 4,
+          "pax": 12,
+          "revenue": 468.0,
+          "vendorCost": 140.0,
+          "grossMargin": 103.36,
+          "tourCost": 0.0,
+          "commissionCost": 131.04,
+          "processingFee": 0.0,
+          "vatAmount": 93.6,
+          "amountBeforeTax": 196.96
         }
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 109,
-          "pax": 1517,
+          "tours": 112,
+          "pax": 1523,
           "revenue": 200.0,
           "vendorCost": 60.0,
           "grossMargin": 90.0,
@@ -21526,16 +21937,16 @@ const guideStats26 = [
           "amountBeforeTax": 140.0
         },
         "CPP": {
-          "tours": 98,
-          "pax": 454,
-          "revenue": 15398.0,
-          "vendorCost": 6060.0,
-          "grossMargin": 933.81,
+          "tours": 100,
+          "pax": 466,
+          "revenue": 15866.0,
+          "vendorCost": 6200.0,
+          "grossMargin": 1037.17,
           "tourCost": 1217.32,
-          "commissionCost": 3740.42,
+          "commissionCost": 3871.46,
           "processingFee": 0.0,
-          "vatAmount": 3326.45,
-          "amountBeforeTax": 4260.26
+          "vatAmount": 3420.05,
+          "amountBeforeTax": 4457.22
         },
         "ovca": {
           "tours": 2,
@@ -21552,8 +21963,8 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 111,
-          "pax": 1567,
+          "tours": 114,
+          "pax": 1573,
           "revenue": 400.0,
           "vendorCost": 180.0,
           "grossMargin": 170.0,
@@ -21564,16 +21975,16 @@ const guideStats26 = [
           "amountBeforeTax": 220.0
         },
         "bank trf": {
-          "tours": 83,
-          "pax": 356,
-          "revenue": 13533.0,
-          "vendorCost": 5140.0,
-          "grossMargin": 536.53,
+          "tours": 85,
+          "pax": 368,
+          "revenue": 14001.0,
+          "vendorCost": 5280.0,
+          "grossMargin": 639.89,
           "tourCost": 1144.82,
-          "commissionCost": 3729.5,
+          "commissionCost": 3860.54,
           "processingFee": 0.0,
-          "vatAmount": 2862.15,
-          "amountBeforeTax": 3398.68
+          "vatAmount": 2955.75,
+          "amountBeforeTax": 3595.64
         },
         "card": {
           "tours": 15,
@@ -21602,8 +22013,8 @@ const guideStats26 = [
           "amountBeforeTax": 1192.76
         },
         "1-5": {
-          "tours": 61,
-          "pax": 202,
+          "tours": 64,
+          "pax": 208,
           "revenue": 6233.0,
           "vendorCost": 2820.0,
           "grossMargin": -418.1,
@@ -21614,16 +22025,16 @@ const guideStats26 = [
           "amountBeforeTax": 997.9
         },
         "11+": {
-          "tours": 94,
-          "pax": 1473,
-          "revenue": 5245.0,
-          "vendorCost": 1710.0,
-          "grossMargin": 1209.75,
+          "tours": 96,
+          "pax": 1485,
+          "revenue": 5713.0,
+          "vendorCost": 1850.0,
+          "grossMargin": 1313.11,
           "tourCost": 35.5,
-          "commissionCost": 1209.9,
+          "commissionCost": 1340.94,
           "processingFee": 0.0,
-          "vatAmount": 1079.85,
-          "amountBeforeTax": 2289.6
+          "vatAmount": 1173.45,
+          "amountBeforeTax": 2486.56
         },
         "0.0": {
           "tours": 1,
@@ -21640,16 +22051,16 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 196,
-          "pax": 1882,
-          "revenue": 13688.0,
-          "vendorCost": 5450.0,
-          "grossMargin": 365.06,
+          "tours": 201,
+          "pax": 1900,
+          "revenue": 14156.0,
+          "vendorCost": 5590.0,
+          "grossMargin": 468.42,
           "tourCost": 1217.32,
-          "commissionCost": 3705.42,
+          "commissionCost": 3836.46,
           "processingFee": 0.0,
-          "vatAmount": 2950.2,
-          "amountBeforeTax": 3315.26
+          "vatAmount": 3043.8,
+          "amountBeforeTax": 3512.22
         },
         "per group": {
           "tours": 12,
@@ -21666,16 +22077,16 @@ const guideStats26 = [
       },
       "byTourType": {
         "war": {
-          "tours": 44,
-          "pax": 168,
-          "revenue": 6524.0,
-          "vendorCost": 2770.0,
-          "grossMargin": 645.68,
+          "tours": 46,
+          "pax": 180,
+          "revenue": 6992.0,
+          "vendorCost": 2910.0,
+          "grossMargin": 749.04,
           "tourCost": 0.0,
-          "commissionCost": 1730.82,
+          "commissionCost": 1861.86,
           "processingFee": 0.0,
-          "vatAmount": 1377.5,
-          "amountBeforeTax": 2023.18
+          "vatAmount": 1471.1,
+          "amountBeforeTax": 2220.14
         },
         "food": {
           "tours": 19,
@@ -21746,17 +22157,17 @@ const guideStats26 = [
     "stats": {
       "eng": {
         "free": {
-          "tours": 120,
-          "pax": 1625
+          "tours": 125,
+          "pax": 1630
         },
         "paid": {
-          "tours": 156,
-          "pax": 1192
+          "tours": 158,
+          "pax": 1199
         },
         "byType": {
           "war": {
-            "tours": 62,
-            "pax": 545
+            "tours": 63,
+            "pax": 550
           },
           "food": {
             "tours": 36,
@@ -21779,8 +22190,8 @@ const guideStats26 = [
             "pax": 77
           },
           "big": {
-            "tours": 1,
-            "pax": 4
+            "tours": 2,
+            "pax": 6
           }
         },
         "byMonth": {
@@ -21897,12 +22308,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 6,
+              "tours": 9,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 7,
+              "pax": 31
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
               "pax": 0
             },
             "paid": {
-              "tours": 5,
-              "pax": 24
+              "tours": 0,
+              "pax": 0
             }
           }
         },
@@ -23866,6 +24288,56 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-26": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-27": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 5
+            }
+          },
+          "11-28": {
+            "free": {
+              "tours": 1,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12-1": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-5": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
           }
         },
         "byMonthType": {
@@ -24071,8 +24543,12 @@ const guideStats26 = [
               "pax": 0
             },
             "war": {
-              "tours": 3,
-              "pax": 11
+              "tours": 4,
+              "pax": 16
+            },
+            "big": {
+              "tours": 1,
+              "pax": 2
             }
           }
         },
@@ -24977,6 +25453,18 @@ const guideStats26 = [
           },
           "11-16": {
             "war": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11-27": {
+            "war": {
+              "tours": 1,
+              "pax": 5
+            }
+          },
+          "11-28": {
+            "big": {
               "tours": 1,
               "pax": 2
             }
@@ -25015,17 +25503,17 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 120,
-          "pax": 1625
+          "tours": 125,
+          "pax": 1630
         },
         "paid": {
-          "tours": 156,
-          "pax": 1192
+          "tours": 158,
+          "pax": 1199
         },
         "byType": {
           "war": {
-            "tours": 62,
-            "pax": 545
+            "tours": 63,
+            "pax": 550
           },
           "food": {
             "tours": 36,
@@ -25048,8 +25536,8 @@ const guideStats26 = [
             "pax": 77
           },
           "big": {
-            "tours": 1,
-            "pax": 4
+            "tours": 2,
+            "pax": 6
           }
         },
         "byMonth": {
@@ -25166,12 +25654,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 6,
+              "tours": 9,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 7,
+              "pax": 31
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
               "pax": 0
             },
             "paid": {
-              "tours": 5,
-              "pax": 24
+              "tours": 0,
+              "pax": 0
             }
           }
         },
@@ -27135,6 +27634,56 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-26": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-27": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 5
+            }
+          },
+          "11-28": {
+            "free": {
+              "tours": 1,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12-1": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-5": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
           }
         },
         "byMonthType": {
@@ -27340,8 +27889,12 @@ const guideStats26 = [
               "pax": 0
             },
             "war": {
-              "tours": 3,
-              "pax": 11
+              "tours": 4,
+              "pax": 16
+            },
+            "big": {
+              "tours": 1,
+              "pax": 2
             }
           }
         },
@@ -28249,43 +28802,55 @@ const guideStats26 = [
               "tours": 1,
               "pax": 2
             }
+          },
+          "11-27": {
+            "war": {
+              "tours": 1,
+              "pax": 5
+            }
+          },
+          "11-28": {
+            "big": {
+              "tours": 1,
+              "pax": 2
+            }
           }
         }
       }
     },
     "mgmt": {
-      "revenue": 31507.5,
-      "vendorCost": 9810.0,
-      "grossMargin": 3773.34,
+      "revenue": 31774.5,
+      "vendorCost": 9940.0,
+      "grossMargin": 3816.68,
       "tourCost": 4542.29,
-      "commissionCost": 6297.79,
+      "commissionCost": 6330.55,
       "processingFee": 0.0,
-      "vatAmount": 7084.08,
-      "amountBeforeTax": 10857.42,
+      "vatAmount": 7144.98,
+      "amountBeforeTax": 10961.66,
       "byChannel": {
         "web": {
-          "tours": 139,
-          "pax": 1928,
-          "revenue": 6983.5,
-          "vendorCost": 1300.0,
-          "grossMargin": 2853.69,
+          "tours": 145,
+          "pax": 1971,
+          "revenue": 7133.5,
+          "vendorCost": 1370.0,
+          "grossMargin": 2896.19,
           "tourCost": 1133.93,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 1695.88,
-          "amountBeforeTax": 4549.57
+          "vatAmount": 1733.38,
+          "amountBeforeTax": 4629.57
         },
         "OTA": {
-          "tours": 121,
-          "pax": 498,
-          "revenue": 22026.0,
-          "vendorCost": 7600.0,
-          "grossMargin": 216.47,
+          "tours": 122,
+          "pax": 501,
+          "revenue": 22143.0,
+          "vendorCost": 7660.0,
+          "grossMargin": 217.31,
           "tourCost": 3148.04,
-          "commissionCost": 6297.79,
+          "commissionCost": 6330.55,
           "processingFee": 0.0,
-          "vatAmount": 4763.7,
-          "amountBeforeTax": 4980.17
+          "vatAmount": 4787.1,
+          "amountBeforeTax": 5004.41
         },
         "free": {
           "tours": 1,
@@ -28314,16 +28879,16 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 142,
-          "pax": 1990,
-          "revenue": 7808.5,
-          "vendorCost": 1550.0,
-          "grossMargin": 3222.44,
+          "tours": 148,
+          "pax": 2033,
+          "revenue": 7958.5,
+          "vendorCost": 1620.0,
+          "grossMargin": 3264.94,
           "tourCost": 1133.93,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 1902.12,
-          "amountBeforeTax": 5124.57
+          "vatAmount": 1939.62,
+          "amountBeforeTax": 5204.57
         },
         "GYG": {
           "tours": 36,
@@ -28350,16 +28915,16 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "Viator": {
-          "tours": 69,
-          "pax": 267,
-          "revenue": 12988.0,
-          "vendorCost": 4320.0,
-          "grossMargin": -81.33,
+          "tours": 70,
+          "pax": 270,
+          "revenue": 13105.0,
+          "vendorCost": 4380.0,
+          "grossMargin": -80.49,
           "tourCost": 2368.69,
-          "commissionCost": 3783.04,
+          "commissionCost": 3815.8,
           "processingFee": 0.0,
-          "vatAmount": 2597.6,
-          "amountBeforeTax": 2516.27
+          "vatAmount": 2621.0,
+          "amountBeforeTax": 2540.51
         },
         "Royal Tours Croatia": {
           "tours": 3,
@@ -28460,16 +29025,16 @@ const guideStats26 = [
       },
       "byDow": {
         "Fri": {
-          "tours": 44,
-          "pax": 512,
-          "revenue": 4741.0,
-          "vendorCost": 1460.0,
-          "grossMargin": 603.48,
+          "tours": 46,
+          "pax": 520,
+          "revenue": 4858.0,
+          "vendorCost": 1520.0,
+          "grossMargin": 604.32,
           "tourCost": 550.68,
-          "commissionCost": 1034.44,
+          "commissionCost": 1067.2,
           "processingFee": 0.0,
-          "vatAmount": 1092.4,
-          "amountBeforeTax": 1695.88
+          "vatAmount": 1115.8,
+          "amountBeforeTax": 1720.12
         },
         "Sun": {
           "tours": 55,
@@ -28496,8 +29061,8 @@ const guideStats26 = [
           "amountBeforeTax": 365.84
         },
         "Thu": {
-          "tours": 38,
-          "pax": 299,
+          "tours": 39,
+          "pax": 303,
           "revenue": 3509.0,
           "vendorCost": 1530.0,
           "grossMargin": 235.06,
@@ -28508,8 +29073,8 @@ const guideStats26 = [
           "amountBeforeTax": 1021.66
         },
         "Tue": {
-          "tours": 31,
-          "pax": 273,
+          "tours": 32,
+          "pax": 279,
           "revenue": 4814.0,
           "vendorCost": 1140.0,
           "grossMargin": 864.0,
@@ -28532,16 +29097,16 @@ const guideStats26 = [
           "amountBeforeTax": 1472.66
         },
         "Sat": {
-          "tours": 39,
-          "pax": 331,
-          "revenue": 4767.0,
-          "vendorCost": 1520.0,
-          "grossMargin": 610.54,
+          "tours": 42,
+          "pax": 359,
+          "revenue": 4917.0,
+          "vendorCost": 1590.0,
+          "grossMargin": 653.04,
           "tourCost": 564.33,
           "commissionCost": 977.63,
           "processingFee": 0.0,
-          "vatAmount": 1094.5,
-          "amountBeforeTax": 1705.04
+          "vatAmount": 1132.0,
+          "amountBeforeTax": 1785.04
         }
       },
       "byTime": {
@@ -28558,20 +29123,20 @@ const guideStats26 = [
           "amountBeforeTax": 1081.5
         },
         "15": {
-          "tours": 60,
-          "pax": 269,
-          "revenue": 11200.5,
-          "vendorCost": 3890.0,
-          "grossMargin": 1629.51,
+          "tours": 61,
+          "pax": 272,
+          "revenue": 11317.5,
+          "vendorCost": 3950.0,
+          "grossMargin": 1630.35,
           "tourCost": 683.6,
-          "commissionCost": 2452.71,
+          "commissionCost": 2485.47,
           "processingFee": 0.0,
-          "vatAmount": 2544.67,
-          "amountBeforeTax": 4174.19
+          "vatAmount": 2568.07,
+          "amountBeforeTax": 4198.43
         },
         "10": {
-          "tours": 123,
-          "pax": 1106,
+          "tours": 128,
+          "pax": 1147,
           "revenue": 11535.0,
           "vendorCost": 4050.0,
           "grossMargin": 2.68,
@@ -28630,16 +29195,16 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "13": {
-          "tours": 2,
-          "pax": 32,
-          "revenue": 525.0,
-          "vendorCost": 130.0,
-          "grossMargin": 263.75,
+          "tours": 3,
+          "pax": 34,
+          "revenue": 675.0,
+          "vendorCost": 200.0,
+          "grossMargin": 306.25,
           "tourCost": 0.0,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 131.25,
-          "amountBeforeTax": 395.0
+          "vatAmount": 168.75,
+          "amountBeforeTax": 475.0
         },
         "9": {
           "tours": 6,
@@ -28692,16 +29257,16 @@ const guideStats26 = [
           "amountBeforeTax": 2035.53
         },
         "shoulder": {
-          "tours": 107,
-          "pax": 1075,
-          "revenue": 12537.5,
-          "vendorCost": 3710.0,
-          "grossMargin": 2088.34,
+          "tours": 114,
+          "pax": 1121,
+          "revenue": 12804.5,
+          "vendorCost": 3840.0,
+          "grossMargin": 2131.68,
           "tourCost": 1831.08,
-          "commissionCost": 2120.06,
+          "commissionCost": 2152.82,
           "processingFee": 0.0,
-          "vatAmount": 2788.02,
-          "amountBeforeTax": 4876.36
+          "vatAmount": 2848.92,
+          "amountBeforeTax": 4980.6
         },
         "high": {
           "tours": 128,
@@ -28718,8 +29283,8 @@ const guideStats26 = [
       },
       "byPaxBand": {
         "21-30": {
-          "tours": 29,
-          "pax": 682,
+          "tours": 30,
+          "pax": 708,
           "revenue": 1500.0,
           "vendorCost": 380.0,
           "grossMargin": 795.0,
@@ -28730,8 +29295,8 @@ const guideStats26 = [
           "amountBeforeTax": 1120.0
         },
         "5-10": {
-          "tours": 74,
-          "pax": 515,
+          "tours": 76,
+          "pax": 526,
           "revenue": 12863.0,
           "vendorCost": 2910.0,
           "grossMargin": 2157.04,
@@ -28742,16 +29307,16 @@ const guideStats26 = [
           "amountBeforeTax": 5037.34
         },
         "1-4": {
-          "tours": 109,
-          "pax": 292,
-          "revenue": 12763.0,
-          "vendorCost": 5890.0,
-          "grossMargin": -945.92,
+          "tours": 112,
+          "pax": 301,
+          "revenue": 13030.0,
+          "vendorCost": 6020.0,
+          "grossMargin": -902.58,
           "tourCost": 2144.18,
-          "commissionCost": 2869.89,
+          "commissionCost": 2902.65,
           "processingFee": 0.0,
-          "vatAmount": 2804.85,
-          "amountBeforeTax": 1858.93
+          "vatAmount": 2865.75,
+          "amountBeforeTax": 1963.17
         },
         "11-20": {
           "tours": 60,
@@ -29342,6 +29907,30 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 7.8,
           "amountBeforeTax": -31.92
+        },
+        "48": {
+          "tours": 5,
+          "pax": 40,
+          "revenue": 267.0,
+          "vendorCost": 130.0,
+          "grossMargin": 43.34,
+          "tourCost": 0.0,
+          "commissionCost": 32.76,
+          "processingFee": 0.0,
+          "vatAmount": 60.9,
+          "amountBeforeTax": 104.24
+        },
+        "49": {
+          "tours": 2,
+          "pax": 6,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
         }
       },
       "byMonth": {
@@ -29466,22 +30055,34 @@ const guideStats26 = [
           "amountBeforeTax": 969.12
         },
         "11": {
-          "tours": 11,
-          "pax": 74,
-          "revenue": 1199.5,
-          "vendorCost": 340.0,
-          "grossMargin": 196.55,
+          "tours": 16,
+          "pax": 114,
+          "revenue": 1466.5,
+          "vendorCost": 470.0,
+          "grossMargin": 239.89,
           "tourCost": 248.2,
-          "commissionCost": 138.48,
+          "commissionCost": 171.24,
           "processingFee": 0.0,
-          "vatAmount": 276.27,
-          "amountBeforeTax": 472.82
+          "vatAmount": 337.17,
+          "amountBeforeTax": 577.06
+        },
+        "12": {
+          "tours": 2,
+          "pax": 6,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
         }
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 120,
-          "pax": 1693,
+          "tours": 125,
+          "pax": 1734,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -29492,16 +30093,16 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "CPP": {
-          "tours": 154,
-          "pax": 771,
-          "revenue": 31307.5,
-          "vendorCost": 9690.0,
-          "grossMargin": 3693.34,
+          "tours": 156,
+          "pax": 776,
+          "revenue": 31574.5,
+          "vendorCost": 9820.0,
+          "grossMargin": 3736.68,
           "tourCost": 4542.29,
-          "commissionCost": 6297.79,
+          "commissionCost": 6330.55,
           "processingFee": 0.0,
-          "vatAmount": 7084.08,
-          "amountBeforeTax": 10777.42
+          "vatAmount": 7144.98,
+          "amountBeforeTax": 10881.66
         },
         "ovca": {
           "tours": 2,
@@ -29518,8 +30119,8 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 122,
-          "pax": 1743,
+          "tours": 127,
+          "pax": 1784,
           "revenue": 200.0,
           "vendorCost": 120.0,
           "grossMargin": 80.0,
@@ -29530,28 +30131,28 @@ const guideStats26 = [
           "amountBeforeTax": 80.0
         },
         "bank trf": {
-          "tours": 123,
-          "pax": 530,
-          "revenue": 22762.5,
-          "vendorCost": 7750.0,
-          "grossMargin": 494.72,
+          "tours": 124,
+          "pax": 533,
+          "revenue": 22879.5,
+          "vendorCost": 7810.0,
+          "grossMargin": 495.56,
           "tourCost": 3308.04,
-          "commissionCost": 6254.11,
+          "commissionCost": 6286.87,
           "processingFee": 0.0,
-          "vatAmount": 4955.62,
-          "amountBeforeTax": 5450.35
+          "vatAmount": 4979.02,
+          "amountBeforeTax": 5474.59
         },
         "card": {
-          "tours": 31,
-          "pax": 241,
-          "revenue": 8545.0,
-          "vendorCost": 1940.0,
-          "grossMargin": 3198.62,
+          "tours": 32,
+          "pax": 243,
+          "revenue": 8695.0,
+          "vendorCost": 2010.0,
+          "grossMargin": 3241.12,
           "tourCost": 1234.25,
           "commissionCost": 43.68,
           "processingFee": 0.0,
-          "vatAmount": 2128.45,
-          "amountBeforeTax": 5327.07
+          "vatAmount": 2165.95,
+          "amountBeforeTax": 5407.07
         }
       },
       "byGuidePaxBand": {
@@ -29568,16 +30169,16 @@ const guideStats26 = [
           "amountBeforeTax": 5809.99
         },
         "1-5": {
-          "tours": 95,
-          "pax": 315,
-          "revenue": 10808.0,
-          "vendorCost": 4270.0,
-          "grossMargin": -378.23,
+          "tours": 102,
+          "pax": 361,
+          "revenue": 11075.0,
+          "vendorCost": 4400.0,
+          "grossMargin": -334.89,
           "tourCost": 2224.57,
-          "commissionCost": 2286.46,
+          "commissionCost": 2319.22,
           "processingFee": 0.0,
-          "vatAmount": 2405.2,
-          "amountBeforeTax": 2026.97
+          "vatAmount": 2466.1,
+          "amountBeforeTax": 2131.21
         },
         "6-10": {
           "tours": 57,
@@ -29594,42 +30195,42 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 255,
-          "pax": 2260,
-          "revenue": 27732.5,
-          "vendorCost": 8510.0,
-          "grossMargin": 2278.35,
+          "tours": 261,
+          "pax": 2304,
+          "revenue": 27849.5,
+          "vendorCost": 8570.0,
+          "grossMargin": 2279.19,
           "tourCost": 4542.29,
-          "commissionCost": 6192.79,
+          "commissionCost": 6225.55,
           "processingFee": 0.0,
-          "vatAmount": 6209.08,
-          "amountBeforeTax": 8487.42
+          "vatAmount": 6232.48,
+          "amountBeforeTax": 8511.66
         },
         "per group": {
-          "tours": 21,
-          "pax": 254,
-          "revenue": 3775.0,
-          "vendorCost": 1300.0,
-          "grossMargin": 1495.0,
+          "tours": 22,
+          "pax": 256,
+          "revenue": 3925.0,
+          "vendorCost": 1370.0,
+          "grossMargin": 1537.5,
           "tourCost": 0.0,
           "commissionCost": 105.0,
           "processingFee": 0.0,
-          "vatAmount": 875.0,
-          "amountBeforeTax": 2370.0
+          "vatAmount": 912.5,
+          "amountBeforeTax": 2450.0
         }
       },
       "byTourType": {
         "war": {
-          "tours": 62,
-          "pax": 260,
-          "revenue": 10104.0,
-          "vendorCost": 3980.0,
-          "grossMargin": 1157.38,
+          "tours": 63,
+          "pax": 263,
+          "revenue": 10221.0,
+          "vendorCost": 4040.0,
+          "grossMargin": 1158.22,
           "tourCost": 0.0,
-          "commissionCost": 2731.17,
+          "commissionCost": 2763.93,
           "processingFee": 0.0,
-          "vatAmount": 2235.45,
-          "amountBeforeTax": 3392.83
+          "vatAmount": 2258.85,
+          "amountBeforeTax": 3417.07
         },
         "food": {
           "tours": 36,
@@ -29692,16 +30293,16 @@ const guideStats26 = [
           "amountBeforeTax": 890.0
         },
         "big": {
-          "tours": 1,
-          "pax": 4,
-          "revenue": 150.0,
-          "vendorCost": 70.0,
-          "grossMargin": 42.5,
+          "tours": 2,
+          "pax": 6,
+          "revenue": 300.0,
+          "vendorCost": 140.0,
+          "grossMargin": 85.0,
           "tourCost": 0.0,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 37.5,
-          "amountBeforeTax": 80.0
+          "vatAmount": 75.0,
+          "amountBeforeTax": 160.0
         }
       }
     }
@@ -29716,13 +30317,13 @@ const guideStats26 = [
           "pax": 85
         },
         "paid": {
-          "tours": 27,
-          "pax": 239
+          "tours": 28,
+          "pax": 248
         },
         "byType": {
           "war": {
-            "tours": 10,
-            "pax": 77
+            "tours": 11,
+            "pax": 86
           },
           "war PR": {
             "tours": 2,
@@ -29819,8 +30420,8 @@ const guideStats26 = [
               "pax": 0
             },
             "paid": {
-              "tours": 4,
-              "pax": 15
+              "tours": 5,
+              "pax": 24
             }
           }
         },
@@ -30124,6 +30725,16 @@ const guideStats26 = [
               "tours": 1,
               "pax": 8
             }
+          },
+          "11-30": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 9
+            }
           }
         },
         "byMonthType": {
@@ -30201,8 +30812,8 @@ const guideStats26 = [
           },
           "11": {
             "war": {
-              "tours": 3,
-              "pax": 7
+              "tours": 4,
+              "pax": 16
             },
             "food": {
               "tours": 1,
@@ -30372,13 +30983,19 @@ const guideStats26 = [
               "tours": 1,
               "pax": 8
             }
+          },
+          "11-30": {
+            "war": {
+              "tours": 1,
+              "pax": 9
+            }
           }
         }
       },
       "esp": {
         "free": {
-          "tours": 163,
-          "pax": 3225
+          "tours": 170,
+          "pax": 3349
         },
         "paid": {
           "tours": 45,
@@ -30516,8 +31133,19 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 6,
-              "pax": 55
+              "tours": 11,
+              "pax": 112
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 67
             },
             "paid": {
               "tours": 0,
@@ -32010,6 +32638,76 @@ const guideStats26 = [
             "free": {
               "tours": 1,
               "pax": 9
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-24": {
+            "free": {
+              "tours": 1,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-25": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-28": {
+            "free": {
+              "tours": 1,
+              "pax": 18
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-29": {
+            "free": {
+              "tours": 1,
+              "pax": 17
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-30": {
+            "free": {
+              "tours": 1,
+              "pax": 17
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 1,
+              "pax": 36
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-7": {
+            "free": {
+              "tours": 1,
+              "pax": 31
             },
             "paid": {
               "tours": 0,
@@ -32383,17 +33081,17 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 169,
-          "pax": 3310
+          "tours": 176,
+          "pax": 3434
         },
         "paid": {
-          "tours": 72,
-          "pax": 455
+          "tours": 73,
+          "pax": 464
         },
         "byType": {
           "war": {
-            "tours": 44,
-            "pax": 240
+            "tours": 45,
+            "pax": 249
           },
           "war PR": {
             "tours": 2,
@@ -32530,12 +33228,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 8,
-              "pax": 55
+              "tours": 13,
+              "pax": 112
             },
             "paid": {
-              "tours": 4,
-              "pax": 15
+              "tours": 5,
+              "pax": 24
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 67
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
             }
           }
         },
@@ -32838,6 +33547,16 @@ const guideStats26 = [
             "paid": {
               "tours": 1,
               "pax": 8
+            }
+          },
+          "11-30": {
+            "free": {
+              "tours": 1,
+              "pax": 17
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 9
             }
           },
           "1-4": {
@@ -34239,6 +34958,66 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-24": {
+            "free": {
+              "tours": 1,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-25": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-28": {
+            "free": {
+              "tours": 1,
+              "pax": 18
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-29": {
+            "free": {
+              "tours": 1,
+              "pax": 17
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 1,
+              "pax": 36
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-7": {
+            "free": {
+              "tours": 1,
+              "pax": 31
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
           }
         },
         "byMonthType": {
@@ -34336,8 +35115,8 @@ const guideStats26 = [
           },
           "11": {
             "war": {
-              "tours": 3,
-              "pax": 7
+              "tours": 4,
+              "pax": 16
             },
             "food": {
               "tours": 1,
@@ -34526,6 +35305,12 @@ const guideStats26 = [
             "food": {
               "tours": 1,
               "pax": 8
+            }
+          },
+          "11-30": {
+            "war": {
+              "tours": 1,
+              "pax": 9
             }
           },
           "3-11": {
@@ -34794,26 +35579,26 @@ const guideStats26 = [
       }
     },
     "mgmt": {
-      "revenue": 9474.0,
-      "vendorCost": 4430.0,
-      "grossMargin": 1224.96,
+      "revenue": 9544.0,
+      "vendorCost": 4490.0,
+      "grossMargin": 1217.46,
       "tourCost": 332.62,
       "commissionCost": 1273.42,
       "processingFee": 0.0,
-      "vatAmount": 2213.0,
-      "amountBeforeTax": 3437.96,
+      "vatAmount": 2230.5,
+      "amountBeforeTax": 3447.96,
       "byChannel": {
         "web": {
-          "tours": 176,
-          "pax": 3398,
-          "revenue": 1555.0,
-          "vendorCost": 450.0,
-          "grossMargin": 716.25,
+          "tours": 184,
+          "pax": 3530,
+          "revenue": 1625.0,
+          "vendorCost": 510.0,
+          "grossMargin": 708.75,
           "tourCost": 0.0,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 388.75,
-          "amountBeforeTax": 1105.0
+          "vatAmount": 406.25,
+          "amountBeforeTax": 1115.0
         },
         "OTA": {
           "tours": 49,
@@ -34854,16 +35639,16 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 176,
-          "pax": 3398,
-          "revenue": 1555.0,
-          "vendorCost": 450.0,
-          "grossMargin": 716.25,
+          "tours": 184,
+          "pax": 3530,
+          "revenue": 1625.0,
+          "vendorCost": 510.0,
+          "grossMargin": 708.75,
           "tourCost": 0.0,
           "commissionCost": 0.0,
           "processingFee": 0.0,
-          "vatAmount": 388.75,
-          "amountBeforeTax": 1105.0
+          "vatAmount": 406.25,
+          "amountBeforeTax": 1115.0
         },
         "Civitatis": {
           "tours": 24,
@@ -34976,8 +35761,8 @@ const guideStats26 = [
       },
       "byDow": {
         "Sun": {
-          "tours": 31,
-          "pax": 571,
+          "tours": 33,
+          "pax": 624,
           "revenue": 1346.0,
           "vendorCost": 450.0,
           "grossMargin": 312.78,
@@ -34988,20 +35773,20 @@ const guideStats26 = [
           "amountBeforeTax": 627.58
         },
         "Mon": {
-          "tours": 37,
-          "pax": 535,
-          "revenue": 1014.0,
-          "vendorCost": 550.0,
-          "grossMargin": 103.31,
+          "tours": 40,
+          "pax": 586,
+          "revenue": 1084.0,
+          "vendorCost": 610.0,
+          "grossMargin": 95.81,
           "tourCost": 5.5,
           "commissionCost": 119.84,
           "processingFee": 0.0,
-          "vatAmount": 235.35,
-          "amountBeforeTax": 338.66
+          "vatAmount": 252.85,
+          "amountBeforeTax": 348.66
         },
         "Wed": {
-          "tours": 34,
-          "pax": 615,
+          "tours": 35,
+          "pax": 620,
           "revenue": 930.0,
           "vendorCost": 500.0,
           "grossMargin": 52.86,
@@ -35012,8 +35797,8 @@ const guideStats26 = [
           "amountBeforeTax": 277.56
         },
         "Sat": {
-          "tours": 42,
-          "pax": 689,
+          "tours": 43,
+          "pax": 707,
           "revenue": 1632.0,
           "vendorCost": 740.0,
           "grossMargin": 297.8,
@@ -35036,8 +35821,8 @@ const guideStats26 = [
           "amountBeforeTax": 583.24
         },
         "Tue": {
-          "tours": 31,
-          "pax": 318,
+          "tours": 32,
+          "pax": 323,
           "revenue": 1422.0,
           "vendorCost": 790.0,
           "grossMargin": 59.28,
@@ -35074,8 +35859,8 @@ const guideStats26 = [
           "amountBeforeTax": 472.5
         },
         "10": {
-          "tours": 91,
-          "pax": 1419,
+          "tours": 98,
+          "pax": 1549,
           "revenue": 2488.0,
           "vendorCost": 1090.0,
           "grossMargin": 132.88,
@@ -35098,16 +35883,16 @@ const guideStats26 = [
           "amountBeforeTax": 1461.0
         },
         "15": {
-          "tours": 11,
-          "pax": 39,
-          "revenue": 1497.0,
-          "vendorCost": 690.0,
-          "grossMargin": 38.83,
+          "tours": 12,
+          "pax": 41,
+          "revenue": 1567.0,
+          "vendorCost": 750.0,
+          "grossMargin": 31.33,
           "tourCost": 80.0,
           "commissionCost": 383.52,
           "processingFee": 0.0,
-          "vatAmount": 304.65,
-          "amountBeforeTax": 343.48
+          "vatAmount": 322.15,
+          "amountBeforeTax": 353.48
         },
         "17": {
           "tours": 38,
@@ -35172,16 +35957,16 @@ const guideStats26 = [
           "amountBeforeTax": 50.0
         },
         "shoulder": {
-          "tours": 87,
-          "pax": 1122,
-          "revenue": 4612.0,
-          "vendorCost": 1930.0,
-          "grossMargin": 650.66,
+          "tours": 95,
+          "pax": 1254,
+          "revenue": 4682.0,
+          "vendorCost": 1990.0,
+          "grossMargin": 643.16,
           "tourCost": 227.92,
           "commissionCost": 764.02,
           "processingFee": 0.0,
-          "vatAmount": 1039.4,
-          "amountBeforeTax": 1690.06
+          "vatAmount": 1056.9,
+          "amountBeforeTax": 1700.06
         },
         "high": {
           "tours": 131,
@@ -35198,8 +35983,8 @@ const guideStats26 = [
       },
       "byPaxBand": {
         "11-20": {
-          "tours": 59,
-          "pax": 942,
+          "tours": 62,
+          "pax": 995,
           "revenue": 1249.0,
           "vendorCost": 270.0,
           "grossMargin": 496.58,
@@ -35210,8 +35995,8 @@ const guideStats26 = [
           "amountBeforeTax": 787.38
         },
         "5-10": {
-          "tours": 43,
-          "pax": 326,
+          "tours": 45,
+          "pax": 336,
           "revenue": 3348.0,
           "vendorCost": 1070.0,
           "grossMargin": 794.01,
@@ -35222,16 +36007,16 @@ const guideStats26 = [
           "amountBeforeTax": 1563.56
         },
         "1-4": {
-          "tours": 62,
-          "pax": 160,
-          "revenue": 4477.0,
-          "vendorCost": 3020.0,
-          "grossMargin": -295.63,
+          "tours": 63,
+          "pax": 162,
+          "revenue": 4547.0,
+          "vendorCost": 3080.0,
+          "grossMargin": -303.13,
           "tourCost": 162.7,
           "commissionCost": 537.28,
           "processingFee": 0.0,
-          "vatAmount": 1052.65,
-          "amountBeforeTax": 757.02
+          "vatAmount": 1070.15,
+          "amountBeforeTax": 767.02
         },
         "21-30": {
           "tours": 52,
@@ -35246,8 +36031,8 @@ const guideStats26 = [
           "amountBeforeTax": 330.0
         },
         "30+": {
-          "tours": 25,
-          "pax": 841,
+          "tours": 27,
+          "pax": 908,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -35810,6 +36595,42 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 79.0,
           "amountBeforeTax": 67.5
+        },
+        "48": {
+          "tours": 4,
+          "pax": 45,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
+        },
+        "49": {
+          "tours": 3,
+          "pax": 56,
+          "revenue": 70.0,
+          "vendorCost": 60.0,
+          "grossMargin": -7.5,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 17.5,
+          "amountBeforeTax": 10.0
+        },
+        "50": {
+          "tours": 1,
+          "pax": 31,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
         }
       },
       "byMonth": {
@@ -35934,22 +36755,34 @@ const guideStats26 = [
           "amountBeforeTax": 650.8
         },
         "11": {
-          "tours": 12,
-          "pax": 76,
-          "revenue": 551.0,
-          "vendorCost": 250.0,
-          "grossMargin": -110.38,
+          "tours": 18,
+          "pax": 141,
+          "revenue": 621.0,
+          "vendorCost": 310.0,
+          "grossMargin": -117.88,
           "tourCost": 139.0,
           "commissionCost": 162.18,
           "processingFee": 0.0,
-          "vatAmount": 110.2,
-          "amountBeforeTax": -0.18
+          "vatAmount": 127.7,
+          "amountBeforeTax": 9.82
+        },
+        "12": {
+          "tours": 2,
+          "pax": 67,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
         }
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 185,
-          "pax": 3377,
+          "tours": 192,
+          "pax": 3507,
           "revenue": 1674.0,
           "vendorCost": 970.0,
           "grossMargin": 252.38,
@@ -35960,22 +36793,22 @@ const guideStats26 = [
           "amountBeforeTax": 663.68
         },
         "CPP": {
-          "tours": 56,
-          "pax": 270,
-          "revenue": 7800.0,
-          "vendorCost": 3460.0,
-          "grossMargin": 972.58,
+          "tours": 57,
+          "pax": 272,
+          "revenue": 7870.0,
+          "vendorCost": 3520.0,
+          "grossMargin": 965.08,
           "tourCost": 332.62,
           "commissionCost": 1233.1,
           "processingFee": 0.0,
-          "vatAmount": 1801.7,
-          "amountBeforeTax": 2774.28
+          "vatAmount": 1819.2,
+          "amountBeforeTax": 2784.28
         }
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 177,
-          "pax": 3342,
+          "tours": 184,
+          "pax": 3472,
           "revenue": 624.0,
           "vendorCost": 480.0,
           "grossMargin": -45.12,
@@ -35998,22 +36831,22 @@ const guideStats26 = [
           "amountBeforeTax": 1660.04
         },
         "card": {
-          "tours": 17,
-          "pax": 116,
-          "revenue": 2847.0,
-          "vendorCost": 1060.0,
-          "grossMargin": 968.34,
+          "tours": 18,
+          "pax": 118,
+          "revenue": 2917.0,
+          "vendorCost": 1120.0,
+          "grossMargin": 960.84,
           "tourCost": 80.0,
           "commissionCost": 32.76,
           "processingFee": 0.0,
-          "vatAmount": 705.9,
-          "amountBeforeTax": 1674.24
+          "vatAmount": 723.4,
+          "amountBeforeTax": 1684.24
         }
       },
       "byGuidePaxBand": {
         "11+": {
-          "tours": 149,
-          "pax": 3260,
+          "tours": 154,
+          "pax": 3380,
           "revenue": 3390.0,
           "vendorCost": 930.0,
           "grossMargin": 1181.39,
@@ -36024,20 +36857,20 @@ const guideStats26 = [
           "amountBeforeTax": 1963.84
         },
         "6-10": {
-          "tours": 32,
-          "pax": 214,
-          "revenue": 2246.0,
-          "vendorCost": 970.0,
-          "grossMargin": 175.4,
+          "tours": 33,
+          "pax": 216,
+          "revenue": 2316.0,
+          "vendorCost": 1030.0,
+          "grossMargin": 167.9,
           "tourCost": 225.5,
           "commissionCost": 351.1,
           "processingFee": 0.0,
-          "vatAmount": 524.0,
-          "amountBeforeTax": 699.4
+          "vatAmount": 541.5,
+          "amountBeforeTax": 709.4
         },
         "1-5": {
-          "tours": 60,
-          "pax": 173,
+          "tours": 62,
+          "pax": 183,
           "revenue": 3838.0,
           "vendorCost": 2530.0,
           "grossMargin": -131.83,
@@ -36050,16 +36883,16 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 230,
-          "pax": 3560,
-          "revenue": 7305.0,
-          "vendorCost": 3730.0,
-          "grossMargin": 438.83,
+          "tours": 238,
+          "pax": 3692,
+          "revenue": 7375.0,
+          "vendorCost": 3790.0,
+          "grossMargin": 431.33,
           "tourCost": 332.62,
           "commissionCost": 1113.1,
           "processingFee": 0.0,
-          "vatAmount": 1690.45,
-          "amountBeforeTax": 2129.28
+          "vatAmount": 1707.95,
+          "amountBeforeTax": 2139.28
         },
         "per group": {
           "tours": 11,
@@ -36100,16 +36933,16 @@ const guideStats26 = [
           "amountBeforeTax": 310.0
         },
         "war": {
-          "tours": 44,
-          "pax": 137,
-          "revenue": 4872.0,
-          "vendorCost": 2700.0,
-          "grossMargin": 524.95,
+          "tours": 45,
+          "pax": 139,
+          "revenue": 4942.0,
+          "vendorCost": 2760.0,
+          "grossMargin": 517.45,
           "tourCost": 80.0,
           "commissionCost": 421.2,
           "processingFee": 0.0,
-          "vatAmount": 1145.85,
-          "amountBeforeTax": 1670.8
+          "vatAmount": 1163.35,
+          "amountBeforeTax": 1680.8
         },
         "war PR": {
           "tours": 2,
@@ -36160,13 +36993,13 @@ const guideStats26 = [
           "pax": 37
         },
         "paid": {
-          "tours": 32,
-          "pax": 207
+          "tours": 33,
+          "pax": 222
         },
         "byType": {
           "best": {
-            "tours": 9,
-            "pax": 62
+            "tours": 10,
+            "pax": 77
           },
           "old": {
             "tours": 5,
@@ -36295,6 +37128,17 @@ const guideStats26 = [
               "tours": 1,
               "pax": 8
             }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 15
+            }
           }
         },
         "byDay": {
@@ -36637,6 +37481,16 @@ const guideStats26 = [
               "tours": 1,
               "pax": 8
             }
+          },
+          "12-5": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 15
+            }
           }
         },
         "byMonthType": {
@@ -36734,6 +37588,12 @@ const guideStats26 = [
             "big": {
               "tours": 1,
               "pax": 8
+            }
+          },
+          "12": {
+            "best": {
+              "tours": 1,
+              "pax": 15
             }
           }
         },
@@ -36929,22 +37789,28 @@ const guideStats26 = [
               "tours": 1,
               "pax": 8
             }
+          },
+          "12-5": {
+            "best": {
+              "tours": 1,
+              "pax": 15
+            }
           }
         }
       },
       "esp": {
         "free": {
           "tours": 92,
-          "pax": 1973
+          "pax": 1972
         },
         "paid": {
-          "tours": 32,
-          "pax": 150
+          "tours": 33,
+          "pax": 160
         },
         "byType": {
           "best": {
-            "tours": 19,
-            "pax": 74
+            "tours": 20,
+            "pax": 84
           },
           "big": {
             "tours": 2,
@@ -37062,8 +37928,8 @@ const guideStats26 = [
           "10": {
             "name": "Lis",
             "free": {
-              "tours": 6,
-              "pax": 111
+              "tours": 5,
+              "pax": 99
             },
             "paid": {
               "tours": 3,
@@ -37079,6 +37945,17 @@ const guideStats26 = [
             "paid": {
               "tours": 0,
               "pax": 0
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 1,
+              "pax": 11
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 10
             }
           }
         },
@@ -38023,16 +38900,6 @@ const guideStats26 = [
               "pax": 0
             }
           },
-          "10-3": {
-            "free": {
-              "tours": 1,
-              "pax": 12
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
-            }
-          },
           "10-5": {
             "free": {
               "tours": 1,
@@ -38152,6 +39019,26 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "12-3": {
+            "free": {
+              "tours": 1,
+              "pax": 11
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 10
+            }
           }
         },
         "byMonthType": {
@@ -38241,6 +39128,12 @@ const guideStats26 = [
             "best": {
               "tours": 3,
               "pax": 8
+            }
+          },
+          "12": {
+            "best": {
+              "tours": 1,
+              "pax": 10
             }
           }
         },
@@ -38436,6 +39329,12 @@ const guideStats26 = [
               "tours": 1,
               "pax": 4
             }
+          },
+          "12-6": {
+            "best": {
+              "tours": 1,
+              "pax": 10
+            }
           }
         }
       },
@@ -38457,16 +39356,16 @@ const guideStats26 = [
       "all": {
         "free": {
           "tours": 94,
-          "pax": 2010
+          "pax": 2009
         },
         "paid": {
-          "tours": 64,
-          "pax": 357
+          "tours": 66,
+          "pax": 382
         },
         "byType": {
           "best": {
-            "tours": 28,
-            "pax": 136
+            "tours": 30,
+            "pax": 161
           },
           "old": {
             "tours": 5,
@@ -38592,8 +39491,8 @@ const guideStats26 = [
           "10": {
             "name": "Lis",
             "free": {
-              "tours": 6,
-              "pax": 111
+              "tours": 5,
+              "pax": 99
             },
             "paid": {
               "tours": 4,
@@ -38609,6 +39508,17 @@ const guideStats26 = [
             "paid": {
               "tours": 1,
               "pax": 8
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 1,
+              "pax": 11
+            },
+            "paid": {
+              "tours": 2,
+              "pax": 25
             }
           }
         },
@@ -38951,6 +39861,16 @@ const guideStats26 = [
             "paid": {
               "tours": 1,
               "pax": 8
+            }
+          },
+          "12-5": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 15
             }
           },
           "1-2": {
@@ -39873,16 +40793,6 @@ const guideStats26 = [
               "pax": 0
             }
           },
-          "10-3": {
-            "free": {
-              "tours": 1,
-              "pax": 12
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
-            }
-          },
           "10-5": {
             "free": {
               "tours": 1,
@@ -40001,6 +40911,26 @@ const guideStats26 = [
             "paid": {
               "tours": 0,
               "pax": 0
+            }
+          },
+          "12-3": {
+            "free": {
+              "tours": 1,
+              "pax": 11
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 10
             }
           }
         },
@@ -40131,6 +41061,12 @@ const guideStats26 = [
             "big": {
               "tours": 1,
               "pax": 8
+            }
+          },
+          "12": {
+            "best": {
+              "tours": 2,
+              "pax": 25
             }
           },
           "3": {
@@ -40341,6 +41277,12 @@ const guideStats26 = [
               "pax": 8
             }
           },
+          "12-5": {
+            "best": {
+              "tours": 1,
+              "pax": 15
+            }
+          },
           "1-16": {
             "best": {
               "tours": 1,
@@ -40520,23 +41462,29 @@ const guideStats26 = [
               "tours": 1,
               "pax": 4
             }
+          },
+          "12-6": {
+            "best": {
+              "tours": 1,
+              "pax": 10
+            }
           }
         }
       }
     },
     "mgmt": {
-      "revenue": 9819.0,
-      "vendorCost": 3920.0,
-      "grossMargin": 158.58,
-      "tourCost": 1422.62,
-      "commissionCost": 2038.6,
+      "revenue": 10079.0,
+      "vendorCost": 4040.0,
+      "grossMargin": 162.08,
+      "tourCost": 1429.12,
+      "commissionCost": 2111.6,
       "processingFee": 0.0,
-      "vatAmount": 2279.2,
-      "amountBeforeTax": 2437.78,
+      "vatAmount": 2336.2,
+      "amountBeforeTax": 2498.28,
       "byChannel": {
         "web": {
           "tours": 98,
-          "pax": 2052,
+          "pax": 2051,
           "revenue": 700.0,
           "vendorCost": 260.0,
           "grossMargin": 265.0,
@@ -40547,16 +41495,16 @@ const guideStats26 = [
           "amountBeforeTax": 440.0
         },
         "OTA": {
-          "tours": 51,
-          "pax": 217,
-          "revenue": 7739.0,
-          "vendorCost": 3120.0,
-          "grossMargin": -395.62,
-          "tourCost": 1216.82,
-          "commissionCost": 2038.6,
+          "tours": 53,
+          "pax": 230,
+          "revenue": 7999.0,
+          "vendorCost": 3240.0,
+          "grossMargin": -392.12,
+          "tourCost": 1223.32,
+          "commissionCost": 2111.6,
           "processingFee": 0.0,
-          "vatAmount": 1759.2,
-          "amountBeforeTax": 1363.58
+          "vatAmount": 1816.2,
+          "amountBeforeTax": 1424.08
         },
         "free": {
           "tours": 4,
@@ -40586,7 +41534,7 @@ const guideStats26 = [
       "bySource": {
         "FST": {
           "tours": 99,
-          "pax": 2072,
+          "pax": 2071,
           "revenue": 850.0,
           "vendorCost": 320.0,
           "grossMargin": 317.5,
@@ -40597,16 +41545,16 @@ const guideStats26 = [
           "amountBeforeTax": 530.0
         },
         "Civitatis": {
-          "tours": 22,
-          "pax": 102,
-          "revenue": 2545.0,
-          "vendorCost": 1350.0,
-          "grossMargin": -4.45,
-          "tourCost": 53.7,
-          "commissionCost": 509.5,
+          "tours": 23,
+          "pax": 107,
+          "revenue": 2645.0,
+          "vendorCost": 1410.0,
+          "grossMargin": -16.95,
+          "tourCost": 56.2,
+          "commissionCost": 534.5,
           "processingFee": 0.0,
-          "vatAmount": 636.25,
-          "amountBeforeTax": 631.8
+          "vatAmount": 661.25,
+          "amountBeforeTax": 644.3
         },
         "GYG": {
           "tours": 10,
@@ -40621,16 +41569,16 @@ const guideStats26 = [
           "amountBeforeTax": 187.98
         },
         "Viator": {
-          "tours": 16,
-          "pax": 65,
-          "revenue": 3273.0,
-          "vendorCost": 980.0,
-          "grossMargin": -121.0,
-          "tourCost": 780.8,
-          "commissionCost": 978.6,
+          "tours": 17,
+          "pax": 73,
+          "revenue": 3433.0,
+          "vendorCost": 1040.0,
+          "grossMargin": -105.0,
+          "tourCost": 784.8,
+          "commissionCost": 1026.6,
           "processingFee": 0.0,
-          "vatAmount": 654.6,
-          "amountBeforeTax": 533.6
+          "vatAmount": 686.6,
+          "amountBeforeTax": 581.6
         },
         "Musement": {
           "tours": 1,
@@ -40707,8 +41655,8 @@ const guideStats26 = [
           "amountBeforeTax": 330.0
         },
         "Thu": {
-          "tours": 22,
-          "pax": 338,
+          "tours": 23,
+          "pax": 349,
           "revenue": 1262.0,
           "vendorCost": 550.0,
           "grossMargin": 16.0,
@@ -40720,27 +41668,27 @@ const guideStats26 = [
         },
         "Sat": {
           "tours": 24,
-          "pax": 349,
-          "revenue": 1464.0,
-          "vendorCost": 680.0,
-          "grossMargin": -44.8,
-          "tourCost": 157.3,
-          "commissionCost": 321.3,
+          "pax": 345,
+          "revenue": 1624.0,
+          "vendorCost": 740.0,
+          "grossMargin": -28.8,
+          "tourCost": 161.3,
+          "commissionCost": 369.3,
           "processingFee": 0.0,
-          "vatAmount": 350.2,
-          "amountBeforeTax": 305.4
+          "vatAmount": 382.2,
+          "amountBeforeTax": 353.4
         },
         "Sun": {
-          "tours": 21,
-          "pax": 402,
-          "revenue": 980.0,
-          "vendorCost": 360.0,
-          "grossMargin": 18.5,
-          "tourCost": 189.3,
-          "commissionCost": 185.0,
+          "tours": 22,
+          "pax": 407,
+          "revenue": 1080.0,
+          "vendorCost": 420.0,
+          "grossMargin": 6.0,
+          "tourCost": 191.8,
+          "commissionCost": 210.0,
           "processingFee": 0.0,
-          "vatAmount": 227.2,
-          "amountBeforeTax": 245.7
+          "vatAmount": 252.2,
+          "amountBeforeTax": 258.2
         },
         "Tue": {
           "tours": 17,
@@ -40793,16 +41741,16 @@ const guideStats26 = [
           "amountBeforeTax": 712.8
         },
         "10": {
-          "tours": 78,
-          "pax": 837,
-          "revenue": 6000.0,
-          "vendorCost": 2490.0,
-          "grossMargin": -603.77,
-          "tourCost": 1167.22,
-          "commissionCost": 1606.3,
+          "tours": 80,
+          "pax": 849,
+          "revenue": 6260.0,
+          "vendorCost": 2610.0,
+          "grossMargin": -600.27,
+          "tourCost": 1173.72,
+          "commissionCost": 1679.3,
           "processingFee": 0.0,
-          "vatAmount": 1340.25,
-          "amountBeforeTax": 736.48
+          "vatAmount": 1397.25,
+          "amountBeforeTax": 796.98
         },
         "17": {
           "tours": 20,
@@ -40903,16 +41851,16 @@ const guideStats26 = [
           "amountBeforeTax": 41.8
         },
         "shoulder": {
-          "tours": 56,
-          "pax": 576,
-          "revenue": 5020.0,
-          "vendorCost": 1850.0,
-          "grossMargin": 6.0,
-          "tourCost": 909.4,
-          "commissionCost": 1117.3,
+          "tours": 58,
+          "pax": 588,
+          "revenue": 5280.0,
+          "vendorCost": 1970.0,
+          "grossMargin": 9.5,
+          "tourCost": 915.9,
+          "commissionCost": 1190.3,
           "processingFee": 0.0,
-          "vatAmount": 1137.3,
-          "amountBeforeTax": 1143.3
+          "vatAmount": 1194.3,
+          "amountBeforeTax": 1203.8
         },
         "high": {
           "tours": 79,
@@ -40954,7 +41902,7 @@ const guideStats26 = [
         },
         "11-20": {
           "tours": 36,
-          "pax": 545,
+          "pax": 544,
           "revenue": 1200.0,
           "vendorCost": 330.0,
           "grossMargin": 420.0,
@@ -40965,16 +41913,16 @@ const guideStats26 = [
           "amountBeforeTax": 720.0
         },
         "5-10": {
-          "tours": 24,
-          "pax": 176,
-          "revenue": 3752.0,
-          "vendorCost": 1000.0,
-          "grossMargin": 337.48,
-          "tourCost": 629.32,
-          "commissionCost": 927.4,
+          "tours": 26,
+          "pax": 189,
+          "revenue": 4012.0,
+          "vendorCost": 1120.0,
+          "grossMargin": 340.98,
+          "tourCost": 635.82,
+          "commissionCost": 1000.4,
           "processingFee": 0.0,
-          "vatAmount": 857.8,
-          "amountBeforeTax": 1195.28
+          "vatAmount": 914.8,
+          "amountBeforeTax": 1255.78
         },
         "30+": {
           "tours": 19,
@@ -41435,8 +42383,8 @@ const guideStats26 = [
           "amountBeforeTax": 105.0
         },
         "40": {
-          "tours": 3,
-          "pax": 19,
+          "tours": 2,
+          "pax": 7,
           "revenue": 258.0,
           "vendorCost": 120.0,
           "grossMargin": -37.4,
@@ -41517,6 +42465,18 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 0.0,
           "amountBeforeTax": 0.0
+        },
+        "49": {
+          "tours": 3,
+          "pax": 24,
+          "revenue": 260.0,
+          "vendorCost": 120.0,
+          "grossMargin": 3.5,
+          "tourCost": 6.5,
+          "commissionCost": 73.0,
+          "processingFee": 0.0,
+          "vatAmount": 57.0,
+          "amountBeforeTax": 60.5
         }
       },
       "byMonth": {
@@ -41629,8 +42589,8 @@ const guideStats26 = [
           "amountBeforeTax": 559.68
         },
         "10": {
-          "tours": 10,
-          "pax": 124,
+          "tours": 9,
+          "pax": 112,
           "revenue": 260.0,
           "vendorCost": 240.0,
           "grossMargin": -121.5,
@@ -41651,12 +42611,24 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 50.0,
           "amountBeforeTax": 80.0
+        },
+        "12": {
+          "tours": 3,
+          "pax": 24,
+          "revenue": 260.0,
+          "vendorCost": 120.0,
+          "grossMargin": 3.5,
+          "tourCost": 6.5,
+          "commissionCost": 73.0,
+          "processingFee": 0.0,
+          "vatAmount": 57.0,
+          "amountBeforeTax": 60.5
         }
       },
       "byBillingMethod": {
         "POS": {
           "tours": 97,
-          "pax": 2017,
+          "pax": 2016,
           "revenue": 210.0,
           "vendorCost": 180.0,
           "grossMargin": -22.5,
@@ -41667,22 +42639,22 @@ const guideStats26 = [
           "amountBeforeTax": 30.0
         },
         "CPP": {
-          "tours": 61,
-          "pax": 300,
-          "revenue": 9609.0,
-          "vendorCost": 3740.0,
-          "grossMargin": 181.08,
-          "tourCost": 1422.62,
-          "commissionCost": 2038.6,
+          "tours": 63,
+          "pax": 313,
+          "revenue": 9869.0,
+          "vendorCost": 3860.0,
+          "grossMargin": 184.58,
+          "tourCost": 1429.12,
+          "commissionCost": 2111.6,
           "processingFee": 0.0,
-          "vatAmount": 2226.7,
-          "amountBeforeTax": 2407.78
+          "vatAmount": 2283.7,
+          "amountBeforeTax": 2468.28
         }
       },
       "byPaymentMethod": {
         "cash": {
           "tours": 96,
-          "pax": 2014,
+          "pax": 2013,
           "revenue": 120.0,
           "vendorCost": 120.0,
           "grossMargin": -30.0,
@@ -41693,16 +42665,16 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "bank trf": {
-          "tours": 51,
-          "pax": 217,
-          "revenue": 7739.0,
-          "vendorCost": 3120.0,
-          "grossMargin": -395.62,
-          "tourCost": 1216.82,
-          "commissionCost": 2038.6,
+          "tours": 53,
+          "pax": 230,
+          "revenue": 7999.0,
+          "vendorCost": 3240.0,
+          "grossMargin": -392.12,
+          "tourCost": 1223.32,
+          "commissionCost": 2111.6,
           "processingFee": 0.0,
-          "vatAmount": 1759.2,
-          "amountBeforeTax": 1363.58
+          "vatAmount": 1816.2,
+          "amountBeforeTax": 1424.08
         },
         "card": {
           "tours": 11,
@@ -41719,16 +42691,16 @@ const guideStats26 = [
       },
       "byGuidePaxBand": {
         "11+": {
-          "tours": 92,
-          "pax": 2053,
-          "revenue": 1500.0,
-          "vendorCost": 450.0,
-          "grossMargin": 438.0,
-          "tourCost": 4.0,
-          "commissionCost": 240.0,
+          "tours": 93,
+          "pax": 2060,
+          "revenue": 1660.0,
+          "vendorCost": 510.0,
+          "grossMargin": 454.0,
+          "tourCost": 8.0,
+          "commissionCost": 288.0,
           "processingFee": 0.0,
-          "vatAmount": 368.0,
-          "amountBeforeTax": 806.0
+          "vatAmount": 400.0,
+          "amountBeforeTax": 854.0
         },
         "1-5": {
           "tours": 43,
@@ -41743,30 +42715,30 @@ const guideStats26 = [
           "amountBeforeTax": 354.6
         },
         "6-10": {
-          "tours": 23,
-          "pax": 150,
-          "revenue": 3973.0,
-          "vendorCost": 1180.0,
-          "grossMargin": 361.13,
-          "tourCost": 627.32,
-          "commissionCost": 888.5,
+          "tours": 24,
+          "pax": 155,
+          "revenue": 4073.0,
+          "vendorCost": 1240.0,
+          "grossMargin": 348.63,
+          "tourCost": 629.82,
+          "commissionCost": 913.5,
           "processingFee": 0.0,
-          "vatAmount": 916.05,
-          "amountBeforeTax": 1277.18
+          "vatAmount": 941.05,
+          "amountBeforeTax": 1289.68
         }
       },
       "byPriceType": {
         "per pax": {
-          "tours": 148,
-          "pax": 2209,
-          "revenue": 7844.0,
-          "vendorCost": 3270.0,
-          "grossMargin": -443.92,
-          "tourCost": 1422.62,
-          "commissionCost": 1803.6,
+          "tours": 150,
+          "pax": 2221,
+          "revenue": 8104.0,
+          "vendorCost": 3390.0,
+          "grossMargin": -440.42,
+          "tourCost": 1429.12,
+          "commissionCost": 1876.6,
           "processingFee": 0.0,
-          "vatAmount": 1791.7,
-          "amountBeforeTax": 1347.78
+          "vatAmount": 1848.7,
+          "amountBeforeTax": 1408.28
         },
         "per group": {
           "tours": 10,
@@ -41783,16 +42755,16 @@ const guideStats26 = [
       },
       "byTourType": {
         "best": {
-          "tours": 28,
-          "pax": 116,
-          "revenue": 2320.0,
-          "vendorCost": 1680.0,
-          "grossMargin": -571.2,
-          "tourCost": 35.0,
-          "commissionCost": 631.2,
+          "tours": 30,
+          "pax": 129,
+          "revenue": 2580.0,
+          "vendorCost": 1800.0,
+          "grossMargin": -567.7,
+          "tourCost": 41.5,
+          "commissionCost": 704.2,
           "processingFee": 0.0,
-          "vatAmount": 545.0,
-          "amountBeforeTax": -26.2
+          "vatAmount": 602.0,
+          "amountBeforeTax": 34.3
         },
         "old": {
           "tours": 5,
@@ -42823,21 +43795,21 @@ const guideStats26 = [
       },
       "esp": {
         "free": {
-          "tours": 149,
-          "pax": 2371
+          "tours": 154,
+          "pax": 2431
         },
         "paid": {
-          "tours": 46,
-          "pax": 199
+          "tours": 50,
+          "pax": 234
         },
         "byType": {
           "best": {
-            "tours": 20,
-            "pax": 73
+            "tours": 22,
+            "pax": 78
           },
           "big": {
-            "tours": 3,
-            "pax": 9
+            "tours": 5,
+            "pax": 39
           },
           "food": {
             "tours": 2,
@@ -42962,12 +43934,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 4,
-              "pax": 46
+              "tours": 6,
+              "pax": 70
             },
             "paid": {
-              "tours": 1,
-              "pax": 2
+              "tours": 3,
+              "pax": 26
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 3,
+              "pax": 36
+            },
+            "paid": {
+              "tours": 2,
+              "pax": 11
             }
           }
         },
@@ -44451,6 +45434,76 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-23": {
+            "free": {
+              "tours": 1,
+              "pax": 7
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-28": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11-29": {
+            "free": {
+              "tours": 1,
+              "pax": 17
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 22
+            }
+          },
+          "12-1": {
+            "free": {
+              "tours": 1,
+              "pax": 13
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-2": {
+            "free": {
+              "tours": 1,
+              "pax": 6
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 8
+            }
+          },
+          "12-4": {
+            "free": {
+              "tours": 1,
+              "pax": 17
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-5": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 3
+            }
           }
         },
         "byMonthType": {
@@ -44552,8 +45605,22 @@ const guideStats26 = [
           },
           "11": {
             "best": {
+              "tours": 2,
+              "pax": 4
+            },
+            "big": {
               "tours": 1,
-              "pax": 2
+              "pax": 22
+            }
+          },
+          "12": {
+            "big": {
+              "tours": 1,
+              "pax": 8
+            },
+            "best": {
+              "tours": 1,
+              "pax": 3
             }
           }
         },
@@ -44827,6 +45894,30 @@ const guideStats26 = [
               "tours": 1,
               "pax": 2
             }
+          },
+          "11-28": {
+            "best": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11-29": {
+            "big": {
+              "tours": 1,
+              "pax": 22
+            }
+          },
+          "12-2": {
+            "big": {
+              "tours": 1,
+              "pax": 8
+            }
+          },
+          "12-5": {
+            "best": {
+              "tours": 1,
+              "pax": 3
+            }
           }
         }
       },
@@ -44847,25 +45938,25 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 149,
-          "pax": 2371
+          "tours": 154,
+          "pax": 2431
         },
         "paid": {
-          "tours": 93,
-          "pax": 488
+          "tours": 97,
+          "pax": 523
         },
         "byType": {
           "best": {
-            "tours": 38,
-            "pax": 206
+            "tours": 40,
+            "pax": 211
           },
           "food PR": {
             "tours": 9,
             "pax": 33
           },
           "big": {
-            "tours": 4,
-            "pax": 31
+            "tours": 6,
+            "pax": 61
           },
           "food": {
             "tours": 15,
@@ -44994,12 +46085,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
+              "tours": 6,
+              "pax": 70
+            },
+            "paid": {
               "tours": 4,
-              "pax": 46
+              "pax": 38
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 3,
+              "pax": 36
             },
             "paid": {
               "tours": 2,
-              "pax": 14
+              "pax": 11
             }
           }
         },
@@ -46762,6 +47864,76 @@ const guideStats26 = [
             "paid": {
               "tours": 0,
               "pax": 0
+            }
+          },
+          "11-23": {
+            "free": {
+              "tours": 1,
+              "pax": 7
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "11-28": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11-29": {
+            "free": {
+              "tours": 1,
+              "pax": 17
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 22
+            }
+          },
+          "12-1": {
+            "free": {
+              "tours": 1,
+              "pax": 13
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-2": {
+            "free": {
+              "tours": 1,
+              "pax": 6
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 8
+            }
+          },
+          "12-4": {
+            "free": {
+              "tours": 1,
+              "pax": 17
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-5": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 3
             }
           }
         },
@@ -46906,8 +48078,12 @@ const guideStats26 = [
               "pax": 12
             },
             "best": {
+              "tours": 2,
+              "pax": 4
+            },
+            "big": {
               "tours": 1,
-              "pax": 2
+              "pax": 22
             }
           },
           "1": {
@@ -46934,6 +48110,16 @@ const guideStats26 = [
             "food": {
               "tours": 1,
               "pax": 2
+            }
+          },
+          "12": {
+            "big": {
+              "tours": 1,
+              "pax": 8
+            },
+            "best": {
+              "tours": 1,
+              "pax": 3
             }
           }
         },
@@ -47475,23 +48661,47 @@ const guideStats26 = [
               "tours": 1,
               "pax": 2
             }
+          },
+          "11-28": {
+            "best": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11-29": {
+            "big": {
+              "tours": 1,
+              "pax": 22
+            }
+          },
+          "12-2": {
+            "big": {
+              "tours": 1,
+              "pax": 8
+            }
+          },
+          "12-5": {
+            "best": {
+              "tours": 1,
+              "pax": 3
+            }
           }
         }
       }
     },
     "mgmt": {
-      "revenue": 13362.5,
-      "vendorCost": 5720.0,
-      "grossMargin": -18.5,
-      "tourCost": 1985.44,
-      "commissionCost": 2559.69,
+      "revenue": 13962.5,
+      "vendorCost": 5980.0,
+      "grossMargin": 19.0,
+      "tourCost": 1987.94,
+      "commissionCost": 2709.69,
       "processingFee": 0.0,
-      "vatAmount": 3115.88,
-      "amountBeforeTax": 3097.37,
+      "vatAmount": 3265.88,
+      "amountBeforeTax": 3284.87,
       "byChannel": {
         "web": {
-          "tours": 153,
-          "pax": 2422,
+          "tours": 158,
+          "pax": 2482,
           "revenue": 1095.5,
           "vendorCost": 280.0,
           "grossMargin": 331.82,
@@ -47502,16 +48712,16 @@ const guideStats26 = [
           "amountBeforeTax": 605.7
         },
         "OTA": {
-          "tours": 75,
-          "pax": 287,
-          "revenue": 10032.0,
-          "vendorCost": 4590.0,
-          "grossMargin": -770.28,
-          "tourCost": 1369.34,
-          "commissionCost": 2559.69,
+          "tours": 79,
+          "pax": 322,
+          "revenue": 10632.0,
+          "vendorCost": 4850.0,
+          "grossMargin": -732.78,
+          "tourCost": 1371.84,
+          "commissionCost": 2709.69,
           "processingFee": 0.0,
-          "vatAmount": 2283.25,
-          "amountBeforeTax": 1512.97
+          "vatAmount": 2433.25,
+          "amountBeforeTax": 1700.47
         },
         "b2b": {
           "tours": 8,
@@ -47540,8 +48750,8 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 153,
-          "pax": 2422,
+          "tours": 158,
+          "pax": 2482,
           "revenue": 1095.5,
           "vendorCost": 280.0,
           "grossMargin": 331.82,
@@ -47552,16 +48762,16 @@ const guideStats26 = [
           "amountBeforeTax": 605.7
         },
         "Civitatis": {
-          "tours": 32,
-          "pax": 85,
-          "revenue": 2797.0,
-          "vendorCost": 1970.0,
-          "grossMargin": -366.5,
-          "tourCost": 48.5,
-          "commissionCost": 445.75,
+          "tours": 36,
+          "pax": 120,
+          "revenue": 3397.0,
+          "vendorCost": 2230.0,
+          "grossMargin": -329.0,
+          "tourCost": 51.0,
+          "commissionCost": 595.75,
           "processingFee": 0.0,
-          "vatAmount": 699.25,
-          "amountBeforeTax": 332.75
+          "vatAmount": 849.25,
+          "amountBeforeTax": 520.25
         },
         "GYG": {
           "tours": 19,
@@ -47698,20 +48908,20 @@ const guideStats26 = [
       },
       "byDow": {
         "Sun": {
-          "tours": 38,
-          "pax": 503,
-          "revenue": 3108.5,
-          "vendorCost": 1090.0,
-          "grossMargin": 59.73,
+          "tours": 40,
+          "pax": 542,
+          "revenue": 3358.5,
+          "vendorCost": 1160.0,
+          "grossMargin": 114.73,
           "tourCost": 665.1,
-          "commissionCost": 561.04,
+          "commissionCost": 623.54,
           "processingFee": 0.0,
-          "vatAmount": 732.62,
-          "amountBeforeTax": 792.36
+          "vatAmount": 795.12,
+          "amountBeforeTax": 909.86
         },
         "Tue": {
-          "tours": 31,
-          "pax": 271,
+          "tours": 32,
+          "pax": 284,
           "revenue": 1662.0,
           "vendorCost": 910.0,
           "grossMargin": -111.2,
@@ -47722,20 +48932,20 @@ const guideStats26 = [
           "amountBeforeTax": 282.9
         },
         "Wed": {
-          "tours": 33,
-          "pax": 292,
-          "revenue": 1388.0,
-          "vendorCost": 670.0,
-          "grossMargin": -127.05,
+          "tours": 35,
+          "pax": 306,
+          "revenue": 1638.0,
+          "vendorCost": 740.0,
+          "grossMargin": -72.05,
           "tourCost": 282.65,
-          "commissionCost": 223.3,
+          "commissionCost": 285.8,
           "processingFee": 0.0,
-          "vatAmount": 339.1,
-          "amountBeforeTax": 212.05
+          "vatAmount": 401.6,
+          "amountBeforeTax": 329.55
         },
         "Mon": {
-          "tours": 41,
-          "pax": 454,
+          "tours": 42,
+          "pax": 461,
           "revenue": 2411.0,
           "vendorCost": 990.0,
           "grossMargin": 319.15,
@@ -47758,8 +48968,8 @@ const guideStats26 = [
           "amountBeforeTax": 193.0
         },
         "Fri": {
-          "tours": 33,
-          "pax": 408,
+          "tours": 34,
+          "pax": 425,
           "revenue": 1253.0,
           "vendorCost": 610.0,
           "grossMargin": -21.45,
@@ -47770,16 +48980,16 @@ const guideStats26 = [
           "amountBeforeTax": 276.9
         },
         "Sat": {
-          "tours": 30,
-          "pax": 404,
-          "revenue": 1930.0,
-          "vendorCost": 720.0,
-          "grossMargin": 27.86,
-          "tourCost": 311.09,
-          "commissionCost": 437.95,
+          "tours": 32,
+          "pax": 409,
+          "revenue": 2030.0,
+          "vendorCost": 840.0,
+          "grossMargin": -44.64,
+          "tourCost": 313.59,
+          "commissionCost": 462.95,
           "processingFee": 0.0,
-          "vatAmount": 433.1,
-          "amountBeforeTax": 460.96
+          "vatAmount": 458.1,
+          "amountBeforeTax": 413.46
         }
       },
       "byTime": {
@@ -47796,28 +49006,28 @@ const guideStats26 = [
           "amountBeforeTax": 1245.2
         },
         "10": {
-          "tours": 106,
-          "pax": 1003,
-          "revenue": 6181.0,
-          "vendorCost": 3070.0,
-          "grossMargin": -990.69,
-          "tourCost": 1003.54,
-          "commissionCost": 1713.4,
+          "tours": 113,
+          "pax": 1068,
+          "revenue": 6281.0,
+          "vendorCost": 3190.0,
+          "grossMargin": -1063.19,
+          "tourCost": 1006.04,
+          "commissionCost": 1738.4,
           "processingFee": 0.0,
-          "vatAmount": 1384.75,
-          "amountBeforeTax": 394.06
+          "vatAmount": 1409.75,
+          "amountBeforeTax": 346.56
         },
         "17": {
-          "tours": 46,
-          "pax": 780,
-          "revenue": 428.0,
-          "vendorCost": 180.0,
-          "grossMargin": 32.2,
+          "tours": 47,
+          "pax": 802,
+          "revenue": 678.0,
+          "vendorCost": 250.0,
+          "grossMargin": 87.2,
           "tourCost": 48.8,
-          "commissionCost": 66.25,
+          "commissionCost": 128.75,
           "processingFee": 0.0,
-          "vatAmount": 100.75,
-          "amountBeforeTax": 132.95
+          "vatAmount": 163.25,
+          "amountBeforeTax": 250.45
         },
         "16": {
           "tours": 21,
@@ -47890,6 +49100,18 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 129.38,
           "amountBeforeTax": 257.5
+        },
+        "12": {
+          "tours": 1,
+          "pax": 8,
+          "revenue": 250.0,
+          "vendorCost": 70.0,
+          "grossMargin": 55.0,
+          "tourCost": 0.0,
+          "commissionCost": 62.5,
+          "processingFee": 0.0,
+          "vatAmount": 62.5,
+          "amountBeforeTax": 117.5
         }
       },
       "bySeason": {
@@ -47906,16 +49128,16 @@ const guideStats26 = [
           "amountBeforeTax": -10.5
         },
         "shoulder": {
-          "tours": 84,
-          "pax": 809,
-          "revenue": 5543.5,
-          "vendorCost": 2470.0,
-          "grossMargin": 180.38,
-          "tourCost": 665.0,
-          "commissionCost": 912.95,
+          "tours": 93,
+          "pax": 904,
+          "revenue": 6143.5,
+          "vendorCost": 2730.0,
+          "grossMargin": 217.88,
+          "tourCost": 667.5,
+          "commissionCost": 1062.95,
           "processingFee": 0.0,
-          "vatAmount": 1315.18,
-          "amountBeforeTax": 1495.55
+          "vatAmount": 1465.18,
+          "amountBeforeTax": 1683.05
         },
         "high": {
           "tours": 131,
@@ -47932,32 +49154,32 @@ const guideStats26 = [
       },
       "byPaxBand": {
         "5-10": {
-          "tours": 50,
-          "pax": 369,
-          "revenue": 3903.0,
-          "vendorCost": 880.0,
-          "grossMargin": 152.9,
+          "tours": 53,
+          "pax": 390,
+          "revenue": 4153.0,
+          "vendorCost": 950.0,
+          "grossMargin": 207.9,
           "tourCost": 927.5,
-          "commissionCost": 1062.4,
+          "commissionCost": 1124.9,
           "processingFee": 0.0,
-          "vatAmount": 880.2,
-          "amountBeforeTax": 1033.1
+          "vatAmount": 942.7,
+          "amountBeforeTax": 1150.6
         },
         "1-4": {
-          "tours": 81,
-          "pax": 206,
-          "revenue": 7562.0,
-          "vendorCost": 4370.0,
-          "grossMargin": -685.53,
-          "tourCost": 880.94,
-          "commissionCost": 1209.29,
+          "tours": 83,
+          "pax": 211,
+          "revenue": 7662.0,
+          "vendorCost": 4490.0,
+          "grossMargin": -758.03,
+          "tourCost": 883.44,
+          "commissionCost": 1234.29,
           "processingFee": 0.0,
-          "vatAmount": 1787.3,
-          "amountBeforeTax": 1101.77
+          "vatAmount": 1812.3,
+          "amountBeforeTax": 1054.27
         },
         "11-20": {
-          "tours": 70,
-          "pax": 1060,
+          "tours": 73,
+          "pax": 1107,
           "revenue": 1597.5,
           "vendorCost": 400.0,
           "grossMargin": 428.12,
@@ -47980,16 +49202,16 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "21-30": {
-          "tours": 37,
-          "pax": 976,
-          "revenue": 300.0,
-          "vendorCost": 70.0,
-          "grossMargin": 86.0,
+          "tours": 38,
+          "pax": 998,
+          "revenue": 550.0,
+          "vendorCost": 140.0,
+          "grossMargin": 141.0,
           "tourCost": 0.0,
-          "commissionCost": 84.0,
+          "commissionCost": 146.5,
           "processingFee": 0.0,
-          "vatAmount": 60.0,
-          "amountBeforeTax": 146.0
+          "vatAmount": 122.5,
+          "amountBeforeTax": 263.5
         }
       },
       "byWeek": {
@@ -48520,6 +49742,30 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 0.0,
           "amountBeforeTax": 0.0
+        },
+        "48": {
+          "tours": 4,
+          "pax": 48,
+          "revenue": 290.0,
+          "vendorCost": 130.0,
+          "grossMargin": 14.0,
+          "tourCost": 1.0,
+          "commissionCost": 72.5,
+          "processingFee": 0.0,
+          "vatAmount": 72.5,
+          "amountBeforeTax": 86.5
+        },
+        "49": {
+          "tours": 5,
+          "pax": 47,
+          "revenue": 310.0,
+          "vendorCost": 130.0,
+          "grossMargin": 23.5,
+          "tourCost": 1.5,
+          "commissionCost": 77.5,
+          "processingFee": 0.0,
+          "vatAmount": 77.5,
+          "amountBeforeTax": 101.0
         }
       },
       "byMonth": {
@@ -48644,22 +49890,34 @@ const guideStats26 = [
           "amountBeforeTax": 392.6
         },
         "11": {
-          "tours": 6,
-          "pax": 71,
-          "revenue": 557.5,
-          "vendorCost": 160.0,
-          "grossMargin": 85.12,
-          "tourCost": 161.0,
-          "commissionCost": 12.0,
+          "tours": 10,
+          "pax": 119,
+          "revenue": 847.5,
+          "vendorCost": 290.0,
+          "grossMargin": 99.12,
+          "tourCost": 162.0,
+          "commissionCost": 84.5,
           "processingFee": 0.0,
-          "vatAmount": 139.38,
-          "amountBeforeTax": 224.5
+          "vatAmount": 211.88,
+          "amountBeforeTax": 311.0
+        },
+        "12": {
+          "tours": 5,
+          "pax": 47,
+          "revenue": 310.0,
+          "vendorCost": 130.0,
+          "grossMargin": 23.5,
+          "tourCost": 1.5,
+          "commissionCost": 77.5,
+          "processingFee": 0.0,
+          "vatAmount": 77.5,
+          "amountBeforeTax": 101.0
         }
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 155,
-          "pax": 2401,
+          "tours": 160,
+          "pax": 2461,
           "revenue": 570.0,
           "vendorCost": 360.0,
           "grossMargin": 67.5,
@@ -48670,22 +49928,22 @@ const guideStats26 = [
           "amountBeforeTax": 210.0
         },
         "CPP": {
-          "tours": 87,
-          "pax": 348,
-          "revenue": 12792.5,
-          "vendorCost": 5360.0,
-          "grossMargin": -86.0,
-          "tourCost": 1985.44,
-          "commissionCost": 2559.69,
+          "tours": 91,
+          "pax": 383,
+          "revenue": 13392.5,
+          "vendorCost": 5620.0,
+          "grossMargin": -48.5,
+          "tourCost": 1987.94,
+          "commissionCost": 2709.69,
           "processingFee": 0.0,
-          "vatAmount": 2973.37,
-          "amountBeforeTax": 2887.37
+          "vatAmount": 3123.37,
+          "amountBeforeTax": 3074.87
         }
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 150,
-          "pax": 2385,
+          "tours": 155,
+          "pax": 2445,
           "revenue": 90.0,
           "vendorCost": 60.0,
           "grossMargin": 7.5,
@@ -48696,16 +49954,16 @@ const guideStats26 = [
           "amountBeforeTax": 30.0
         },
         "bank trf": {
-          "tours": 79,
-          "pax": 310,
-          "revenue": 11324.5,
-          "vendorCost": 4880.0,
-          "grossMargin": -455.1,
-          "tourCost": 1733.54,
-          "commissionCost": 2559.69,
+          "tours": 83,
+          "pax": 345,
+          "revenue": 11924.5,
+          "vendorCost": 5140.0,
+          "grossMargin": -417.6,
+          "tourCost": 1736.04,
+          "commissionCost": 2709.69,
           "processingFee": 0.0,
-          "vatAmount": 2606.37,
-          "amountBeforeTax": 2151.27
+          "vatAmount": 2756.37,
+          "amountBeforeTax": 2338.77
         },
         "card": {
           "tours": 12,
@@ -48722,92 +49980,92 @@ const guideStats26 = [
       },
       "byGuidePaxBand": {
         "6-10": {
-          "tours": 37,
-          "pax": 243,
-          "revenue": 2983.0,
-          "vendorCost": 990.0,
-          "grossMargin": -19.15,
+          "tours": 40,
+          "pax": 264,
+          "revenue": 3233.0,
+          "vendorCost": 1060.0,
+          "grossMargin": 35.85,
           "tourCost": 589.8,
-          "commissionCost": 743.4,
+          "commissionCost": 805.9,
           "processingFee": 0.0,
-          "vatAmount": 678.95,
-          "amountBeforeTax": 659.8
+          "vatAmount": 741.45,
+          "amountBeforeTax": 777.3
         },
         "1-5": {
-          "tours": 79,
-          "pax": 225,
-          "revenue": 7828.0,
-          "vendorCost": 3940.0,
-          "grossMargin": -563.98,
-          "tourCost": 1211.64,
-          "commissionCost": 1402.29,
+          "tours": 81,
+          "pax": 230,
+          "revenue": 7928.0,
+          "vendorCost": 4060.0,
+          "grossMargin": -636.48,
+          "tourCost": 1214.14,
+          "commissionCost": 1427.29,
           "processingFee": 0.0,
-          "vatAmount": 1838.05,
-          "amountBeforeTax": 1274.07
+          "vatAmount": 1863.05,
+          "amountBeforeTax": 1226.57
         },
         "11+": {
-          "tours": 126,
-          "pax": 2281,
-          "revenue": 2551.5,
-          "vendorCost": 790.0,
-          "grossMargin": 564.62,
+          "tours": 130,
+          "pax": 2350,
+          "revenue": 2801.5,
+          "vendorCost": 860.0,
+          "grossMargin": 619.62,
           "tourCost": 184.0,
-          "commissionCost": 414.0,
+          "commissionCost": 476.5,
           "processingFee": 0.0,
-          "vatAmount": 598.88,
-          "amountBeforeTax": 1163.5
+          "vatAmount": 661.38,
+          "amountBeforeTax": 1281.0
         }
       },
       "byPriceType": {
         "per pax": {
-          "tours": 232,
-          "pax": 2676,
-          "revenue": 11537.5,
-          "vendorCost": 5080.0,
-          "grossMargin": -433.76,
-          "tourCost": 1985.44,
-          "commissionCost": 2217.44,
+          "tours": 239,
+          "pax": 2741,
+          "revenue": 11637.5,
+          "vendorCost": 5200.0,
+          "grossMargin": -506.26,
+          "tourCost": 1987.94,
+          "commissionCost": 2242.44,
           "processingFee": 0.0,
-          "vatAmount": 2688.37,
-          "amountBeforeTax": 2254.62
+          "vatAmount": 2713.37,
+          "amountBeforeTax": 2207.12
         },
         "per group": {
-          "tours": 10,
-          "pax": 73,
-          "revenue": 1825.0,
-          "vendorCost": 640.0,
-          "grossMargin": 415.25,
+          "tours": 12,
+          "pax": 103,
+          "revenue": 2325.0,
+          "vendorCost": 780.0,
+          "grossMargin": 525.25,
           "tourCost": 0.0,
-          "commissionCost": 342.25,
+          "commissionCost": 467.25,
           "processingFee": 0.0,
-          "vatAmount": 427.5,
-          "amountBeforeTax": 842.75
+          "vatAmount": 552.5,
+          "amountBeforeTax": 1077.75
         }
       },
       "byTourType": {
         "best": {
-          "tours": 38,
-          "pax": 154,
-          "revenue": 3080.0,
-          "vendorCost": 2280.0,
-          "grossMargin": -852.0,
-          "tourCost": 48.0,
-          "commissionCost": 876.0,
+          "tours": 40,
+          "pax": 159,
+          "revenue": 3180.0,
+          "vendorCost": 2400.0,
+          "grossMargin": -924.5,
+          "tourCost": 50.5,
+          "commissionCost": 901.0,
           "processingFee": 0.0,
-          "vatAmount": 728.0,
-          "amountBeforeTax": -124.0
+          "vatAmount": 753.0,
+          "amountBeforeTax": -171.5
         },
         "big": {
-          "tours": 4,
-          "pax": 31,
-          "revenue": 900.0,
-          "vendorCost": 280.0,
-          "grossMargin": 176.0,
+          "tours": 6,
+          "pax": 61,
+          "revenue": 1400.0,
+          "vendorCost": 420.0,
+          "grossMargin": 286.0,
           "tourCost": 0.0,
-          "commissionCost": 234.0,
+          "commissionCost": 359.0,
           "processingFee": 0.0,
-          "vatAmount": 210.0,
-          "amountBeforeTax": 386.0
+          "vatAmount": 335.0,
+          "amountBeforeTax": 621.0
         },
         "food": {
           "tours": 15,
@@ -48904,8 +50162,8 @@ const guideStats26 = [
       },
       "esp": {
         "free": {
-          "tours": 128,
-          "pax": 2406
+          "tours": 131,
+          "pax": 2474
         },
         "paid": {
           "tours": 48,
@@ -49039,8 +50297,19 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 4,
-              "pax": 68
+              "tours": 5,
+              "pax": 72
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 64
             },
             "paid": {
               "tours": 0,
@@ -50398,6 +51667,36 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-27": {
+            "free": {
+              "tours": 1,
+              "pax": 4
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-5": {
+            "free": {
+              "tours": 1,
+              "pax": 25
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 1,
+              "pax": 39
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
           }
         },
         "byMonthType": {
@@ -50792,8 +52091,8 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 129,
-          "pax": 2432
+          "tours": 132,
+          "pax": 2500
         },
         "paid": {
           "tours": 48,
@@ -50927,8 +52226,19 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 4,
-              "pax": 68
+              "tours": 5,
+              "pax": 72
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 64
             },
             "paid": {
               "tours": 0,
@@ -52286,6 +53596,36 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-27": {
+            "free": {
+              "tours": 1,
+              "pax": 4
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-5": {
+            "free": {
+              "tours": 1,
+              "pax": 25
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 1,
+              "pax": 39
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
           }
         },
         "byMonthType": {
@@ -52687,8 +54027,8 @@ const guideStats26 = [
           "amountBeforeTax": 1048.06
         },
         "web": {
-          "tours": 132,
-          "pax": 2491,
+          "tours": 135,
+          "pax": 2559,
           "revenue": 665.0,
           "vendorCost": 180.0,
           "grossMargin": 318.75,
@@ -52725,8 +54065,8 @@ const guideStats26 = [
           "amountBeforeTax": 1125.0
         },
         "FST": {
-          "tours": 132,
-          "pax": 2491,
+          "tours": 135,
+          "pax": 2559,
           "revenue": 665.0,
           "vendorCost": 180.0,
           "grossMargin": 318.75,
@@ -52823,8 +54163,8 @@ const guideStats26 = [
       },
       "byDow": {
         "Fri": {
-          "tours": 32,
-          "pax": 518,
+          "tours": 33,
+          "pax": 522,
           "revenue": 1199.0,
           "vendorCost": 610.0,
           "grossMargin": 230.25,
@@ -52835,8 +54175,8 @@ const guideStats26 = [
           "amountBeforeTax": 528.0
         },
         "Sat": {
-          "tours": 30,
-          "pax": 511,
+          "tours": 31,
+          "pax": 536,
           "revenue": 1038.0,
           "vendorCost": 480.0,
           "grossMargin": 213.5,
@@ -52883,8 +54223,8 @@ const guideStats26 = [
           "amountBeforeTax": 62.5
         },
         "Sun": {
-          "tours": 36,
-          "pax": 526,
+          "tours": 37,
+          "pax": 565,
           "revenue": 1329.0,
           "vendorCost": 720.0,
           "grossMargin": 232.11,
@@ -52909,8 +54249,8 @@ const guideStats26 = [
       },
       "byTime": {
         "10": {
-          "tours": 64,
-          "pax": 895,
+          "tours": 67,
+          "pax": 963,
           "revenue": 1430.0,
           "vendorCost": 960.0,
           "grossMargin": -171.5,
@@ -52995,8 +54335,8 @@ const guideStats26 = [
           "amountBeforeTax": 50.0
         },
         "shoulder": {
-          "tours": 58,
-          "pax": 778,
+          "tours": 61,
+          "pax": 846,
           "revenue": 1362.0,
           "vendorCost": 840.0,
           "grossMargin": 88.8,
@@ -53033,8 +54373,8 @@ const guideStats26 = [
           "amountBeforeTax": 1308.5
         },
         "30+": {
-          "tours": 13,
-          "pax": 453,
+          "tours": 14,
+          "pax": 492,
           "revenue": 350.0,
           "vendorCost": 60.0,
           "grossMargin": 202.5,
@@ -53045,8 +54385,8 @@ const guideStats26 = [
           "amountBeforeTax": 290.0
         },
         "1-4": {
-          "tours": 45,
-          "pax": 119,
+          "tours": 46,
+          "pax": 123,
           "revenue": 2750.0,
           "vendorCost": 2220.0,
           "grossMargin": -367.04,
@@ -53069,8 +54409,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "21-30": {
-          "tours": 40,
-          "pax": 1022,
+          "tours": 41,
+          "pax": 1047,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -53621,6 +54961,30 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 0.0,
           "amountBeforeTax": 0.0
+        },
+        "48": {
+          "tours": 1,
+          "pax": 4,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
+        },
+        "49": {
+          "tours": 2,
+          "pax": 64,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
         }
       },
       "byMonth": {
@@ -53745,8 +55109,20 @@ const guideStats26 = [
           "amountBeforeTax": 208.0
         },
         "11": {
-          "tours": 4,
-          "pax": 68,
+          "tours": 5,
+          "pax": 72,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
+        },
+        "12": {
+          "tours": 2,
+          "pax": 64,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -53771,8 +55147,8 @@ const guideStats26 = [
           "amountBeforeTax": 1497.06
         },
         "POS": {
-          "tours": 143,
-          "pax": 2489,
+          "tours": 146,
+          "pax": 2557,
           "revenue": 1256.0,
           "vendorCost": 840.0,
           "grossMargin": 102.0,
@@ -53797,8 +55173,8 @@ const guideStats26 = [
           "amountBeforeTax": 1048.06
         },
         "cash": {
-          "tours": 131,
-          "pax": 2452,
+          "tours": 134,
+          "pax": 2520,
           "revenue": 110.0,
           "vendorCost": 120.0,
           "grossMargin": -37.5,
@@ -53835,8 +55211,8 @@ const guideStats26 = [
           "amountBeforeTax": 1152.96
         },
         "11+": {
-          "tours": 109,
-          "pax": 2333,
+          "tours": 111,
+          "pax": 2397,
           "revenue": 781.0,
           "vendorCost": 190.0,
           "grossMargin": 373.75,
@@ -53847,8 +55223,8 @@ const guideStats26 = [
           "amountBeforeTax": 569.0
         },
         "1-5": {
-          "tours": 34,
-          "pax": 92,
+          "tours": 35,
+          "pax": 96,
           "revenue": 1885.0,
           "vendorCost": 1560.0,
           "grossMargin": -278.15,
@@ -53861,8 +55237,8 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 175,
-          "pax": 2591,
+          "tours": 178,
+          "pax": 2659,
           "revenue": 4796.0,
           "vendorCost": 2830.0,
           "grossMargin": 429.96,
@@ -54839,13 +56215,13 @@ const guideStats26 = [
           "pax": 0
         },
         "paid": {
-          "tours": 2,
-          "pax": 5
+          "tours": 3,
+          "pax": 7
         },
         "byType": {
           "big": {
-            "tours": 1,
-            "pax": 3
+            "tours": 2,
+            "pax": 5
           },
           "old": {
             "tours": 1,
@@ -54866,6 +56242,17 @@ const guideStats26 = [
           },
           "8": {
             "name": "Kol",
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11": {
+            "name": "Stu",
             "free": {
               "tours": 0,
               "pax": 0
@@ -54896,6 +56283,16 @@ const guideStats26 = [
               "tours": 1,
               "pax": 2
             }
+          },
+          "11-27": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
           }
         },
         "byMonthType": {
@@ -54907,6 +56304,12 @@ const guideStats26 = [
           },
           "8": {
             "old": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11": {
+            "big": {
               "tours": 1,
               "pax": 2
             }
@@ -54924,6 +56327,12 @@ const guideStats26 = [
               "tours": 1,
               "pax": 2
             }
+          },
+          "11-27": {
+            "big": {
+              "tours": 1,
+              "pax": 2
+            }
           }
         }
       },
@@ -54933,8 +56342,8 @@ const guideStats26 = [
           "pax": 521
         },
         "paid": {
-          "tours": 34,
-          "pax": 320
+          "tours": 35,
+          "pax": 322
         },
         "byType": {
           "food": {
@@ -54958,8 +56367,8 @@ const guideStats26 = [
             "pax": 72
           },
           "big": {
-            "tours": 1,
-            "pax": 3
+            "tours": 2,
+            "pax": 5
           }
         },
         "byMonth": {
@@ -55049,6 +56458,17 @@ const guideStats26 = [
             "paid": {
               "tours": 0,
               "pax": 0
+            }
+          },
+          "11": {
+            "name": "Stu",
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
             }
           }
         },
@@ -55562,6 +56982,16 @@ const guideStats26 = [
               "tours": 1,
               "pax": 3
             }
+          },
+          "11-27": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
           }
         },
         "byMonthType": {
@@ -55657,6 +57087,12 @@ const guideStats26 = [
             "big": {
               "tours": 1,
               "pax": 3
+            }
+          },
+          "11": {
+            "big": {
+              "tours": 1,
+              "pax": 2
             }
           }
         },
@@ -55860,31 +57296,37 @@ const guideStats26 = [
               "tours": 1,
               "pax": 2
             }
+          },
+          "11-27": {
+            "big": {
+              "tours": 1,
+              "pax": 2
+            }
           }
         }
       }
     },
     "mgmt": {
-      "revenue": 5198.0,
-      "vendorCost": 2160.0,
+      "revenue": 5398.0,
+      "vendorCost": 2260.0,
       "grossMargin": 515.39,
       "tourCost": 185.0,
-      "commissionCost": 1143.66,
+      "commissionCost": 1193.66,
       "processingFee": 0.0,
-      "vatAmount": 1193.95,
-      "amountBeforeTax": 1709.34,
+      "vatAmount": 1243.95,
+      "amountBeforeTax": 1759.34,
       "byChannel": {
         "OTA": {
-          "tours": 28,
-          "pax": 115,
-          "revenue": 3990.0,
-          "vendorCost": 1790.0,
+          "tours": 29,
+          "pax": 117,
+          "revenue": 4190.0,
+          "vendorCost": 1890.0,
           "grossMargin": 19.39,
           "tourCost": 145.0,
-          "commissionCost": 1143.66,
+          "commissionCost": 1193.66,
           "processingFee": 0.0,
-          "vatAmount": 891.95,
-          "amountBeforeTax": 911.34
+          "vatAmount": 941.95,
+          "amountBeforeTax": 961.34
         },
         "b2b": {
           "tours": 1,
@@ -55913,16 +57355,16 @@ const guideStats26 = [
       },
       "bySource": {
         "Civitatis": {
-          "tours": 1,
-          "pax": 3,
-          "revenue": 200.0,
-          "vendorCost": 100.0,
+          "tours": 2,
+          "pax": 5,
+          "revenue": 400.0,
+          "vendorCost": 200.0,
           "grossMargin": 0.0,
           "tourCost": 0.0,
-          "commissionCost": 50.0,
+          "commissionCost": 100.0,
           "processingFee": 0.0,
-          "vatAmount": 50.0,
-          "amountBeforeTax": 50.0
+          "vatAmount": 100.0,
+          "amountBeforeTax": 100.0
         },
         "Viator": {
           "tours": 12,
@@ -56059,30 +57501,30 @@ const guideStats26 = [
           "amountBeforeTax": 134.12
         },
         "Fri": {
-          "tours": 12,
-          "pax": 123,
-          "revenue": 707.0,
-          "vendorCost": 250.0,
+          "tours": 13,
+          "pax": 125,
+          "revenue": 907.0,
+          "vendorCost": 350.0,
           "grossMargin": 52.39,
           "tourCost": 85.0,
-          "commissionCost": 158.46,
+          "commissionCost": 208.46,
           "processingFee": 0.0,
-          "vatAmount": 161.15,
-          "amountBeforeTax": 213.54
+          "vatAmount": 211.15,
+          "amountBeforeTax": 263.54
         }
       },
       "byTime": {
         "10": {
-          "tours": 31,
-          "pax": 325,
-          "revenue": 2448.0,
-          "vendorCost": 890.0,
+          "tours": 32,
+          "pax": 327,
+          "revenue": 2648.0,
+          "vendorCost": 990.0,
           "grossMargin": 337.96,
           "tourCost": 145.0,
-          "commissionCost": 515.94,
+          "commissionCost": 565.94,
           "processingFee": 0.0,
-          "vatAmount": 559.1,
-          "amountBeforeTax": 897.06
+          "vatAmount": 609.1,
+          "amountBeforeTax": 947.06
         },
         "11": {
           "tours": 10,
@@ -56171,16 +57613,16 @@ const guideStats26 = [
           "amountBeforeTax": 50.0
         },
         "shoulder": {
-          "tours": 21,
-          "pax": 265,
-          "revenue": 1853.0,
-          "vendorCost": 680.0,
+          "tours": 22,
+          "pax": 267,
+          "revenue": 2053.0,
+          "vendorCost": 780.0,
           "grossMargin": 392.91,
           "tourCost": 120.0,
-          "commissionCost": 219.64,
+          "commissionCost": 269.64,
           "processingFee": 0.0,
-          "vatAmount": 440.45,
-          "amountBeforeTax": 833.36
+          "vatAmount": 490.45,
+          "amountBeforeTax": 883.36
         },
         "high": {
           "tours": 48,
@@ -56197,16 +57639,16 @@ const guideStats26 = [
       },
       "byPaxBand": {
         "1-4": {
-          "tours": 25,
-          "pax": 66,
-          "revenue": 2717.0,
-          "vendorCost": 1400.0,
+          "tours": 26,
+          "pax": 68,
+          "revenue": 2917.0,
+          "vendorCost": 1500.0,
           "grossMargin": -139.05,
           "tourCost": 166.5,
-          "commissionCost": 649.5,
+          "commissionCost": 699.5,
           "processingFee": 0.0,
-          "vatAmount": 640.05,
-          "amountBeforeTax": 501.0
+          "vatAmount": 690.05,
+          "amountBeforeTax": 551.0
         },
         "11-20": {
           "tours": 13,
@@ -56485,6 +57927,18 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 0.0,
           "amountBeforeTax": 0.0
+        },
+        "48": {
+          "tours": 1,
+          "pax": 2,
+          "revenue": 200.0,
+          "vendorCost": 100.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 50.0,
+          "processingFee": 0.0,
+          "vatAmount": 50.0,
+          "amountBeforeTax": 50.0
         }
       },
       "byMonth": {
@@ -56583,20 +58037,32 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 0.0,
           "amountBeforeTax": 0.0
+        },
+        "11": {
+          "tours": 1,
+          "pax": 2,
+          "revenue": 200.0,
+          "vendorCost": 100.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 50.0,
+          "processingFee": 0.0,
+          "vatAmount": 50.0,
+          "amountBeforeTax": 50.0
         }
       },
       "byBillingMethod": {
         "CPP": {
-          "tours": 34,
-          "pax": 190,
-          "revenue": 5198.0,
-          "vendorCost": 2160.0,
+          "tours": 35,
+          "pax": 192,
+          "revenue": 5398.0,
+          "vendorCost": 2260.0,
           "grossMargin": 515.39,
           "tourCost": 185.0,
-          "commissionCost": 1143.66,
+          "commissionCost": 1193.66,
           "processingFee": 0.0,
-          "vatAmount": 1193.95,
-          "amountBeforeTax": 1709.34
+          "vatAmount": 1243.95,
+          "amountBeforeTax": 1759.34
         },
         "POS": {
           "tours": 36,
@@ -56613,16 +58079,16 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "bank trf": {
-          "tours": 28,
-          "pax": 115,
-          "revenue": 3990.0,
-          "vendorCost": 1790.0,
+          "tours": 29,
+          "pax": 117,
+          "revenue": 4190.0,
+          "vendorCost": 1890.0,
           "grossMargin": 19.39,
           "tourCost": 145.0,
-          "commissionCost": 1143.66,
+          "commissionCost": 1193.66,
           "processingFee": 0.0,
-          "vatAmount": 891.95,
-          "amountBeforeTax": 911.34
+          "vatAmount": 941.95,
+          "amountBeforeTax": 961.34
         },
         "card": {
           "tours": 6,
@@ -56651,16 +58117,16 @@ const guideStats26 = [
       },
       "byGuidePaxBand": {
         "1-5": {
-          "tours": 16,
-          "pax": 44,
-          "revenue": 1625.0,
-          "vendorCost": 760.0,
+          "tours": 17,
+          "pax": 46,
+          "revenue": 1825.0,
+          "vendorCost": 860.0,
           "grossMargin": -41.93,
           "tourCost": 166.5,
-          "commissionCost": 349.98,
+          "commissionCost": 399.98,
           "processingFee": 0.0,
-          "vatAmount": 390.45,
-          "amountBeforeTax": 348.52
+          "vatAmount": 440.45,
+          "amountBeforeTax": 398.52
         },
         "6-10": {
           "tours": 17,
@@ -56689,16 +58155,16 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per group": {
-          "tours": 7,
-          "pax": 78,
-          "revenue": 1400.0,
-          "vendorCost": 470.0,
+          "tours": 8,
+          "pax": 80,
+          "revenue": 1600.0,
+          "vendorCost": 570.0,
           "grossMargin": 485.0,
           "tourCost": 0.0,
-          "commissionCost": 95.0,
+          "commissionCost": 145.0,
           "processingFee": 0.0,
-          "vatAmount": 350.0,
-          "amountBeforeTax": 835.0
+          "vatAmount": 400.0,
+          "amountBeforeTax": 885.0
         },
         "per pax": {
           "tours": 63,
@@ -56715,16 +58181,16 @@ const guideStats26 = [
       },
       "byTourType": {
         "big": {
-          "tours": 1,
-          "pax": 3,
-          "revenue": 200.0,
-          "vendorCost": 100.0,
+          "tours": 2,
+          "pax": 5,
+          "revenue": 400.0,
+          "vendorCost": 200.0,
           "grossMargin": 0.0,
           "tourCost": 0.0,
-          "commissionCost": 50.0,
+          "commissionCost": 100.0,
           "processingFee": 0.0,
-          "vatAmount": 50.0,
-          "amountBeforeTax": 50.0
+          "vatAmount": 100.0,
+          "amountBeforeTax": 100.0
         },
         "food": {
           "tours": 4,
@@ -61665,8 +63131,8 @@ const guideStats26 = [
     "stats": {
       "eng": {
         "free": {
-          "tours": 70,
-          "pax": 1023
+          "tours": 73,
+          "pax": 1028
         },
         "paid": {
           "tours": 49,
@@ -61756,12 +63222,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 2,
+              "tours": 3,
               "pax": 0
             },
             "paid": {
               "tours": 3,
               "pax": 6
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
             }
           }
         },
@@ -62663,6 +64140,36 @@ const guideStats26 = [
             },
             "paid": {
               "tours": 1,
+              "pax": 0
+            }
+          },
+          "11-24": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-2": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-3": {
+            "free": {
+              "tours": 1,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 0,
               "pax": 0
             }
           }
@@ -63036,8 +64543,8 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 70,
-          "pax": 1023
+          "tours": 73,
+          "pax": 1028
         },
         "paid": {
           "tours": 49,
@@ -63127,12 +64634,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 2,
+              "tours": 3,
               "pax": 0
             },
             "paid": {
               "tours": 3,
               "pax": 6
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
             }
           }
         },
@@ -64036,6 +65554,36 @@ const guideStats26 = [
               "tours": 1,
               "pax": 0
             }
+          },
+          "11-24": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-2": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-3": {
+            "free": {
+              "tours": 1,
+              "pax": 5
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
           }
         },
         "byMonthType": {
@@ -64387,8 +65935,8 @@ const guideStats26 = [
       "amountBeforeTax": 1474.88,
       "byChannel": {
         "web": {
-          "tours": 77,
-          "pax": 1159,
+          "tours": 80,
+          "pax": 1181,
           "revenue": 1000.0,
           "vendorCost": 430.0,
           "grossMargin": 370.0,
@@ -64425,8 +65973,8 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 77,
-          "pax": 1159,
+          "tours": 80,
+          "pax": 1181,
           "revenue": 1000.0,
           "vendorCost": 430.0,
           "grossMargin": 370.0,
@@ -64523,8 +66071,8 @@ const guideStats26 = [
           "amountBeforeTax": 287.62
         },
         "Wed": {
-          "tours": 19,
-          "pax": 275,
+          "tours": 20,
+          "pax": 280,
           "revenue": 520.0,
           "vendorCost": 360.0,
           "grossMargin": -2.0,
@@ -64559,8 +66107,8 @@ const guideStats26 = [
           "amountBeforeTax": 178.0
         },
         "Thu": {
-          "tours": 12,
-          "pax": 165,
+          "tours": 13,
+          "pax": 171,
           "revenue": 500.0,
           "vendorCost": 180.0,
           "grossMargin": 61.5,
@@ -64571,8 +66119,8 @@ const guideStats26 = [
           "amountBeforeTax": 161.5
         },
         "Tue": {
-          "tours": 3,
-          "pax": 22,
+          "tours": 4,
+          "pax": 33,
           "revenue": 275.0,
           "vendorCost": 120.0,
           "grossMargin": 86.25,
@@ -64597,8 +66145,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "10": {
-          "tours": 49,
-          "pax": 379,
+          "tours": 52,
+          "pax": 401,
           "revenue": 5005.0,
           "vendorCost": 2530.0,
           "grossMargin": -24.37,
@@ -64659,8 +66207,8 @@ const guideStats26 = [
       },
       "bySeason": {
         "shoulder": {
-          "tours": 41,
-          "pax": 427,
+          "tours": 44,
+          "pax": 449,
           "revenue": 2410.0,
           "vendorCost": 1270.0,
           "grossMargin": 33.64,
@@ -64697,8 +66245,8 @@ const guideStats26 = [
           "amountBeforeTax": 80.0
         },
         "11-20": {
-          "tours": 35,
-          "pax": 488,
+          "tours": 36,
+          "pax": 499,
           "revenue": 880.0,
           "vendorCost": 240.0,
           "grossMargin": 227.5,
@@ -64709,8 +66257,8 @@ const guideStats26 = [
           "amountBeforeTax": 424.5
         },
         "5-10": {
-          "tours": 39,
-          "pax": 301,
+          "tours": 41,
+          "pax": 312,
           "revenue": 3190.0,
           "vendorCost": 1260.0,
           "grossMargin": 375.88,
@@ -65069,6 +66617,30 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 8.0,
           "amountBeforeTax": -46.0
+        },
+        "48": {
+          "tours": 1,
+          "pax": 11,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
+        },
+        "49": {
+          "tours": 2,
+          "pax": 11,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
         }
       },
       "byMonth": {
@@ -65145,8 +66717,8 @@ const guideStats26 = [
           "amountBeforeTax": 355.0
         },
         "11": {
-          "tours": 5,
-          "pax": 39,
+          "tours": 6,
+          "pax": 50,
           "revenue": 160.0,
           "vendorCost": 190.0,
           "grossMargin": -109.0,
@@ -65155,12 +66727,24 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 32.0,
           "amountBeforeTax": -77.0
+        },
+        "12": {
+          "tours": 2,
+          "pax": 11,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
         }
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 70,
-          "pax": 1066,
+          "tours": 73,
+          "pax": 1088,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -65197,8 +66781,8 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 72,
-          "pax": 1116,
+          "tours": 75,
+          "pax": 1138,
           "revenue": 200.0,
           "vendorCost": 120.0,
           "grossMargin": 80.0,
@@ -65259,8 +66843,8 @@ const guideStats26 = [
           "amountBeforeTax": 361.38
         },
         "1-5": {
-          "tours": 19,
-          "pax": 95,
+          "tours": 22,
+          "pax": 117,
           "revenue": 635.0,
           "vendorCost": 620.0,
           "grossMargin": -266.5,
@@ -65273,8 +66857,8 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 109,
-          "pax": 1291,
+          "tours": 112,
+          "pax": 1313,
           "revenue": 4530.0,
           "vendorCost": 2350.0,
           "grossMargin": -200.62,
@@ -70343,21 +71927,21 @@ const guideStats26 = [
     "stats": {
       "eng": {
         "free": {
-          "tours": 0,
+          "tours": 1,
           "pax": 0
         },
         "paid": {
-          "tours": 7,
-          "pax": 60
+          "tours": 9,
+          "pax": 68
         },
         "byType": {
           "best": {
-            "tours": 2,
-            "pax": 25
+            "tours": 3,
+            "pax": 31
           },
           "food": {
-            "tours": 2,
-            "pax": 9
+            "tours": 3,
+            "pax": 11
           },
           "big": {
             "tours": 1,
@@ -70400,6 +71984,28 @@ const guideStats26 = [
             "paid": {
               "tours": 3,
               "pax": 28
+            }
+          },
+          "11": {
+            "name": "Stu",
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 6
             }
           }
         },
@@ -70473,6 +72079,36 @@ const guideStats26 = [
               "tours": 1,
               "pax": 10
             }
+          },
+          "11-27": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11-29": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-2": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 6
+            }
           }
         },
         "byMonthType": {
@@ -70508,6 +72144,18 @@ const guideStats26 = [
             "old": {
               "tours": 1,
               "pax": 10
+            }
+          },
+          "11": {
+            "food": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12": {
+            "best": {
+              "tours": 1,
+              "pax": 6
             }
           }
         },
@@ -70553,17 +72201,29 @@ const guideStats26 = [
               "tours": 1,
               "pax": 10
             }
+          },
+          "11-27": {
+            "food": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12-2": {
+            "best": {
+              "tours": 1,
+              "pax": 6
+            }
           }
         }
       },
       "esp": {
         "free": {
-          "tours": 47,
-          "pax": 898
+          "tours": 49,
+          "pax": 941
         },
         "paid": {
-          "tours": 39,
-          "pax": 215
+          "tours": 40,
+          "pax": 217
         },
         "byType": {
           "best": {
@@ -70571,8 +72231,8 @@ const guideStats26 = [
             "pax": 80
           },
           "big": {
-            "tours": 6,
-            "pax": 49
+            "tours": 7,
+            "pax": 51
           },
           "war": {
             "tours": 15,
@@ -70639,8 +72299,19 @@ const guideStats26 = [
               "pax": 8
             },
             "paid": {
-              "tours": 1,
-              "pax": 2
+              "tours": 2,
+              "pax": 4
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 43
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
             }
           }
         },
@@ -71314,6 +72985,36 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-25": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12-4": {
+            "free": {
+              "tours": 1,
+              "pax": 20
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 1,
+              "pax": 23
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
           }
         },
         "byMonthType": {
@@ -71387,6 +73088,10 @@ const guideStats26 = [
           },
           "11": {
             "best": {
+              "tours": 1,
+              "pax": 2
+            },
+            "big": {
               "tours": 1,
               "pax": 2
             }
@@ -71622,6 +73327,12 @@ const guideStats26 = [
               "tours": 1,
               "pax": 2
             }
+          },
+          "11-25": {
+            "big": {
+              "tours": 1,
+              "pax": 2
+            }
           }
         }
       },
@@ -71642,25 +73353,25 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 47,
-          "pax": 898
+          "tours": 50,
+          "pax": 941
         },
         "paid": {
-          "tours": 46,
-          "pax": 275
+          "tours": 49,
+          "pax": 285
         },
         "byType": {
           "best": {
-            "tours": 17,
-            "pax": 105
+            "tours": 18,
+            "pax": 111
           },
           "food": {
-            "tours": 3,
-            "pax": 11
+            "tours": 4,
+            "pax": 13
           },
           "big": {
-            "tours": 7,
-            "pax": 63
+            "tours": 8,
+            "pax": 65
           },
           "old": {
             "tours": 4,
@@ -71719,12 +73430,23 @@ const guideStats26 = [
           "11": {
             "name": "Stu",
             "free": {
-              "tours": 3,
+              "tours": 4,
               "pax": 8
             },
             "paid": {
+              "tours": 3,
+              "pax": 6
+            }
+          },
+          "12": {
+            "name": "Pro",
+            "free": {
+              "tours": 2,
+              "pax": 43
+            },
+            "paid": {
               "tours": 1,
-              "pax": 2
+              "pax": 6
             }
           }
         },
@@ -71797,6 +73519,36 @@ const guideStats26 = [
             "paid": {
               "tours": 1,
               "pax": 10
+            }
+          },
+          "11-27": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "11-29": {
+            "free": {
+              "tours": 1,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-2": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 6
             }
           },
           "7-1": {
@@ -72458,6 +74210,36 @@ const guideStats26 = [
               "tours": 0,
               "pax": 0
             }
+          },
+          "11-25": {
+            "free": {
+              "tours": 0,
+              "pax": 0
+            },
+            "paid": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12-4": {
+            "free": {
+              "tours": 1,
+              "pax": 20
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "12-6": {
+            "free": {
+              "tours": 1,
+              "pax": 23
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
           }
         },
         "byMonthType": {
@@ -72519,6 +74301,26 @@ const guideStats26 = [
               "pax": 2
             }
           },
+          "11": {
+            "food": {
+              "tours": 1,
+              "pax": 2
+            },
+            "best": {
+              "tours": 1,
+              "pax": 2
+            },
+            "big": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12": {
+            "best": {
+              "tours": 1,
+              "pax": 6
+            }
+          },
           "7": {
             "best": {
               "tours": 5,
@@ -72535,12 +74337,6 @@ const guideStats26 = [
             "old": {
               "tours": 1,
               "pax": 5
-            }
-          },
-          "11": {
-            "best": {
-              "tours": 1,
-              "pax": 2
             }
           }
         },
@@ -72585,6 +74381,18 @@ const guideStats26 = [
             "old": {
               "tours": 1,
               "pax": 10
+            }
+          },
+          "11-27": {
+            "food": {
+              "tours": 1,
+              "pax": 2
+            }
+          },
+          "12-2": {
+            "best": {
+              "tours": 1,
+              "pax": 6
             }
           },
           "7-2": {
@@ -72816,23 +74624,29 @@ const guideStats26 = [
               "tours": 1,
               "pax": 2
             }
+          },
+          "11-25": {
+            "big": {
+              "tours": 1,
+              "pax": 2
+            }
           }
         }
       }
     },
     "mgmt": {
-      "revenue": 5995.0,
+      "revenue": 6473.0,
       "vendorCost": 120.0,
-      "grossMargin": 3146.36,
-      "tourCost": 248.95,
-      "commissionCost": 1039.34,
+      "grossMargin": 3342.06,
+      "tourCost": 292.25,
+      "commissionCost": 1172.74,
       "processingFee": 0.0,
-      "vatAmount": 1440.35,
-      "amountBeforeTax": 4586.71,
+      "vatAmount": 1545.95,
+      "amountBeforeTax": 4888.01,
       "byChannel": {
         "web": {
-          "tours": 52,
-          "pax": 941,
+          "tours": 55,
+          "pax": 998,
           "revenue": 674.0,
           "vendorCost": 0.0,
           "grossMargin": 426.2,
@@ -72843,16 +74657,16 @@ const guideStats26 = [
           "amountBeforeTax": 563.45
         },
         "OTA": {
-          "tours": 36,
-          "pax": 168,
-          "revenue": 4901.0,
+          "tours": 39,
+          "pax": 178,
+          "revenue": 5379.0,
           "vendorCost": 120.0,
-          "grossMargin": 2405.16,
-          "tourCost": 138.4,
-          "commissionCost": 1039.34,
+          "grossMargin": 2600.86,
+          "tourCost": 181.7,
+          "commissionCost": 1172.74,
           "processingFee": 0.0,
-          "vatAmount": 1198.1,
-          "amountBeforeTax": 3603.26
+          "vatAmount": 1303.7,
+          "amountBeforeTax": 3904.56
         },
         "free": {
           "tours": 5,
@@ -72869,8 +74683,8 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 52,
-          "pax": 941,
+          "tours": 55,
+          "pax": 998,
           "revenue": 674.0,
           "vendorCost": 0.0,
           "grossMargin": 426.2,
@@ -72893,16 +74707,16 @@ const guideStats26 = [
           "amountBeforeTax": 401.6
         },
         "Civitatis": {
-          "tours": 24,
-          "pax": 121,
-          "revenue": 3583.0,
+          "tours": 25,
+          "pax": 123,
+          "revenue": 3783.0,
           "vendorCost": 0.0,
-          "grossMargin": 1986.25,
+          "grossMargin": 2086.25,
           "tourCost": 49.0,
-          "commissionCost": 652.0,
+          "commissionCost": 702.0,
           "processingFee": 0.0,
-          "vatAmount": 895.75,
-          "amountBeforeTax": 2882.0
+          "vatAmount": 945.75,
+          "amountBeforeTax": 3032.0
         },
         "Doris Cvetko P": {
           "tours": 3,
@@ -72941,16 +74755,16 @@ const guideStats26 = [
           "amountBeforeTax": 60.0
         },
         "Viator": {
-          "tours": 4,
-          "pax": 19,
-          "revenue": 503.0,
+          "tours": 6,
+          "pax": 27,
+          "revenue": 781.0,
           "vendorCost": 60.0,
-          "grossMargin": 188.06,
-          "tourCost": 7.5,
-          "commissionCost": 146.84,
+          "grossMargin": 283.76,
+          "tourCost": 50.8,
+          "commissionCost": 230.24,
           "processingFee": 0.0,
-          "vatAmount": 100.6,
-          "amountBeforeTax": 288.66
+          "vatAmount": 156.2,
+          "amountBeforeTax": 439.96
         },
         "Airbnb": {
           "tours": 1,
@@ -72967,16 +74781,16 @@ const guideStats26 = [
       },
       "byDow": {
         "Wed": {
-          "tours": 22,
-          "pax": 310,
-          "revenue": 1065.0,
+          "tours": 24,
+          "pax": 318,
+          "revenue": 1385.0,
           "vendorCost": 0.0,
-          "grossMargin": 619.7,
-          "tourCost": 116.55,
-          "commissionCost": 100.0,
+          "grossMargin": 776.7,
+          "tourCost": 119.55,
+          "commissionCost": 186.0,
           "processingFee": 0.0,
-          "vatAmount": 228.75,
-          "amountBeforeTax": 848.45
+          "vatAmount": 302.75,
+          "amountBeforeTax": 1079.45
         },
         "Thu": {
           "tours": 26,
@@ -72991,16 +74805,16 @@ const guideStats26 = [
           "amountBeforeTax": 1061.0
         },
         "Fri": {
-          "tours": 16,
-          "pax": 152,
-          "revenue": 1135.0,
+          "tours": 18,
+          "pax": 174,
+          "revenue": 1293.0,
           "vendorCost": 0.0,
-          "grossMargin": 660.11,
-          "tourCost": 9.5,
-          "commissionCost": 185.54,
+          "grossMargin": 698.81,
+          "tourCost": 49.8,
+          "commissionCost": 232.94,
           "processingFee": 0.0,
-          "vatAmount": 279.85,
-          "amountBeforeTax": 939.96
+          "vatAmount": 311.45,
+          "amountBeforeTax": 1010.26
         },
         "Mon": {
           "tours": 8,
@@ -73025,6 +74839,18 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 383.0,
           "amountBeforeTax": 1193.5
+        },
+        "Sun": {
+          "tours": 2,
+          "pax": 37,
+          "revenue": 0.0,
+          "vendorCost": 0.0,
+          "grossMargin": 0.0,
+          "tourCost": 0.0,
+          "commissionCost": 0.0,
+          "processingFee": 0.0,
+          "vatAmount": 0.0,
+          "amountBeforeTax": 0.0
         }
       },
       "byTime": {
@@ -73041,16 +74867,16 @@ const guideStats26 = [
           "amountBeforeTax": 575.0
         },
         "10": {
-          "tours": 48,
-          "pax": 583,
-          "revenue": 2238.0,
+          "tours": 53,
+          "pax": 648,
+          "revenue": 2516.0,
           "vendorCost": 120.0,
-          "grossMargin": 739.5,
-          "tourCost": 248.95,
-          "commissionCost": 593.3,
+          "grossMargin": 835.2,
+          "tourCost": 292.25,
+          "commissionCost": 676.7,
           "processingFee": 0.0,
-          "vatAmount": 536.25,
-          "amountBeforeTax": 1275.75
+          "vatAmount": 591.85,
+          "amountBeforeTax": 1427.05
         },
         "8": {
           "tours": 1,
@@ -73065,16 +74891,16 @@ const guideStats26 = [
           "amountBeforeTax": 262.5
         },
         "16": {
-          "tours": 15,
-          "pax": 61,
-          "revenue": 1843.0,
+          "tours": 16,
+          "pax": 63,
+          "revenue": 2043.0,
           "vendorCost": 0.0,
-          "grossMargin": 1289.31,
+          "grossMargin": 1389.31,
           "tourCost": 0.0,
-          "commissionCost": 96.84,
+          "commissionCost": 146.84,
           "processingFee": 0.0,
-          "vatAmount": 456.85,
-          "amountBeforeTax": 1746.16
+          "vatAmount": 506.85,
+          "amountBeforeTax": 1896.16
         },
         "14": {
           "tours": 3,
@@ -73139,46 +74965,46 @@ const guideStats26 = [
           "amountBeforeTax": 3938.3
         },
         "shoulder": {
-          "tours": 26,
-          "pax": 226,
-          "revenue": 1119.0,
+          "tours": 32,
+          "pax": 293,
+          "revenue": 1597.0,
           "vendorCost": 120.0,
-          "grossMargin": 420.81,
-          "tourCost": 122.05,
-          "commissionCost": 228.54,
+          "grossMargin": 616.51,
+          "tourCost": 165.35,
+          "commissionCost": 361.94,
           "processingFee": 0.0,
-          "vatAmount": 227.6,
-          "amountBeforeTax": 648.41
+          "vatAmount": 333.2,
+          "amountBeforeTax": 949.71
         }
       },
       "byPaxBand": {
         "5-10": {
-          "tours": 16,
-          "pax": 113,
-          "revenue": 1119.0,
+          "tours": 17,
+          "pax": 119,
+          "revenue": 1239.0,
           "vendorCost": 0.0,
-          "grossMargin": 654.5,
-          "tourCost": 14.0,
-          "commissionCost": 202.0,
+          "grossMargin": 711.5,
+          "tourCost": 17.0,
+          "commissionCost": 238.0,
           "processingFee": 0.0,
-          "vatAmount": 248.5,
-          "amountBeforeTax": 903.0
+          "vatAmount": 272.5,
+          "amountBeforeTax": 984.0
         },
         "1-4": {
-          "tours": 36,
-          "pax": 99,
-          "revenue": 3716.0,
+          "tours": 38,
+          "pax": 103,
+          "revenue": 4074.0,
           "vendorCost": 120.0,
-          "grossMargin": 1855.86,
-          "tourCost": 228.45,
-          "commissionCost": 596.84,
+          "grossMargin": 1994.56,
+          "tourCost": 268.75,
+          "commissionCost": 694.24,
           "processingFee": 0.0,
-          "vatAmount": 914.85,
-          "amountBeforeTax": 2770.71
+          "vatAmount": 996.45,
+          "amountBeforeTax": 2991.01
         },
         "21-30": {
-          "tours": 20,
-          "pax": 507,
+          "tours": 21,
+          "pax": 530,
           "revenue": 350.0,
           "vendorCost": 0.0,
           "grossMargin": 175.0,
@@ -73189,8 +75015,8 @@ const guideStats26 = [
           "amountBeforeTax": 262.5
         },
         "11-20": {
-          "tours": 17,
-          "pax": 270,
+          "tours": 19,
+          "pax": 304,
           "revenue": 810.0,
           "vendorCost": 0.0,
           "grossMargin": 461.0,
@@ -73465,6 +75291,30 @@ const guideStats26 = [
           "processingFee": 0.0,
           "vatAmount": 0.0,
           "amountBeforeTax": 0.0
+        },
+        "48": {
+          "tours": 3,
+          "pax": 18,
+          "revenue": 358.0,
+          "vendorCost": 0.0,
+          "grossMargin": 138.7,
+          "tourCost": 40.3,
+          "commissionCost": 97.4,
+          "processingFee": 0.0,
+          "vatAmount": 81.6,
+          "amountBeforeTax": 220.3
+        },
+        "49": {
+          "tours": 3,
+          "pax": 49,
+          "revenue": 120.0,
+          "vendorCost": 0.0,
+          "grossMargin": 57.0,
+          "tourCost": 3.0,
+          "commissionCost": 36.0,
+          "processingFee": 0.0,
+          "vatAmount": 24.0,
+          "amountBeforeTax": 81.0
         }
       },
       "byMonth": {
@@ -73517,22 +75367,34 @@ const guideStats26 = [
           "amountBeforeTax": 681.41
         },
         "11": {
-          "tours": 4,
-          "pax": 23,
-          "revenue": 40.0,
+          "tours": 7,
+          "pax": 41,
+          "revenue": 398.0,
           "vendorCost": 60.0,
-          "grossMargin": -43.0,
-          "tourCost": 1.0,
-          "commissionCost": 12.0,
+          "grossMargin": 95.7,
+          "tourCost": 41.3,
+          "commissionCost": 109.4,
           "processingFee": 0.0,
-          "vatAmount": 10.0,
-          "amountBeforeTax": -33.0
+          "vatAmount": 91.6,
+          "amountBeforeTax": 187.3
+        },
+        "12": {
+          "tours": 3,
+          "pax": 49,
+          "revenue": 120.0,
+          "vendorCost": 0.0,
+          "grossMargin": 57.0,
+          "tourCost": 3.0,
+          "commissionCost": 36.0,
+          "processingFee": 0.0,
+          "vatAmount": 24.0,
+          "amountBeforeTax": 81.0
         }
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 52,
-          "pax": 925,
+          "tours": 55,
+          "pax": 982,
           "revenue": 420.0,
           "vendorCost": 0.0,
           "grossMargin": 315.0,
@@ -73543,16 +75405,16 @@ const guideStats26 = [
           "amountBeforeTax": 420.0
         },
         "CPP": {
-          "tours": 40,
-          "pax": 188,
-          "revenue": 5450.0,
+          "tours": 43,
+          "pax": 198,
+          "revenue": 5928.0,
           "vendorCost": 120.0,
-          "grossMargin": 2706.36,
-          "tourCost": 248.95,
-          "commissionCost": 1039.34,
+          "grossMargin": 2902.06,
+          "tourCost": 292.25,
+          "commissionCost": 1172.74,
           "processingFee": 0.0,
-          "vatAmount": 1335.35,
-          "amountBeforeTax": 4041.71
+          "vatAmount": 1440.95,
+          "amountBeforeTax": 4343.01
         },
         "ovca": {
           "tours": 1,
@@ -73569,8 +75431,8 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 49,
-          "pax": 925,
+          "tours": 52,
+          "pax": 982,
           "revenue": 245.0,
           "vendorCost": 0.0,
           "grossMargin": 215.0,
@@ -73581,16 +75443,16 @@ const guideStats26 = [
           "amountBeforeTax": 245.0
         },
         "bank trf": {
-          "tours": 35,
-          "pax": 166,
-          "revenue": 4823.0,
+          "tours": 38,
+          "pax": 176,
+          "revenue": 5301.0,
           "vendorCost": 120.0,
-          "grossMargin": 2346.66,
-          "tourCost": 138.4,
-          "commissionCost": 1039.34,
+          "grossMargin": 2542.36,
+          "tourCost": 181.7,
+          "commissionCost": 1172.74,
           "processingFee": 0.0,
-          "vatAmount": 1178.6,
-          "amountBeforeTax": 3525.26
+          "vatAmount": 1284.2,
+          "amountBeforeTax": 3826.56
         },
         "card": {
           "tours": 9,
@@ -73607,32 +75469,32 @@ const guideStats26 = [
       },
       "byGuidePaxBand": {
         "6-10": {
-          "tours": 16,
-          "pax": 102,
-          "revenue": 1222.0,
+          "tours": 17,
+          "pax": 108,
+          "revenue": 1342.0,
           "vendorCost": 0.0,
-          "grossMargin": 792.75,
-          "tourCost": 13.0,
-          "commissionCost": 142.0,
+          "grossMargin": 849.75,
+          "tourCost": 16.0,
+          "commissionCost": 178.0,
           "processingFee": 0.0,
-          "vatAmount": 274.25,
-          "amountBeforeTax": 1067.0
+          "vatAmount": 298.25,
+          "amountBeforeTax": 1148.0
         },
         "1-5": {
-          "tours": 32,
-          "pax": 92,
-          "revenue": 3101.0,
+          "tours": 35,
+          "pax": 110,
+          "revenue": 3459.0,
           "vendorCost": 120.0,
-          "grossMargin": 1392.61,
-          "tourCost": 224.45,
-          "commissionCost": 602.84,
+          "grossMargin": 1531.31,
+          "tourCost": 264.75,
+          "commissionCost": 700.24,
           "processingFee": 0.0,
-          "vatAmount": 761.1,
-          "amountBeforeTax": 2153.71
+          "vatAmount": 842.7,
+          "amountBeforeTax": 2374.01
         },
         "11+": {
-          "tours": 45,
-          "pax": 929,
+          "tours": 47,
+          "pax": 972,
           "revenue": 1672.0,
           "vendorCost": 0.0,
           "grossMargin": 961.0,
@@ -73645,54 +75507,54 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 82,
-          "pax": 1040,
-          "revenue": 3695.0,
+          "tours": 87,
+          "pax": 1105,
+          "revenue": 3973.0,
           "vendorCost": 120.0,
-          "grossMargin": 1831.36,
-          "tourCost": 248.95,
-          "commissionCost": 591.84,
+          "grossMargin": 1927.06,
+          "tourCost": 292.25,
+          "commissionCost": 675.24,
           "processingFee": 0.0,
-          "vatAmount": 902.85,
-          "amountBeforeTax": 2734.21
+          "vatAmount": 958.45,
+          "amountBeforeTax": 2885.51
         },
         "per group": {
-          "tours": 11,
-          "pax": 83,
-          "revenue": 2300.0,
+          "tours": 12,
+          "pax": 85,
+          "revenue": 2500.0,
           "vendorCost": 0.0,
-          "grossMargin": 1315.0,
+          "grossMargin": 1415.0,
           "tourCost": 0.0,
-          "commissionCost": 447.5,
+          "commissionCost": 497.5,
           "processingFee": 0.0,
-          "vatAmount": 537.5,
-          "amountBeforeTax": 1852.5
+          "vatAmount": 587.5,
+          "amountBeforeTax": 2002.5
         }
       },
       "byTourType": {
         "best": {
-          "tours": 17,
-          "pax": 78,
-          "revenue": 1560.0,
+          "tours": 18,
+          "pax": 84,
+          "revenue": 1680.0,
           "vendorCost": 120.0,
-          "grossMargin": 605.5,
-          "tourCost": 37.5,
-          "commissionCost": 424.0,
+          "grossMargin": 662.5,
+          "tourCost": 40.5,
+          "commissionCost": 460.0,
           "processingFee": 0.0,
-          "vatAmount": 373.0,
-          "amountBeforeTax": 978.5
+          "vatAmount": 397.0,
+          "amountBeforeTax": 1059.5
         },
         "big": {
-          "tours": 7,
-          "pax": 63,
-          "revenue": 1700.0,
+          "tours": 8,
+          "pax": 65,
+          "revenue": 1900.0,
           "vendorCost": 0.0,
-          "grossMargin": 912.5,
+          "grossMargin": 1012.5,
           "tourCost": 0.0,
-          "commissionCost": 362.5,
+          "commissionCost": 412.5,
           "processingFee": 0.0,
-          "vatAmount": 425.0,
-          "amountBeforeTax": 1337.5
+          "vatAmount": 475.0,
+          "amountBeforeTax": 1487.5
         },
         "war": {
           "tours": 15,
@@ -73719,16 +75581,16 @@ const guideStats26 = [
           "amountBeforeTax": 515.0
         },
         "food": {
-          "tours": 3,
-          "pax": 7,
-          "revenue": 553.0,
+          "tours": 4,
+          "pax": 9,
+          "revenue": 711.0,
           "vendorCost": 0.0,
-          "grossMargin": 69.0,
-          "tourCost": 211.45,
-          "commissionCost": 134.3,
+          "grossMargin": 107.7,
+          "tourCost": 251.75,
+          "commissionCost": 181.7,
           "processingFee": 0.0,
-          "vatAmount": 138.25,
-          "amountBeforeTax": 207.25
+          "vatAmount": 169.85,
+          "amountBeforeTax": 277.55
         }
       }
     }
@@ -91394,8 +93256,8 @@ const guideStats26 = [
       },
       "esp": {
         "free": {
-          "tours": 173,
-          "pax": 3009
+          "tours": 174,
+          "pax": 3032
         },
         "paid": {
           "tours": 4,
@@ -91463,8 +93325,8 @@ const guideStats26 = [
           "7": {
             "name": "Srp",
             "free": {
-              "tours": 39,
-              "pax": 735
+              "tours": 40,
+              "pax": 758
             },
             "paid": {
               "tours": 1,
@@ -92266,6 +94128,16 @@ const guideStats26 = [
               "pax": 0
             }
           },
+          "7-4": {
+            "free": {
+              "tours": 1,
+              "pax": 23
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
           "7-5": {
             "free": {
               "tours": 2,
@@ -92907,8 +94779,8 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 173,
-          "pax": 3009
+          "tours": 174,
+          "pax": 3032
         },
         "paid": {
           "tours": 8,
@@ -92976,8 +94848,8 @@ const guideStats26 = [
           "7": {
             "name": "Srp",
             "free": {
-              "tours": 39,
-              "pax": 735
+              "tours": 40,
+              "pax": 758
             },
             "paid": {
               "tours": 1,
@@ -93803,6 +95675,16 @@ const guideStats26 = [
             "free": {
               "tours": 2,
               "pax": 35
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
+          "7-4": {
+            "free": {
+              "tours": 1,
+              "pax": 23
             },
             "paid": {
               "tours": 0,
@@ -94479,8 +96361,8 @@ const guideStats26 = [
       "amountBeforeTax": 233.5,
       "byChannel": {
         "web": {
-          "tours": 174,
-          "pax": 3012,
+          "tours": 175,
+          "pax": 3035,
           "revenue": 60.0,
           "vendorCost": 80.0,
           "grossMargin": -35.0,
@@ -94517,8 +96399,8 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 174,
-          "pax": 3012,
+          "tours": 175,
+          "pax": 3035,
           "revenue": 60.0,
           "vendorCost": 80.0,
           "grossMargin": -35.0,
@@ -94603,8 +96485,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "Sat": {
-          "tours": 27,
-          "pax": 505,
+          "tours": 28,
+          "pax": 528,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -94677,8 +96559,8 @@ const guideStats26 = [
       },
       "byTime": {
         "10": {
-          "tours": 84,
-          "pax": 1281,
+          "tours": 85,
+          "pax": 1304,
           "revenue": 697.5,
           "vendorCost": 550.0,
           "grossMargin": -86.38,
@@ -94775,8 +96657,8 @@ const guideStats26 = [
           "amountBeforeTax": 207.5
         },
         "high": {
-          "tours": 112,
-          "pax": 2055,
+          "tours": 113,
+          "pax": 2078,
           "revenue": 517.5,
           "vendorCost": 430.0,
           "grossMargin": -101.38,
@@ -94825,8 +96707,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "21-30": {
-          "tours": 58,
-          "pax": 1363,
+          "tours": 59,
+          "pax": 1386,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -95055,8 +96937,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "27": {
-          "tours": 9,
-          "pax": 157,
+          "tours": 10,
+          "pax": 180,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -95249,8 +97131,8 @@ const guideStats26 = [
           "amountBeforeTax": 77.5
         },
         "7": {
-          "tours": 40,
-          "pax": 740,
+          "tours": 41,
+          "pax": 763,
           "revenue": 150.0,
           "vendorCost": 80.0,
           "grossMargin": -5.0,
@@ -95299,8 +97181,8 @@ const guideStats26 = [
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 173,
-          "pax": 3009,
+          "tours": 174,
+          "pax": 3032,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -95325,8 +97207,8 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 173,
-          "pax": 3009,
+          "tours": 174,
+          "pax": 3032,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -95387,8 +97269,8 @@ const guideStats26 = [
           "amountBeforeTax": 77.5
         },
         "11+": {
-          "tours": 154,
-          "pax": 2870,
+          "tours": 155,
+          "pax": 2893,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -95401,8 +97283,8 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 176,
-          "pax": 3018,
+          "tours": 177,
+          "pax": 3041,
           "revenue": 180.0,
           "vendorCost": 240.0,
           "grossMargin": -127.0,
@@ -121606,8 +123488,8 @@ const guideStats26 = [
     "stats": {
       "eng": {
         "free": {
-          "tours": 157,
-          "pax": 1409
+          "tours": 159,
+          "pax": 1446
         },
         "paid": {
           "tours": 12,
@@ -121686,8 +123568,8 @@ const guideStats26 = [
           "9": {
             "name": "Ruj",
             "free": {
-              "tours": 23,
-              "pax": 250
+              "tours": 25,
+              "pax": 287
             },
             "paid": {
               "tours": 4,
@@ -122678,6 +124560,16 @@ const guideStats26 = [
               "pax": 0
             }
           },
+          "9-9": {
+            "free": {
+              "tours": 1,
+              "pax": 8
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
           "9-10": {
             "free": {
               "tours": 1,
@@ -122690,8 +124582,8 @@ const guideStats26 = [
           },
           "9-11": {
             "free": {
-              "tours": 1,
-              "pax": 17
+              "tours": 2,
+              "pax": 46
             },
             "paid": {
               "tours": 0,
@@ -123202,8 +125094,8 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 157,
-          "pax": 1409
+          "tours": 159,
+          "pax": 1446
         },
         "paid": {
           "tours": 12,
@@ -123282,8 +125174,8 @@ const guideStats26 = [
           "9": {
             "name": "Ruj",
             "free": {
-              "tours": 23,
-              "pax": 250
+              "tours": 25,
+              "pax": 287
             },
             "paid": {
               "tours": 4,
@@ -124274,6 +126166,16 @@ const guideStats26 = [
               "pax": 0
             }
           },
+          "9-9": {
+            "free": {
+              "tours": 1,
+              "pax": 8
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
           "9-10": {
             "free": {
               "tours": 1,
@@ -124286,8 +126188,8 @@ const guideStats26 = [
           },
           "9-11": {
             "free": {
-              "tours": 1,
-              "pax": 17
+              "tours": 2,
+              "pax": 46
             },
             "paid": {
               "tours": 0,
@@ -124778,8 +126680,8 @@ const guideStats26 = [
       "amountBeforeTax": -157.5,
       "byChannel": {
         "web": {
-          "tours": 158,
-          "pax": 1415,
+          "tours": 160,
+          "pax": 1429,
           "revenue": 0.0,
           "vendorCost": 80.0,
           "grossMargin": -80.0,
@@ -124816,8 +126718,8 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 158,
-          "pax": 1415,
+          "tours": 160,
+          "pax": 1429,
           "revenue": 0.0,
           "vendorCost": 80.0,
           "grossMargin": -80.0,
@@ -124926,8 +126828,8 @@ const guideStats26 = [
           "amountBeforeTax": -10.0
         },
         "Fri": {
-          "tours": 23,
-          "pax": 212,
+          "tours": 24,
+          "pax": 218,
           "revenue": 693.0,
           "vendorCost": 200.0,
           "grossMargin": -162.2,
@@ -124950,8 +126852,8 @@ const guideStats26 = [
           "amountBeforeTax": -20.5
         },
         "Wed": {
-          "tours": 18,
-          "pax": 155,
+          "tours": 19,
+          "pax": 163,
           "revenue": 198.0,
           "vendorCost": 100.0,
           "grossMargin": -73.05,
@@ -124976,8 +126878,8 @@ const guideStats26 = [
           "amountBeforeTax": 18.0
         },
         "17": {
-          "tours": 28,
-          "pax": 239,
+          "tours": 30,
+          "pax": 253,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -125062,8 +126964,8 @@ const guideStats26 = [
           "amountBeforeTax": -92.6
         },
         "high": {
-          "tours": 111,
-          "pax": 1016,
+          "tours": 113,
+          "pax": 1030,
           "revenue": 1388.0,
           "vendorCost": 760.0,
           "grossMargin": -402.0,
@@ -125076,8 +126978,8 @@ const guideStats26 = [
       },
       "byPaxBand": {
         "5-10": {
-          "tours": 71,
-          "pax": 537,
+          "tours": 73,
+          "pax": 551,
           "revenue": 645.0,
           "vendorCost": 180.0,
           "grossMargin": -58.75,
@@ -125402,8 +127304,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "37": {
-          "tours": 7,
-          "pax": 80,
+          "tours": 9,
+          "pax": 94,
           "revenue": 198.0,
           "vendorCost": 100.0,
           "grossMargin": -67.0,
@@ -125572,8 +127474,8 @@ const guideStats26 = [
           "amountBeforeTax": -52.0
         },
         "9": {
-          "tours": 27,
-          "pax": 260,
+          "tours": 29,
+          "pax": 274,
           "revenue": 802.0,
           "vendorCost": 400.0,
           "grossMargin": -215.25,
@@ -125610,8 +127512,8 @@ const guideStats26 = [
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 157,
-          "pax": 1413,
+          "tours": 159,
+          "pax": 1427,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -125636,8 +127538,8 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 157,
-          "pax": 1413,
+          "tours": 159,
+          "pax": 1427,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -125674,8 +127576,8 @@ const guideStats26 = [
       },
       "byGuidePaxBand": {
         "6-10": {
-          "tours": 48,
-          "pax": 357,
+          "tours": 49,
+          "pax": 365,
           "revenue": 645.0,
           "vendorCost": 180.0,
           "grossMargin": -58.75,
@@ -125698,8 +127600,8 @@ const guideStats26 = [
           "amountBeforeTax": -260.0
         },
         "11+": {
-          "tours": 86,
-          "pax": 985,
+          "tours": 87,
+          "pax": 991,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -125712,8 +127614,8 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 167,
-          "pax": 1438,
+          "tours": 169,
+          "pax": 1452,
           "revenue": 2129.0,
           "vendorCost": 980.0,
           "grossMargin": -669.85,
@@ -135640,297 +137542,6 @@ const guideStats26 = [
     }
   },
   {
-    "name": "Maja Baranović Ordulj",
-    "city": "Split",
-    "stats": {
-      "eng": {
-        "free": {
-          "tours": 0,
-          "pax": 0
-        },
-        "paid": {
-          "tours": 0,
-          "pax": 0
-        },
-        "byType": {},
-        "byMonth": {},
-        "byDay": {},
-        "byMonthType": {},
-        "byDayType": {}
-      },
-      "esp": {
-        "free": {
-          "tours": 1,
-          "pax": 23
-        },
-        "paid": {
-          "tours": 0,
-          "pax": 0
-        },
-        "byType": {},
-        "byMonth": {
-          "7": {
-            "name": "Srp",
-            "free": {
-              "tours": 1,
-              "pax": 23
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
-            }
-          }
-        },
-        "byDay": {
-          "7-4": {
-            "free": {
-              "tours": 1,
-              "pax": 23
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
-            }
-          }
-        },
-        "byMonthType": {},
-        "byDayType": {}
-      },
-      "oth": {
-        "free": {
-          "tours": 0,
-          "pax": 0
-        },
-        "paid": {
-          "tours": 0,
-          "pax": 0
-        },
-        "byType": {},
-        "byMonth": {},
-        "byDay": {},
-        "byMonthType": {},
-        "byDayType": {}
-      },
-      "all": {
-        "free": {
-          "tours": 1,
-          "pax": 23
-        },
-        "paid": {
-          "tours": 0,
-          "pax": 0
-        },
-        "byType": {},
-        "byMonth": {
-          "7": {
-            "name": "Srp",
-            "free": {
-              "tours": 1,
-              "pax": 23
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
-            }
-          }
-        },
-        "byDay": {
-          "7-4": {
-            "free": {
-              "tours": 1,
-              "pax": 23
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
-            }
-          }
-        },
-        "byMonthType": {},
-        "byDayType": {}
-      }
-    },
-    "mgmt": {
-      "revenue": 0.0,
-      "vendorCost": 0.0,
-      "grossMargin": 0.0,
-      "tourCost": 0.0,
-      "commissionCost": 0.0,
-      "processingFee": 0.0,
-      "vatAmount": 0.0,
-      "amountBeforeTax": 0.0,
-      "byChannel": {
-        "web": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "bySource": {
-        "FST": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byDow": {
-        "Sat": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byTime": {
-        "10": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "bySeason": {
-        "high": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byPaxBand": {
-        "21-30": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byWeek": {
-        "27": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byMonth": {
-        "7": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byBillingMethod": {
-        "POS": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byPaymentMethod": {
-        "cash": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byGuidePaxBand": {
-        "11+": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byPriceType": {
-        "per pax": {
-          "tours": 1,
-          "pax": 23,
-          "revenue": 0.0,
-          "vendorCost": 0.0,
-          "grossMargin": 0.0,
-          "tourCost": 0.0,
-          "commissionCost": 0.0,
-          "processingFee": 0.0,
-          "vatAmount": 0.0,
-          "amountBeforeTax": 0.0
-        }
-      },
-      "byTourType": {}
-    }
-  },
-  {
     "name": "Andrija Grubić",
     "city": "Zadar",
     "stats": {
@@ -141647,8 +143258,8 @@ const guideStats26 = [
       },
       "esp": {
         "free": {
-          "tours": 137,
-          "pax": 1976
+          "tours": 138,
+          "pax": 1988
         },
         "paid": {
           "tours": 6,
@@ -141730,8 +143341,8 @@ const guideStats26 = [
           "10": {
             "name": "Lis",
             "free": {
-              "tours": 12,
-              "pax": 97
+              "tours": 13,
+              "pax": 109
             },
             "paid": {
               "tours": 0,
@@ -142791,6 +144402,16 @@ const guideStats26 = [
               "pax": 0
             }
           },
+          "10-3": {
+            "free": {
+              "tours": 1,
+              "pax": 12
+            },
+            "paid": {
+              "tours": 0,
+              "pax": 0
+            }
+          },
           "10-4": {
             "free": {
               "tours": 1,
@@ -142990,8 +144611,8 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 229,
-          "pax": 2956
+          "tours": 230,
+          "pax": 2968
         },
         "paid": {
           "tours": 14,
@@ -143077,8 +144698,8 @@ const guideStats26 = [
           "10": {
             "name": "Lis",
             "free": {
-              "tours": 19,
-              "pax": 179
+              "tours": 20,
+              "pax": 191
             },
             "paid": {
               "tours": 0,
@@ -143860,8 +145481,8 @@ const guideStats26 = [
           },
           "10-3": {
             "free": {
-              "tours": 1,
-              "pax": 3
+              "tours": 2,
+              "pax": 15
             },
             "paid": {
               "tours": 0,
@@ -144928,8 +146549,8 @@ const guideStats26 = [
       "amountBeforeTax": 1110.0,
       "byChannel": {
         "web": {
-          "tours": 234,
-          "pax": 3032,
+          "tours": 235,
+          "pax": 3044,
           "revenue": 975.0,
           "vendorCost": 240.0,
           "grossMargin": 491.25,
@@ -144966,8 +146587,8 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 233,
-          "pax": 3012,
+          "tours": 234,
+          "pax": 3024,
           "revenue": 775.0,
           "vendorCost": 160.0,
           "grossMargin": 421.25,
@@ -145064,8 +146685,8 @@ const guideStats26 = [
           "amountBeforeTax": 520.5
         },
         "Sat": {
-          "tours": 36,
-          "pax": 417,
+          "tours": 37,
+          "pax": 429,
           "revenue": 735.0,
           "vendorCost": 400.0,
           "grossMargin": 45.75,
@@ -145114,8 +146735,8 @@ const guideStats26 = [
       },
       "byTime": {
         "10": {
-          "tours": 159,
-          "pax": 2083,
+          "tours": 160,
+          "pax": 2095,
           "revenue": 1000.0,
           "vendorCost": 400.0,
           "grossMargin": 282.5,
@@ -145236,8 +146857,8 @@ const guideStats26 = [
       },
       "bySeason": {
         "shoulder": {
-          "tours": 65,
-          "pax": 581,
+          "tours": 66,
+          "pax": 593,
           "revenue": 335.0,
           "vendorCost": 240.0,
           "grossMargin": -44.25,
@@ -145274,8 +146895,8 @@ const guideStats26 = [
           "amountBeforeTax": 70.0
         },
         "11-20": {
-          "tours": 94,
-          "pax": 1415,
+          "tours": 95,
+          "pax": 1427,
           "revenue": 600.0,
           "vendorCost": 160.0,
           "grossMargin": 290.0,
@@ -145636,8 +147257,8 @@ const guideStats26 = [
           "amountBeforeTax": 200.0
         },
         "40": {
-          "tours": 9,
-          "pax": 109,
+          "tours": 10,
+          "pax": 121,
           "revenue": 250.0,
           "vendorCost": 0.0,
           "grossMargin": 187.5,
@@ -145770,8 +147391,8 @@ const guideStats26 = [
           "amountBeforeTax": 717.5
         },
         "10": {
-          "tours": 19,
-          "pax": 179,
+          "tours": 20,
+          "pax": 191,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -145796,8 +147417,8 @@ const guideStats26 = [
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 231,
-          "pax": 2979,
+          "tours": 232,
+          "pax": 2991,
           "revenue": 325.0,
           "vendorCost": 160.0,
           "grossMargin": 83.75,
@@ -145822,8 +147443,8 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 231,
-          "pax": 2979,
+          "tours": 232,
+          "pax": 2991,
           "revenue": 325.0,
           "vendorCost": 160.0,
           "grossMargin": 83.75,
@@ -145872,8 +147493,8 @@ const guideStats26 = [
           "amountBeforeTax": 70.0
         },
         "11+": {
-          "tours": 157,
-          "pax": 2574,
+          "tours": 158,
+          "pax": 2586,
           "revenue": 1150.0,
           "vendorCost": 240.0,
           "grossMargin": 622.5,
@@ -145898,8 +147519,8 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 231,
-          "pax": 2961,
+          "tours": 232,
+          "pax": 2973,
           "revenue": 100.0,
           "vendorCost": 160.0,
           "grossMargin": -115.0,
@@ -145956,8 +147577,8 @@ const guideStats26 = [
     "stats": {
       "eng": {
         "free": {
-          "tours": 6,
-          "pax": 55
+          "tours": 4,
+          "pax": 41
         },
         "paid": {
           "tours": 5,
@@ -146010,8 +147631,8 @@ const guideStats26 = [
           "9": {
             "name": "Ruj",
             "free": {
-              "tours": 2,
-              "pax": 14
+              "tours": 0,
+              "pax": 0
             },
             "paid": {
               "tours": 1,
@@ -146098,26 +147719,6 @@ const guideStats26 = [
             "paid": {
               "tours": 1,
               "pax": 2
-            }
-          },
-          "9-9": {
-            "free": {
-              "tours": 1,
-              "pax": 8
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
-            }
-          },
-          "9-11": {
-            "free": {
-              "tours": 1,
-              "pax": 6
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
             }
           },
           "9-25": {
@@ -147430,8 +149031,8 @@ const guideStats26 = [
       },
       "all": {
         "free": {
-          "tours": 122,
-          "pax": 1581
+          "tours": 120,
+          "pax": 1567
         },
         "paid": {
           "tours": 10,
@@ -147510,8 +149111,8 @@ const guideStats26 = [
           "9": {
             "name": "Ruj",
             "free": {
-              "tours": 19,
-              "pax": 261
+              "tours": 17,
+              "pax": 247
             },
             "paid": {
               "tours": 1,
@@ -147609,26 +149210,6 @@ const guideStats26 = [
             "paid": {
               "tours": 1,
               "pax": 2
-            }
-          },
-          "9-9": {
-            "free": {
-              "tours": 1,
-              "pax": 8
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
-            }
-          },
-          "9-11": {
-            "free": {
-              "tours": 1,
-              "pax": 6
-            },
-            "paid": {
-              "tours": 0,
-              "pax": 0
             }
           },
           "9-25": {
@@ -148811,8 +150392,8 @@ const guideStats26 = [
       "amountBeforeTax": 723.9,
       "byChannel": {
         "web": {
-          "tours": 122,
-          "pax": 1581,
+          "tours": 120,
+          "pax": 1567,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -148837,8 +150418,8 @@ const guideStats26 = [
       },
       "bySource": {
         "FST": {
-          "tours": 122,
-          "pax": 1581,
+          "tours": 120,
+          "pax": 1567,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -148887,8 +150468,8 @@ const guideStats26 = [
       },
       "byDow": {
         "Wed": {
-          "tours": 20,
-          "pax": 283,
+          "tours": 19,
+          "pax": 275,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -148899,8 +150480,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "Fri": {
-          "tours": 17,
-          "pax": 180,
+          "tours": 16,
+          "pax": 174,
           "revenue": 330.0,
           "vendorCost": 160.0,
           "grossMargin": -4.0,
@@ -149033,8 +150614,8 @@ const guideStats26 = [
           "amountBeforeTax": 32.5
         },
         "17": {
-          "tours": 7,
-          "pax": 64,
+          "tours": 5,
+          "pax": 50,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -149059,8 +150640,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "high": {
-          "tours": 96,
-          "pax": 1287,
+          "tours": 94,
+          "pax": 1273,
           "revenue": 2910.0,
           "vendorCost": 800.0,
           "grossMargin": 85.4,
@@ -149085,8 +150666,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "5-10": {
-          "tours": 48,
-          "pax": 384,
+          "tours": 46,
+          "pax": 370,
           "revenue": 2004.0,
           "vendorCost": 400.0,
           "grossMargin": 175.28,
@@ -149411,8 +150992,8 @@ const guideStats26 = [
           "amountBeforeTax": 0.0
         },
         "37": {
-          "tours": 7,
-          "pax": 88,
+          "tours": 5,
+          "pax": 74,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -149557,8 +151138,8 @@ const guideStats26 = [
           "amountBeforeTax": 53.82
         },
         "9": {
-          "tours": 20,
-          "pax": 270,
+          "tours": 18,
+          "pax": 256,
           "revenue": 180.0,
           "vendorCost": 80.0,
           "grossMargin": 1.0,
@@ -149583,8 +151164,8 @@ const guideStats26 = [
       },
       "byBillingMethod": {
         "POS": {
-          "tours": 122,
-          "pax": 1581,
+          "tours": 120,
+          "pax": 1567,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -149609,8 +151190,8 @@ const guideStats26 = [
       },
       "byPaymentMethod": {
         "cash": {
-          "tours": 122,
-          "pax": 1581,
+          "tours": 120,
+          "pax": 1567,
           "revenue": 0.0,
           "vendorCost": 0.0,
           "grossMargin": 0.0,
@@ -149659,8 +151240,8 @@ const guideStats26 = [
           "amountBeforeTax": 11.32
         },
         "6-10": {
-          "tours": 36,
-          "pax": 305,
+          "tours": 34,
+          "pax": 291,
           "revenue": 1824.0,
           "vendorCost": 320.0,
           "grossMargin": 174.28,
@@ -149673,8 +151254,8 @@ const guideStats26 = [
       },
       "byPriceType": {
         "per pax": {
-          "tours": 127,
-          "pax": 1610,
+          "tours": 125,
+          "pax": 1596,
           "revenue": 1960.0,
           "vendorCost": 400.0,
           "grossMargin": 10.4,
@@ -156371,29 +157952,29 @@ const cityStats26 = {
   "Zagreb": {
     "eng": {
       "free": {
-        "tours": 609,
-        "pax": 8947
+        "tours": 622,
+        "pax": 8983
       },
       "paid": {
-        "tours": 688,
-        "pax": 5579
+        "tours": 698,
+        "pax": 5659
       },
       "byType": {
         "war": {
-          "tours": 265,
-          "pax": 2393
+          "tours": 270,
+          "pax": 2441
         },
         "food": {
-          "tours": 107,
-          "pax": 418
+          "tours": 108,
+          "pax": 420
         },
         "best": {
-          "tours": 181,
-          "pax": 1518
+          "tours": 183,
+          "pax": 1539
         },
         "old": {
-          "tours": 79,
-          "pax": 723
+          "tours": 80,
+          "pax": 730
         },
         "food PR": {
           "tours": 32,
@@ -156404,8 +157985,8 @@ const cityStats26 = {
           "pax": 216
         },
         "big": {
-          "tours": 13,
-          "pax": 148
+          "tours": 14,
+          "pax": 150
         }
       },
       "byMonth": {
@@ -156500,8 +158081,8 @@ const cityStats26 = {
         "9": {
           "name": "Ruj",
           "free": {
-            "tours": 73,
-            "pax": 1486
+            "tours": 74,
+            "pax": 1512
           },
           "paid": {
             "tours": 125,
@@ -156522,12 +158103,23 @@ const cityStats26 = {
         "11": {
           "name": "Stu",
           "free": {
-            "tours": 18,
-            "pax": 0
+            "tours": 24,
+            "pax": 5
           },
           "paid": {
-            "tours": 18,
-            "pax": 85
+            "tours": 23,
+            "pax": 110
+          }
+        },
+        "12": {
+          "name": "Pro",
+          "free": {
+            "tours": 6,
+            "pax": 5
+          },
+          "paid": {
+            "tours": 5,
+            "pax": 55
           }
         }
       },
@@ -159054,8 +160646,8 @@ const cityStats26 = {
         },
         "9-18": {
           "free": {
-            "tours": 3,
-            "pax": 43
+            "tours": 4,
+            "pax": 69
           },
           "paid": {
             "tours": 3,
@@ -159691,6 +161283,146 @@ const cityStats26 = {
             "tours": 2,
             "pax": 8
           }
+        },
+        "11-23": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-24": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-26": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-27": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 2,
+            "pax": 7
+          }
+        },
+        "11-28": {
+          "free": {
+            "tours": 1,
+            "pax": 5
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 2
+          }
+        },
+        "11-29": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 7
+          }
+        },
+        "11-30": {
+          "free": {
+            "tours": 0,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 9
+          }
+        },
+        "12-1": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "12-2": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 6
+          }
+        },
+        "12-3": {
+          "free": {
+            "tours": 1,
+            "pax": 5
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "12-4": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 7
+          }
+        },
+        "12-5": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 15
+          }
+        },
+        "12-6": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 16
+          }
+        },
+        "12-7": {
+          "free": {
+            "tours": 0,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 11
+          }
         }
       },
       "byMonthType": {
@@ -159944,16 +161676,30 @@ const cityStats26 = {
             "pax": 25
           },
           "war": {
-            "tours": 10,
-            "pax": 38
+            "tours": 12,
+            "pax": 52
           },
           "food": {
-            "tours": 2,
-            "pax": 8
+            "tours": 3,
+            "pax": 10
           },
           "big": {
+            "tours": 2,
+            "pax": 10
+          },
+          "old": {
             "tours": 1,
-            "pax": 8
+            "pax": 7
+          }
+        },
+        "12": {
+          "best": {
+            "tours": 2,
+            "pax": 21
+          },
+          "war": {
+            "tours": 3,
+            "pax": 34
           }
         }
       },
@@ -163037,26 +164783,84 @@ const cityStats26 = {
             "tours": 1,
             "pax": 0
           }
+        },
+        "11-27": {
+          "food": {
+            "tours": 1,
+            "pax": 2
+          },
+          "war": {
+            "tours": 1,
+            "pax": 5
+          }
+        },
+        "11-28": {
+          "big": {
+            "tours": 1,
+            "pax": 2
+          }
+        },
+        "11-29": {
+          "old": {
+            "tours": 1,
+            "pax": 7
+          }
+        },
+        "11-30": {
+          "war": {
+            "tours": 1,
+            "pax": 9
+          }
+        },
+        "12-2": {
+          "best": {
+            "tours": 1,
+            "pax": 6
+          }
+        },
+        "12-4": {
+          "war": {
+            "tours": 1,
+            "pax": 7
+          }
+        },
+        "12-5": {
+          "best": {
+            "tours": 1,
+            "pax": 15
+          }
+        },
+        "12-6": {
+          "war": {
+            "tours": 1,
+            "pax": 16
+          }
+        },
+        "12-7": {
+          "war": {
+            "tours": 1,
+            "pax": 11
+          }
         }
       }
     },
     "esp": {
       "free": {
-        "tours": 692,
-        "pax": 13140
+        "tours": 712,
+        "pax": 13473
       },
       "paid": {
-        "tours": 299,
-        "pax": 1594
+        "tours": 305,
+        "pax": 1641
       },
       "byType": {
         "best": {
-          "tours": 148,
-          "pax": 758
+          "tours": 151,
+          "pax": 773
         },
         "big": {
-          "tours": 29,
-          "pax": 171
+          "tours": 32,
+          "pax": 203
         },
         "war": {
           "tours": 111,
@@ -163141,8 +164945,8 @@ const cityStats26 = {
         "7": {
           "name": "Srp",
           "free": {
-            "tours": 116,
-            "pax": 2268
+            "tours": 117,
+            "pax": 2295
           },
           "paid": {
             "tours": 45,
@@ -163185,12 +164989,23 @@ const cityStats26 = {
         "11": {
           "name": "Stu",
           "free": {
-            "tours": 22,
-            "pax": 248
+            "tours": 30,
+            "pax": 333
           },
           "paid": {
-            "tours": 2,
-            "pax": 4
+            "tours": 5,
+            "pax": 30
+          }
+        },
+        "12": {
+          "name": "Pro",
+          "free": {
+            "tours": 11,
+            "pax": 221
+          },
+          "paid": {
+            "tours": 3,
+            "pax": 21
           }
         }
       },
@@ -164877,8 +166692,8 @@ const cityStats26 = {
         },
         "7-2": {
           "free": {
-            "tours": 3,
-            "pax": 48
+            "tours": 4,
+            "pax": 75
           },
           "paid": {
             "tours": 1,
@@ -166314,6 +168129,146 @@ const cityStats26 = {
             "tours": 0,
             "pax": 0
           }
+        },
+        "11-23": {
+          "free": {
+            "tours": 1,
+            "pax": 7
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-24": {
+          "free": {
+            "tours": 1,
+            "pax": 5
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-25": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 2
+          }
+        },
+        "11-27": {
+          "free": {
+            "tours": 1,
+            "pax": 4
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-28": {
+          "free": {
+            "tours": 1,
+            "pax": 18
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 2
+          }
+        },
+        "11-29": {
+          "free": {
+            "tours": 2,
+            "pax": 34
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 22
+          }
+        },
+        "11-30": {
+          "free": {
+            "tours": 1,
+            "pax": 17
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "12-1": {
+          "free": {
+            "tours": 1,
+            "pax": 13
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "12-2": {
+          "free": {
+            "tours": 1,
+            "pax": 6
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 8
+          }
+        },
+        "12-3": {
+          "free": {
+            "tours": 1,
+            "pax": 11
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "12-4": {
+          "free": {
+            "tours": 2,
+            "pax": 37
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "12-5": {
+          "free": {
+            "tours": 1,
+            "pax": 25
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 3
+          }
+        },
+        "12-6": {
+          "free": {
+            "tours": 3,
+            "pax": 98
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 10
+          }
+        },
+        "12-7": {
+          "free": {
+            "tours": 2,
+            "pax": 31
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
         }
       },
       "byMonthType": {
@@ -166475,8 +168430,22 @@ const cityStats26 = {
         },
         "11": {
           "best": {
+            "tours": 3,
+            "pax": 6
+          },
+          "big": {
             "tours": 2,
-            "pax": 4
+            "pax": 24
+          }
+        },
+        "12": {
+          "big": {
+            "tours": 1,
+            "pax": 8
+          },
+          "best": {
+            "tours": 2,
+            "pax": 13
           }
         }
       },
@@ -168040,6 +170009,42 @@ const cityStats26 = {
             "tours": 1,
             "pax": 2
           }
+        },
+        "11-25": {
+          "big": {
+            "tours": 1,
+            "pax": 2
+          }
+        },
+        "11-28": {
+          "best": {
+            "tours": 1,
+            "pax": 2
+          }
+        },
+        "11-29": {
+          "big": {
+            "tours": 1,
+            "pax": 22
+          }
+        },
+        "12-2": {
+          "big": {
+            "tours": 1,
+            "pax": 8
+          }
+        },
+        "12-5": {
+          "best": {
+            "tours": 1,
+            "pax": 3
+          }
+        },
+        "12-6": {
+          "best": {
+            "tours": 1,
+            "pax": 10
+          }
         }
       }
     },
@@ -168049,13 +170054,13 @@ const cityStats26 = {
         "pax": 0
       },
       "paid": {
-        "tours": 9,
-        "pax": 46
+        "tours": 10,
+        "pax": 48
       },
       "byType": {
         "big": {
-          "tours": 3,
-          "pax": 14
+          "tours": 4,
+          "pax": 16
         },
         "old": {
           "tours": 6,
@@ -168127,6 +170132,17 @@ const cityStats26 = {
           "paid": {
             "tours": 1,
             "pax": 5
+          }
+        },
+        "11": {
+          "name": "Stu",
+          "free": {
+            "tours": 0,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 2
           }
         }
       },
@@ -168220,6 +170236,16 @@ const cityStats26 = {
             "tours": 1,
             "pax": 5
           }
+        },
+        "11-27": {
+          "free": {
+            "tours": 0,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 2
+          }
         }
       },
       "byMonthType": {
@@ -168265,6 +170291,12 @@ const cityStats26 = {
           "old": {
             "tours": 1,
             "pax": 5
+          }
+        },
+        "11": {
+          "big": {
+            "tours": 1,
+            "pax": 2
           }
         }
       },
@@ -168322,34 +170354,40 @@ const cityStats26 = {
             "tours": 1,
             "pax": 5
           }
+        },
+        "11-27": {
+          "big": {
+            "tours": 1,
+            "pax": 2
+          }
         }
       }
     },
     "all": {
       "free": {
-        "tours": 1301,
-        "pax": 22087
+        "tours": 1334,
+        "pax": 22456
       },
       "paid": {
-        "tours": 996,
-        "pax": 7219
+        "tours": 1013,
+        "pax": 7348
       },
       "byType": {
         "war": {
-          "tours": 376,
-          "pax": 2971
+          "tours": 381,
+          "pax": 3019
         },
         "food": {
-          "tours": 112,
-          "pax": 428
+          "tours": 113,
+          "pax": 430
         },
         "best": {
-          "tours": 329,
-          "pax": 2276
+          "tours": 334,
+          "pax": 2312
         },
         "old": {
-          "tours": 91,
-          "pax": 832
+          "tours": 92,
+          "pax": 839
         },
         "food PR": {
           "tours": 32,
@@ -168360,8 +170398,8 @@ const cityStats26 = {
           "pax": 216
         },
         "big": {
-          "tours": 45,
-          "pax": 333
+          "tours": 50,
+          "pax": 369
         }
       },
       "byMonth": {
@@ -168434,8 +170472,8 @@ const cityStats26 = {
         "7": {
           "name": "Srp",
           "free": {
-            "tours": 205,
-            "pax": 3465
+            "tours": 206,
+            "pax": 3492
           },
           "paid": {
             "tours": 125,
@@ -168456,8 +170494,8 @@ const cityStats26 = {
         "9": {
           "name": "Ruj",
           "free": {
-            "tours": 158,
-            "pax": 3336
+            "tours": 159,
+            "pax": 3362
           },
           "paid": {
             "tours": 180,
@@ -168478,12 +170516,23 @@ const cityStats26 = {
         "11": {
           "name": "Stu",
           "free": {
-            "tours": 40,
-            "pax": 248
+            "tours": 54,
+            "pax": 338
           },
           "paid": {
-            "tours": 20,
-            "pax": 89
+            "tours": 29,
+            "pax": 142
+          }
+        },
+        "12": {
+          "name": "Pro",
+          "free": {
+            "tours": 17,
+            "pax": 226
+          },
+          "paid": {
+            "tours": 8,
+            "pax": 76
           }
         }
       },
@@ -170230,8 +172279,8 @@ const cityStats26 = {
         },
         "7-2": {
           "free": {
-            "tours": 6,
-            "pax": 80
+            "tours": 7,
+            "pax": 107
           },
           "paid": {
             "tours": 4,
@@ -171010,8 +173059,8 @@ const cityStats26 = {
         },
         "9-18": {
           "free": {
-            "tours": 5,
-            "pax": 84
+            "tours": 6,
+            "pax": 110
           },
           "paid": {
             "tours": 6,
@@ -171648,6 +173697,146 @@ const cityStats26 = {
             "pax": 8
           }
         },
+        "11-23": {
+          "free": {
+            "tours": 2,
+            "pax": 7
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-24": {
+          "free": {
+            "tours": 2,
+            "pax": 5
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-26": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "11-27": {
+          "free": {
+            "tours": 2,
+            "pax": 4
+          },
+          "paid": {
+            "tours": 3,
+            "pax": 9
+          }
+        },
+        "11-28": {
+          "free": {
+            "tours": 2,
+            "pax": 23
+          },
+          "paid": {
+            "tours": 2,
+            "pax": 4
+          }
+        },
+        "11-29": {
+          "free": {
+            "tours": 3,
+            "pax": 34
+          },
+          "paid": {
+            "tours": 2,
+            "pax": 29
+          }
+        },
+        "11-30": {
+          "free": {
+            "tours": 1,
+            "pax": 17
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 9
+          }
+        },
+        "12-1": {
+          "free": {
+            "tours": 2,
+            "pax": 13
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "12-2": {
+          "free": {
+            "tours": 2,
+            "pax": 6
+          },
+          "paid": {
+            "tours": 2,
+            "pax": 14
+          }
+        },
+        "12-3": {
+          "free": {
+            "tours": 2,
+            "pax": 16
+          },
+          "paid": {
+            "tours": 0,
+            "pax": 0
+          }
+        },
+        "12-4": {
+          "free": {
+            "tours": 3,
+            "pax": 37
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 7
+          }
+        },
+        "12-5": {
+          "free": {
+            "tours": 2,
+            "pax": 25
+          },
+          "paid": {
+            "tours": 2,
+            "pax": 18
+          }
+        },
+        "12-6": {
+          "free": {
+            "tours": 4,
+            "pax": 98
+          },
+          "paid": {
+            "tours": 2,
+            "pax": 26
+          }
+        },
+        "12-7": {
+          "free": {
+            "tours": 2,
+            "pax": 31
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 11
+          }
+        },
         "1-8": {
           "free": {
             "tours": 1,
@@ -171706,6 +173895,16 @@ const cityStats26 = {
           "paid": {
             "tours": 0,
             "pax": 0
+          }
+        },
+        "11-25": {
+          "free": {
+            "tours": 1,
+            "pax": 0
+          },
+          "paid": {
+            "tours": 1,
+            "pax": 2
           }
         }
       },
@@ -171968,20 +174167,38 @@ const cityStats26 = {
         },
         "11": {
           "best": {
-            "tours": 5,
-            "pax": 10
+            "tours": 6,
+            "pax": 12
           },
           "food PR": {
             "tours": 2,
             "pax": 25
           },
           "war": {
-            "tours": 10,
-            "pax": 38
+            "tours": 12,
+            "pax": 52
           },
           "food": {
-            "tours": 2,
-            "pax": 8
+            "tours": 3,
+            "pax": 10
+          },
+          "big": {
+            "tours": 5,
+            "pax": 36
+          },
+          "old": {
+            "tours": 1,
+            "pax": 7
+          }
+        },
+        "12": {
+          "best": {
+            "tours": 4,
+            "pax": 34
+          },
+          "war": {
+            "tours": 3,
+            "pax": 34
           },
           "big": {
             "tours": 1,
@@ -175366,6 +177583,84 @@ const cityStats26 = {
             "pax": 0
           }
         },
+        "11-27": {
+          "food": {
+            "tours": 1,
+            "pax": 2
+          },
+          "war": {
+            "tours": 1,
+            "pax": 5
+          },
+          "big": {
+            "tours": 1,
+            "pax": 2
+          }
+        },
+        "11-28": {
+          "big": {
+            "tours": 1,
+            "pax": 2
+          },
+          "best": {
+            "tours": 1,
+            "pax": 2
+          }
+        },
+        "11-29": {
+          "old": {
+            "tours": 1,
+            "pax": 7
+          },
+          "big": {
+            "tours": 1,
+            "pax": 22
+          }
+        },
+        "11-30": {
+          "war": {
+            "tours": 1,
+            "pax": 9
+          }
+        },
+        "12-2": {
+          "best": {
+            "tours": 1,
+            "pax": 6
+          },
+          "big": {
+            "tours": 1,
+            "pax": 8
+          }
+        },
+        "12-4": {
+          "war": {
+            "tours": 1,
+            "pax": 7
+          }
+        },
+        "12-5": {
+          "best": {
+            "tours": 2,
+            "pax": 18
+          }
+        },
+        "12-6": {
+          "war": {
+            "tours": 1,
+            "pax": 16
+          },
+          "best": {
+            "tours": 1,
+            "pax": 10
+          }
+        },
+        "12-7": {
+          "war": {
+            "tours": 1,
+            "pax": 11
+          }
+        },
         "1-16": {
           "best": {
             "tours": 1,
@@ -175401,6 +177696,12 @@ const cityStats26 = {
             "tours": 1,
             "pax": 2
           }
+        },
+        "11-25": {
+          "big": {
+            "tours": 1,
+            "pax": 2
+          }
         }
       }
     }
@@ -175408,8 +177709,8 @@ const cityStats26 = {
   "Zadar": {
     "eng": {
       "free": {
-        "tours": 320,
-        "pax": 3598
+        "tours": 321,
+        "pax": 3604
       },
       "paid": {
         "tours": 116,
@@ -175499,8 +177800,8 @@ const cityStats26 = {
         "9": {
           "name": "Ruj",
           "free": {
-            "tours": 58,
-            "pax": 881
+            "tours": 59,
+            "pax": 887
           },
           "paid": {
             "tours": 30,
@@ -177102,8 +179403,8 @@ const cityStats26 = {
         },
         "9-10": {
           "free": {
-            "tours": 2,
-            "pax": 56
+            "tours": 3,
+            "pax": 62
           },
           "paid": {
             "tours": 1,
@@ -180465,8 +182766,8 @@ const cityStats26 = {
     },
     "all": {
       "free": {
-        "tours": 574,
-        "pax": 7112
+        "tours": 575,
+        "pax": 7118
       },
       "paid": {
         "tours": 128,
@@ -180556,8 +182857,8 @@ const cityStats26 = {
         "9": {
           "name": "Ruj",
           "free": {
-            "tours": 94,
-            "pax": 1433
+            "tours": 95,
+            "pax": 1439
           },
           "paid": {
             "tours": 32,
@@ -182170,8 +184471,8 @@ const cityStats26 = {
         },
         "9-10": {
           "free": {
-            "tours": 4,
-            "pax": 87
+            "tours": 5,
+            "pax": 93
           },
           "paid": {
             "tours": 1,
@@ -183498,8 +185799,8 @@ const cityStats26 = {
   "Dubrovnik": {
     "eng": {
       "free": {
-        "tours": 488,
-        "pax": 7063
+        "tours": 487,
+        "pax": 7037
       },
       "paid": {
         "tours": 138,
@@ -183597,8 +185898,8 @@ const cityStats26 = {
         "9": {
           "name": "Ruj",
           "free": {
-            "tours": 75,
-            "pax": 1474
+            "tours": 74,
+            "pax": 1448
           },
           "paid": {
             "tours": 27,
@@ -185391,8 +187692,8 @@ const cityStats26 = {
         },
         "9-18": {
           "free": {
-            "tours": 3,
-            "pax": 60
+            "tours": 2,
+            "pax": 34
           },
           "paid": {
             "tours": 1,
@@ -186713,8 +189014,8 @@ const cityStats26 = {
     },
     "esp": {
       "free": {
-        "tours": 797,
-        "pax": 15039
+        "tours": 796,
+        "pax": 15026
       },
       "paid": {
         "tours": 19,
@@ -186783,7 +189084,7 @@ const cityStats26 = {
           "name": "Srp",
           "free": {
             "tours": 147,
-            "pax": 2922
+            "pax": 2923
           },
           "paid": {
             "tours": 5,
@@ -186793,8 +189094,8 @@ const cityStats26 = {
         "8": {
           "name": "Kol",
           "free": {
-            "tours": 147,
-            "pax": 3188
+            "tours": 146,
+            "pax": 3174
           },
           "paid": {
             "tours": 4,
@@ -187848,7 +190149,7 @@ const cityStats26 = {
         "7-1": {
           "free": {
             "tours": 5,
-            "pax": 80
+            "pax": 81
           },
           "paid": {
             "tours": 0,
@@ -188337,8 +190638,8 @@ const cityStats26 = {
         },
         "8-19": {
           "free": {
-            "tours": 6,
-            "pax": 118
+            "tours": 5,
+            "pax": 104
           },
           "paid": {
             "tours": 0,
@@ -189228,8 +191529,8 @@ const cityStats26 = {
     },
     "all": {
       "free": {
-        "tours": 1285,
-        "pax": 22102
+        "tours": 1283,
+        "pax": 22063
       },
       "paid": {
         "tours": 157,
@@ -189306,7 +191607,7 @@ const cityStats26 = {
           "name": "Srp",
           "free": {
             "tours": 220,
-            "pax": 3900
+            "pax": 3901
           },
           "paid": {
             "tours": 27,
@@ -189316,8 +191617,8 @@ const cityStats26 = {
         "8": {
           "name": "Kol",
           "free": {
-            "tours": 219,
-            "pax": 4196
+            "tours": 218,
+            "pax": 4182
           },
           "paid": {
             "tours": 25,
@@ -189327,8 +191628,8 @@ const cityStats26 = {
         "9": {
           "name": "Ruj",
           "free": {
-            "tours": 211,
-            "pax": 4227
+            "tours": 210,
+            "pax": 4201
           },
           "paid": {
             "tours": 34,
@@ -190332,7 +192633,7 @@ const cityStats26 = {
         "7-1": {
           "free": {
             "tours": 7,
-            "pax": 103
+            "pax": 104
           },
           "paid": {
             "tours": 0,
@@ -190821,8 +193122,8 @@ const cityStats26 = {
         },
         "8-19": {
           "free": {
-            "tours": 8,
-            "pax": 149
+            "tours": 7,
+            "pax": 135
           },
           "paid": {
             "tours": 2,
@@ -191121,8 +193422,8 @@ const cityStats26 = {
         },
         "9-18": {
           "free": {
-            "tours": 7,
-            "pax": 136
+            "tours": 6,
+            "pax": 110
           },
           "paid": {
             "tours": 1,
@@ -192611,8 +194912,8 @@ const cityStats26 = {
   "Split": {
     "eng": {
       "free": {
-        "tours": 264,
-        "pax": 2525
+        "tours": 263,
+        "pax": 2542
       },
       "paid": {
         "tours": 60,
@@ -192691,8 +194992,8 @@ const cityStats26 = {
         "9": {
           "name": "Ruj",
           "free": {
-            "tours": 50,
-            "pax": 602
+            "tours": 49,
+            "pax": 619
           },
           "paid": {
             "tours": 15,
@@ -194135,8 +196436,8 @@ const cityStats26 = {
         },
         "9-10": {
           "free": {
-            "tours": 3,
-            "pax": 27
+            "tours": 2,
+            "pax": 21
           },
           "paid": {
             "tours": 0,
@@ -194146,7 +196447,7 @@ const cityStats26 = {
         "9-11": {
           "free": {
             "tours": 2,
-            "pax": 23
+            "pax": 46
           },
           "paid": {
             "tours": 0,
@@ -194988,7 +197289,7 @@ const cityStats26 = {
     "esp": {
       "free": {
         "tours": 668,
-        "pax": 13714
+        "pax": 13700
       },
       "paid": {
         "tours": 50,
@@ -195048,8 +197349,8 @@ const cityStats26 = {
         "7": {
           "name": "Srp",
           "free": {
-            "tours": 129,
-            "pax": 2819
+            "tours": 128,
+            "pax": 2791
           },
           "paid": {
             "tours": 15,
@@ -195059,8 +197360,8 @@ const cityStats26 = {
         "8": {
           "name": "Kol",
           "free": {
-            "tours": 140,
-            "pax": 3573
+            "tours": 141,
+            "pax": 3587
           },
           "paid": {
             "tours": 6,
@@ -196005,7 +198306,7 @@ const cityStats26 = {
         "7-1": {
           "free": {
             "tours": 4,
-            "pax": 91
+            "pax": 90
           },
           "paid": {
             "tours": 0,
@@ -196014,8 +198315,8 @@ const cityStats26 = {
         },
         "7-2": {
           "free": {
-            "tours": 5,
-            "pax": 118
+            "tours": 4,
+            "pax": 91
           },
           "paid": {
             "tours": 1,
@@ -196494,8 +198795,8 @@ const cityStats26 = {
         },
         "8-19": {
           "free": {
-            "tours": 4,
-            "pax": 98
+            "tours": 5,
+            "pax": 112
           },
           "paid": {
             "tours": 0,
@@ -197539,8 +199840,8 @@ const cityStats26 = {
     },
     "all": {
       "free": {
-        "tours": 932,
-        "pax": 16239
+        "tours": 931,
+        "pax": 16242
       },
       "paid": {
         "tours": 110,
@@ -197608,8 +199909,8 @@ const cityStats26 = {
         "7": {
           "name": "Srp",
           "free": {
-            "tours": 166,
-            "pax": 3182
+            "tours": 165,
+            "pax": 3154
           },
           "paid": {
             "tours": 20,
@@ -197619,8 +199920,8 @@ const cityStats26 = {
         "8": {
           "name": "Kol",
           "free": {
-            "tours": 188,
-            "pax": 4071
+            "tours": 189,
+            "pax": 4085
           },
           "paid": {
             "tours": 13,
@@ -197630,8 +199931,8 @@ const cityStats26 = {
         "9": {
           "name": "Ruj",
           "free": {
-            "tours": 149,
-            "pax": 2880
+            "tours": 148,
+            "pax": 2897
           },
           "paid": {
             "tours": 24,
@@ -198415,7 +200716,7 @@ const cityStats26 = {
         "7-1": {
           "free": {
             "tours": 6,
-            "pax": 116
+            "pax": 115
           },
           "paid": {
             "tours": 0,
@@ -198424,8 +200725,8 @@ const cityStats26 = {
         },
         "7-2": {
           "free": {
-            "tours": 6,
-            "pax": 135
+            "tours": 5,
+            "pax": 108
           },
           "paid": {
             "tours": 1,
@@ -198854,8 +201155,8 @@ const cityStats26 = {
         },
         "8-19": {
           "free": {
-            "tours": 6,
-            "pax": 122
+            "tours": 7,
+            "pax": 136
           },
           "paid": {
             "tours": 0,
@@ -199074,8 +201375,8 @@ const cityStats26 = {
         },
         "9-10": {
           "free": {
-            "tours": 7,
-            "pax": 137
+            "tours": 6,
+            "pax": 131
           },
           "paid": {
             "tours": 1,
@@ -199085,7 +201386,7 @@ const cityStats26 = {
         "9-11": {
           "free": {
             "tours": 6,
-            "pax": 110
+            "pax": 133
           },
           "paid": {
             "tours": 0,
